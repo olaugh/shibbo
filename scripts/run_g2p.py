@@ -8,7 +8,7 @@ Reads already-covered words from:
   data/oald_arpabet.tsv
 
 Writes g2p predictions for the remainder to:
-  data/g2p_arpabet.tsv   (WORD\tARPABET... — flagged as machine-generated)
+  data/g2p_arpabet.tsv   (WORD\tARPABET...; two-column TSV, entirely machine-generated)
 
 Progress is checkpointed to data/g2p_arpabet.tsv so the run can be resumed.
 """
@@ -59,7 +59,7 @@ BATCH = 500
 done = 0
 
 with open(TSV_OUT, 'a') as out:
-    for i, word in enumerate(todo):
+    for word in todo:
         phones = g2p(word.lower())
         # g2p returns a flat list of phones and spaces; filter to phones only
         phones = [p for p in phones if p != ' ']

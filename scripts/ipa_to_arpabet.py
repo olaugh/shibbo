@@ -9,7 +9,6 @@ Output: data/wiktionary_arpabet.tsv (WORD\tARPABET...)
 
 import os
 import re
-import unicodedata
 
 TSV_IN   = os.path.join(os.path.dirname(__file__), "../data/wiktionary_ipa.tsv")
 TSV_OUT  = os.path.join(os.path.dirname(__file__), "../data/wiktionary_arpabet.tsv")
@@ -113,7 +112,7 @@ SKIP = set('.ː\u032F\u0329\u0303\u02B0\u0325\u032A\u031A\u031D\u031E\u031F'
 
 
 def normalize(ipa: str) -> str:
-    """Strip boundary markers and optional-sound parens, lowercase."""
+    """Strip boundary markers and optional-sound parens."""
     ipa = ipa.strip()
     # Remove /.../ or [...]
     ipa = re.sub(r'^[/\[]|[/\]]$', '', ipa)
@@ -190,6 +189,7 @@ def ipa_to_arpabet(ipa_raw: str) -> list[str]:
 
 seen: dict[str, list[str]] = {}   # word → best Arpabet (first clean result)
 failures: list[str] = []
+seen_failures: set[str] = set()
 
 with open(TSV_IN) as f:
     for line in f:
@@ -199,7 +199,10 @@ with open(TSV_IN) as f:
         word, ipa = parts
         phones = ipa_to_arpabet(ipa)
         if not phones:
-            failures.append(f"{word}\t{ipa}")
+            key = f"{word}\t{ipa}"
+            if key not in seen_failures:
+                failures.append(key)
+                seen_failures.add(key)
             continue
         # Keep first result per word (Wiktionary lists GA before RP usually)
         if word not in seen:
