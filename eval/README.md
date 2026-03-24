@@ -27,3 +27,15 @@ python3 scripts/download_audio.py --mw-key YOUR_KEY
 ```
 
 Downloads are checkpointed in `eval/audio_index.tsv` — safe to re-run.
+
+## Initial Eval Results (Vosk small-en, unconstrained)
+
+- **7.1%** exact match on 965 words (open vocabulary)
+- **18.6%** exact match on 920 clean clips (≤1.0s) constrained to eval vocab only
+
+### Key findings
+- MW clips >1.0s contain multi-word content (definitions, usage examples) — filter to ≤1.0s
+- Open-vocabulary decode on 284k Scrabble words is effectively unconstrained
+- Short 2-letter words fail most (AB→"AD", AH→✓, etc.) — acoustic similarity + short duration
+- Longer words do better when vocabulary is constrained
+- **Path forward**: constrained per-turn vocabulary (valid board plays) will dramatically improve accuracy vs. full Scrabble lexicon
