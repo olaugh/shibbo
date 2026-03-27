@@ -1,0 +1,670 @@
+0	[<s>]	sil
+1	[</s>]	sil
+2	[ZA]	z aa
+2	[ZAATAR]	z aa t aa
+2	[ZAATARS]	z ey t aa r z
+2	[ZABAGLIONE]	z ae b ah l y ow n iy
+2	[ZABAGLIONES]	z ah b ey g l iy ah n z
+2	[ZABAIONE]	z ae b ay ow n iy
+2	[ZABAIONES]	z ey b iy ah n z
+2	[ZABAJONE]	z ae b ay ow n ih
+2	[ZABAJONES]	z aa b ey y aa n ow s
+2	[ZACATON]	s ae k ah t ow n
+2	[ZACATONS]	z ae k ah t aa n z
+2	[ZADDICK]	z ae d ih k
+2	[ZADDIK]	z ae d ih k
+2	[ZADDIKIM]	z ae d ih k ih z ah m
+2	[ZAFFAR]	z ah f aa r
+2	[ZAFFARS]	z ae f er z
+2	[ZAFFER]	z ae f er
+2	[ZAFFERS]	z ae f er z
+2	[ZAFFIR]	z ae f ih r
+2	[ZAFFIRS]	z ae f ih r z
+2	[ZAFFRE]	z ae f ah
+2	[ZAFFRES]	z ae f er z
+2	[ZAFTIG]	z ae f t ih g
+2	[ZAG]	z ae g
+2	[ZAGGED]	z ae g d
+2	[ZAGGING]	z ae g ih ng
+2	[ZAGS]	z ae g z
+2	[ZAIBATSU]	z ey b ae t s uw
+2	[ZAIBATSUS]	z ey b ae t s uw z
+2	[ZAIDA]	z ey d ah
+2	[ZAIDAS]	z ey d ah s
+2	[ZAIDEH]	z ey d
+2	[ZAIDEHS]	z ay d ih s
+2	[ZAIDIES]	z ey d iy z
+2	[ZAIDY]	z ey d iy
+2	[ZAIKAI]	z ay k ay
+2	[ZAIKAIS]	z ay k ey
+2	[ZAIRE]	z ay ih r
+2	[ZAIRES]	z ay ih r z
+2	[ZAKAT]	z ah k aa t
+2	[ZAKATS]	z ae k ae t s
+2	[ZALCITABINE]	z ae l s ih t ah b iy n
+2	[ZALCITABINES]	z aa l s ay t ah n b iy z
+2	[ZAMARRA]	z ah m aa r ah
+2	[ZAMARRAS]	z ah m aa r ah s
+2	[ZAMARRO]	z ah m aa r ow
+2	[ZAMARROS]	z ah m aa r ow s
+2	[ZAMIA]	z ey m iy ah
+2	[ZAMIAS]	z aa m iy ah z
+2	[ZAMINDAR]	z ah m iy n d aa
+2	[ZAMINDARI]	z ah m iy n d ah r iy
+2	[ZAMINDARIES]	z ae m ah n d eh r iy z
+2	[ZAMINDARIS]	z ae m ih n d aa r eh z
+2	[ZAMINDARS]	z ae m ih n d er z
+2	[ZANAMIVIR]	z ae n ah m ih v er
+2	[ZANAMIVIRS]	z ae n ah m ih v er z
+2	[ZANANA]	z ah n aa n ah
+2	[ZANANAS]	z aa n aa n ah z
+2	[ZANDER]	z ae n d er
+2	[ZANDERS]	z ae n d er z
+2	[ZANIER]	z ey n ih ah r
+2	[ZANIES]	z ey n iy z
+2	[ZANIEST]	z ey n iy ah s t
+2	[ZANILY]	z ey n ah l iy
+2	[ZANINESS]	z ey n iy n ih s
+2	[ZANINESSES]	z ae n ih n ah s n iy z
+2	[ZANY]	z ey n iy
+2	[ZANYISH]	z ey n iy ih sh
+2	[ZANZA]	z aa n z ah
+2	[ZANZAS]	z ae n z ah z
+2	[ZAP]	z ae p
+2	[ZAPATEADO]	z ae p ae t iy aa d ow
+2	[ZAPATEADOS]	z ae p ah t ey d ow z
+2	[ZAPATEO]	z aa p ah t ey ow
+2	[ZAPATEOS]	z aa p aa t ow z iy
+2	[ZAPPED]	z ae p t
+2	[ZAPPER]	z ae p ah
+2	[ZAPPERS]	z ae p er z
+2	[ZAPPIER]	z ae p iy er
+2	[ZAPPIEST]	z ae p iy ah s t
+2	[ZAPPING]	z ae p ih ng
+2	[ZAPPY]	z ae p iy
+2	[ZAPS]	z ae p s
+2	[ZAPTIAH]	z ae p sh ah
+2	[ZAPTIAHS]	z ae p sh ah z
+2	[ZAPTIEH]	z ah p t iy ah
+2	[ZAPTIEHS]	z ae p ch ah z
+2	[ZARATITE]	z ae r ah t ay t
+2	[ZARATITES]	z eh r ah t ay t s
+2	[ZAREBA]	z aa r iy b ah
+2	[ZAREBAS]	z aa r b ah z
+2	[ZAREEBA]	z er iy b ah
+2	[ZAREEBAS]	z er iy b ah z
+2	[ZARF]	z aa r f
+2	[ZARFS]	z aa r f s
+2	[ZARIBA]	z aa r iy b ah
+2	[ZARIBAS]	z ah b r iy ah z
+2	[ZARZUELA]	z aa r z w ey l ah
+2	[ZARZUELAS]	z aa r z uw l ah z
+2	[ZAS]	z ae s
+2	[ZASTRUGA]	z ae s t r uw g ah
+2	[ZASTRUGI]	z aa s t r uw g iy
+2	[ZAX]	z ae k s
+2	[ZAXES]	z ae k s ih z
+2	[ZAYIN]	z aa y ih n
+2	[ZAYINS]	z ey ih n z
+2	[ZAZEN]	z aa z eh n
+2	[ZAZENS]	z ey z ah n z
+2	[ZEAL]	z iy l
+2	[ZEALOT]	z eh l ah t
+2	[ZEALOTRIES]	z eh l ah t iy r
+2	[ZEALOTRY]	z eh l ah t r iy
+2	[ZEALOTS]	z eh l ah t s
+2	[ZEALOUS]	z eh l ah s
+2	[ZEALOUSLY]	z iy l ah s l iy
+2	[ZEALOUSNESS]	z eh l ah s n ih s
+2	[ZEALOUSNESSES]	z iy l aw s ah n s ih z
+2	[ZEALS]	z iy l z
+2	[ZEATIN]	z iy ah t ih n
+2	[ZEATINS]	z iy t ah n z
+2	[ZEAXANTHIN]	z iy ah z ae n th ih n
+2	[ZEAXANTHINS]	z eh k s ah n th ah n z
+2	[ZEBEC]	z iy b ih k
+2	[ZEBECK]	z iy b eh k
+2	[ZEBECKS]	z iy b eh k s
+2	[ZEBECS]	z iy b eh k s
+2	[ZEBRA]	z iy b r ah
+2	[ZEBRAFISH]	z iy b r ah f ih sh
+2	[ZEBRAFISHES]	z eh b r ah f ih sh ih z
+2	[ZEBRAIC]	z iy b r ey ih k
+2	[ZEBRANO]	z ih b r aa n ow
+2	[ZEBRANOS]	z eh b r ah n ow s
+2	[ZEBRAS]	z iy b r ah z
+2	[ZEBRASS]	z iy b r ae s
+2	[ZEBRASSES]	z eh b r ah s ah z
+2	[ZEBRAWOOD]	z iy b r ah w uh d
+2	[ZEBRAWOODS]	z eh b r ah w ao d z
+2	[ZEBRINE]	z eh b r ay n
+2	[ZEBRINES]	z eh b r iy n ih s
+2	[ZEBROID]	z eh b r oy d
+2	[ZEBU]	z iy b uw
+2	[ZEBUS]	z iy b y uw z
+2	[ZECCHIN]	z eh k ih n
+2	[ZECCHINI]	z ih ch iy n iy
+2	[ZECCHINO]	z eh k iy n ow
+2	[ZECCHINOS]	z iy k iy n ow z
+2	[ZECCHINS]	z iy k ih n z
+2	[ZECHIN]	z eh k ih n
+2	[ZECHINS]	z eh k ih n z
+2	[ZED]	z eh d
+2	[ZEDA]	z ey d ah
+2	[ZEDAS]	z iy d ah s
+2	[ZEDOARIES]	z iy d ow eh r iy z
+2	[ZEDOARY]	z eh d ow ah r iy
+2	[ZEDONK]	z iy d aa k
+2	[ZEDONKS]	z iy d aa ng k s
+2	[ZEDS]	z eh d z
+2	[ZEE]	z iy
+2	[ZEEDONK]	z iy d aa n k
+2	[ZEEDONKS]	z iy d aa ng k s
+2	[ZEES]	z iy z
+2	[ZEIN]	z ay n
+2	[ZEINS]	z ay n z
+2	[ZEITGEBER]	t s ay t g ey b ah
+2	[ZEITGEBERS]	z ay t g ih b er g
+2	[ZEITGEIST]	t s ay t g ay s t
+2	[ZEITGEISTIER]	z ay t ih jh s ih t iy z
+2	[ZEITGEISTIEST]	z ay t ih jh s ih t s t
+2	[ZEITGEISTS]	z ay t s ay jh ih z t
+2	[ZEITGEISTY]	z ay t g ay s t iy
+2	[ZEK]	z eh k
+2	[ZEKS]	z eh k s
+2	[ZELKOVA]	z eh l k ah v ah
+2	[ZELKOVAS]	z eh l k ow v ah s
+2	[ZEMINDAR]	z eh m ah n d er
+2	[ZEMINDARIES]	z eh m ah n d eh r iy z
+2	[ZEMINDARS]	z eh m ah n d er z
+2	[ZEMINDARY]	z eh m ah n d er iy
+2	[ZEMSTVA]	z eh m s t v ae
+2	[ZEMSTVO]	z eh m s t v ow
+2	[ZEMSTVOS]	z eh s t s p uw z
+2	[ZEN]	z eh n
+2	[ZENAIDA]	z ih n ey d ah
+2	[ZENAIDAS]	z ah n ay d ah z
+2	[ZENANA]	z ah n aa n ah
+2	[ZENANAS]	z eh n ah n ah s
+2	[ZENDO]	z eh n d ow
+2	[ZENDOS]	z eh n d ow z
+2	[ZENITH]	z iy n ah th
+2	[ZENITHAL]	z eh n ih th ah l
+2	[ZENITHS]	z eh n ih th s
+2	[ZENS]	z eh n z
+2	[ZEOLITE]	z iy l ay t
+2	[ZEOLITES]	z iy l ay t s
+2	[ZEOLITIC]	z iy ah l ih t ih k
+2	[ZEP]	z eh p
+2	[ZEPHYR]	z eh f er
+2	[ZEPHYRS]	z eh f er z
+2	[ZEPPELIN]	z eh p ih l ih n
+2	[ZEPPELINS]	z eh p ah l ih n z
+2	[ZEPPOLE]	z eh p ah l
+2	[ZEPPOLES]	z eh p ah l z
+2	[ZEPPOLI]	z eh p ow l iy
+2	[ZEPS]	z eh p s
+2	[ZEPTOSECOND]	z eh p s t ah s aa n t ih d
+2	[ZEPTOSECONDS]	z eh p s t ah s aa n t ih d z
+2	[ZERK]	z er k
+2	[ZERKS]	z er k s
+2	[ZERO]	z ih r ow
+2	[ZEROED]	z ih r ow d
+2	[ZEROES]	z ih r ow z
+2	[ZEROING]	z iy r ow ih ng
+2	[ZEROS]	z ih r ow z
+2	[ZEROTH]	z ih ah r ow th
+2	[ZEST]	z eh s t
+2	[ZESTED]	z eh s t ah d
+2	[ZESTER]	z eh s t ah
+2	[ZESTERS]	z eh s t er z
+2	[ZESTFUL]	z eh s t f ah l
+2	[ZESTFULLY]	z eh s t f ah l ih
+2	[ZESTFULNESS]	z eh s t f ah n s ah l z
+2	[ZESTFULNESSES]	z eh s t f ah n s ah l z
+2	[ZESTIER]	z eh s t iy er
+2	[ZESTIEST]	z eh s t iy ah s t
+2	[ZESTILY]	z eh s t ah l iy
+2	[ZESTINESS]	z eh s t ah n ah s
+2	[ZESTINESSES]	z eh s t ah n z ah n z
+2	[ZESTING]	z eh s t ih ng
+2	[ZESTLESS]	z eh s l ah s
+2	[ZESTS]	z eh s t s
+2	[ZESTY]	z eh s t iy
+2	[ZETA]	z ey t ah
+2	[ZETAS]	z ey t ah z
+2	[ZETETIC]	z ah t eh t ih k
+2	[ZETTABYTE]	z eh t ah b ay t
+2	[ZETTABYTES]	z eh t ah t ay z
+2	[ZEUGMA]	z y uw g m ah
+2	[ZEUGMAS]	z uw g m ah z
+2	[ZEUGMATIC]	z y uw g m ae t ih k
+2	[ZIBELINE]	z ih b ah l iy n
+2	[ZIBELINES]	z ay b l iy n z
+2	[ZIBELLINE]	z ay b l ay n
+2	[ZIBELLINES]	z ay b l iy n z
+2	[ZIBET]	z ay b eh t
+2	[ZIBETH]	z iy b ih th
+2	[ZIBETHS]	z ay b ih th s
+2	[ZIBETS]	z ay b eh t s
+2	[ZIDOVUDINE]	z ih d aa v y uh d iy n
+2	[ZIDOVUDINES]	z ih d ah v ow d ah n z
+2	[ZIG]	z ih g
+2	[ZIGGED]	z ih g d
+2	[ZIGGING]	z ih g ih ng
+2	[ZIGGURAT]	z ih g er ae t
+2	[ZIGGURATS]	z ih g er ae t s
+2	[ZIGS]	z ih g z
+2	[ZIGZAG]	z ih g z ae g
+2	[ZIGZAGGED]	z ih g z ae g d
+2	[ZIGZAGGER]	z ih g z ae g er
+2	[ZIGZAGGERS]	z ih g z ae g er z
+2	[ZIGZAGGING]	z ih g z ae g ih ng
+2	[ZIGZAGGY]	z ih g z ae g iy
+2	[ZIGZAGS]	z ih g z ae g z
+2	[ZIKKURAT]	z ih k y uh r t
+2	[ZIKKURATS]	z ih k y er ah t s
+2	[ZIKURAT]	z ih k er ah t
+2	[ZIKURATS]	z ih k er ah t s
+2	[ZILCH]	z ih l ch
+2	[ZILCHES]	z ih l ch ah z
+2	[ZILL]	z ih l
+2	[ZILLAH]	z ih l ah
+2	[ZILLAHS]	z ih l ah s
+2	[ZILLION]	z ih l y ah n
+2	[ZILLIONAIRE]	z ih l y ah n eh r
+2	[ZILLIONAIRES]	z ih l y ah n eh r z
+2	[ZILLIONS]	z ih l y ah n z
+2	[ZILLIONTH]	z ih l y ah n th
+2	[ZILLIONTHS]	z ih l y ah n th s
+2	[ZILLS]	z ih l z
+2	[ZIN]	z ih n
+2	[ZINC]	z ih ng k
+2	[ZINCATE]	z ih ng k ey t
+2	[ZINCATES]	z ih ng k ah t s
+2	[ZINCED]	z ih n s t
+2	[ZINCIC]	z ih n s ih k
+2	[ZINCIFIED]	z ih n s ah f ay d
+2	[ZINCIFIES]	s ih n s ah f ay z
+2	[ZINCIFY]	z ih n s ih f ay
+2	[ZINCIFYING]	z ih n s ih f ay ih ng
+2	[ZINCING]	z ih n s ih ng
+2	[ZINCITE]	z ih n s ay t
+2	[ZINCITES]	z ih n s ay t s
+2	[ZINCKED]	z ih ng k t
+2	[ZINCKING]	z ih ng k ih ng
+2	[ZINCKY]	z ih ng k iy
+2	[ZINCO]	z ih ng k ow
+2	[ZINCOID]	z ih n k oy d
+2	[ZINCOS]	z ih ng k ow z
+2	[ZINCOUS]	z ih ng k ah s
+2	[ZINCS]	z ih ng k s
+2	[ZINCY]	z ih ng k iy
+2	[ZINE]	z ay n
+2	[ZINEB]	z ih n eh b
+2	[ZINEBS]	z ay n ah b z
+2	[ZINES]	z ay n z
+2	[ZINFANDEL]	z ih n f ah n d eh l
+2	[ZINFANDELS]	z ih n f ah n d l iy z
+2	[ZING]	z ih ng
+2	[ZINGANI]	z ih ng g aa n iy
+2	[ZINGANO]	z ih ng g aa n ow
+2	[ZINGARA]	z ih ng g aa r ah
+2	[ZINGARE]	z ih ng g er
+2	[ZINGARI]	z ih ng g aa r iy
+2	[ZINGARO]	z ih ng g aa r ow
+2	[ZINGED]	z ih ng d
+2	[ZINGER]	z ih ng er
+2	[ZINGERS]	z ih ng er z
+2	[ZINGIER]	z ih n jh er
+2	[ZINGIEST]	z ih ng g ih s t
+2	[ZINGING]	z ih ng ih ng
+2	[ZINGS]	z ih ng z
+2	[ZINGY]	z iy ng iy
+2	[ZINKENITE]	z ih ng k ih n ih t s
+2	[ZINKENITES]	z ih ng k ah n ey t s
+2	[ZINKIFIED]	z ih ng k ah f ay d
+2	[ZINKIFIES]	z ih ng k ah f ay z
+2	[ZINKIFY]	z ih ng k ih f ay n
+2	[ZINKIFYING]	z ih ng k ah p ay ih ng
+2	[ZINKY]	z ih ng k iy
+2	[ZINNIA]	z ih n iy ah
+2	[ZINNIAS]	z ih n iy ah z
+2	[ZINS]	z ih n z
+2	[ZIP]	z ih p
+2	[ZIPLESS]	z ih p l ah s
+2	[ZIPLOCK]	z ih p l ah k
+2	[ZIPOLA]	z iy p ow l ah
+2	[ZIPOLAS]	z ih p ow l ah z
+2	[ZIPPED]	z ih p t
+2	[ZIPPER]	z ih p er
+2	[ZIPPERED]	z ih p er d
+2	[ZIPPERING]	z ih p er ih ng
+2	[ZIPPERS]	z ih p er z
+2	[ZIPPIER]	z ih p iy er
+2	[ZIPPIEST]	z ih p iy ah s t
+2	[ZIPPILY]	z ih p ah l iy
+2	[ZIPPINESS]	z ih p iy n ah s
+2	[ZIPPINESSES]	z ih p ih n ah n s ih z
+2	[ZIPPING]	z ih p ih ng
+2	[ZIPPO]	z ih p ow
+2	[ZIPPOS]	z ih p ow z
+2	[ZIPPY]	z ih p iy
+2	[ZIPS]	z ih p s
+2	[ZIRAM]	z ay r ah m
+2	[ZIRAMS]	z ay r ah m z
+2	[ZIRCALOY]	z er k ow l iy
+2	[ZIRCALOYS]	z er k ow l iy z
+2	[ZIRCON]	z er k ah n
+2	[ZIRCONIA]	z er k ow n iy ah
+2	[ZIRCONIAS]	z er k ow n iy ah s
+2	[ZIRCONIC]	z er k ow n ih k
+2	[ZIRCONIUM]	z er k ow n iy ah m
+2	[ZIRCONIUMS]	z er k ow n iy ah m z
+2	[ZIRCONS]	z er k aa n z
+2	[ZIT]	z ih t
+2	[ZITHER]	z ih dh er
+2	[ZITHERIST]	z ih th er ih s t s
+2	[ZITHERISTS]	z ih th er ih s t s
+2	[ZITHERN]	z ih th er n
+2	[ZITHERNS]	z ih th er n z
+2	[ZITHERS]	z ih dh er z
+2	[ZITI]	z iy t iy
+2	[ZITIS]	z iy t ih s
+2	[ZITS]	z ih t s
+2	[ZIZIT]	z iy z ah t
+2	[ZIZITH]	z ih z ih th
+2	[ZIZZ]	z ih z
+2	[ZIZZED]	z ih z d
+2	[ZIZZES]	z ih z ah z
+2	[ZIZZING]	z ih z ih ng
+2	[ZIZZLE]	z ih z ah l
+2	[ZIZZLED]	z ih z ah l d
+2	[ZIZZLES]	z ih z ah l z
+2	[ZIZZLING]	z ih z ah l ih ng
+2	[ZLOTE]	z l ow t
+2	[ZLOTIES]	z l ow t iy z
+2	[ZLOTY]	z l ao t iy
+2	[ZLOTYCH]	z l ao t ih k
+2	[ZLOTYS]	z l ao t iy z
+2	[ZOA]	z ow ah
+2	[ZOANTHARIAN]	z ow ae n th eh ah r iy ah n
+2	[ZOANTHARIANS]	z ow n th aa r iy ah n z
+2	[ZOARIA]	z ow iy r iy ah
+2	[ZOARIAL]	z ow eh ah r iy ah l
+2	[ZOARIUM]	z ow eh ah r iy ah m
+2	[ZOCALO]	z ow k aa l ow
+2	[ZOCALOS]	z ow k aa l ow z
+2	[ZODIAC]	z ow d iy ae k
+2	[ZODIACAL]	z ow d ay ah k ah l
+2	[ZODIACS]	z ow d ih ae k s
+2	[ZOEA]	z ow iy ah
+2	[ZOEAE]	z ow iy iy
+2	[ZOEAL]	z ow ey l
+2	[ZOEAS]	z ow iy ah z
+2	[ZOECIA]	z ow y iy ah
+2	[ZOECIUM]	z ow ih s iy ah m
+2	[ZOETROPE]	z ow ih t r ow p
+2	[ZOETROPES]	z ow t r aa p s
+2	[ZOFTIG]	z aa f t ih g
+2	[ZOIC]	z ow ih k
+2	[ZOISITE]	z oy s ay t
+2	[ZOISITES]	z oy z ih t s
+2	[ZOMBI]	z aa m b iy
+2	[ZOMBIE]	z aa m b iy
+2	[ZOMBIELIKE]	z aa m b iy l ay k
+2	[ZOMBIES]	z aa m b iy z
+2	[ZOMBIFICATION]	z aa m b ah f ah k ey sh ah n
+2	[ZOMBIFICATIONS]	z aa m b ah f ah k ey sh ah n z
+2	[ZOMBIFIED]	z aa m b ah f ay d
+2	[ZOMBIFIES]	z aa m b ah f ay z
+2	[ZOMBIFY]	z aa m b ih f ay
+2	[ZOMBIFYING]	z aa m b ah f ay ih ng
+2	[ZOMBIISM]	z aa m b iy ah z ah m
+2	[ZOMBIISMS]	z aa m b iy ah z ah m z
+2	[ZOMBIS]	z aa m b ih s
+2	[ZOMBOID]	z aa m b oy d
+2	[ZONA]	z ow n ah
+2	[ZONAE]	z ow n ey
+2	[ZONAL]	z ow n ah l
+2	[ZONALLY]	z aa n ah l iy
+2	[ZONARY]	z aa n er iy
+2	[ZONATE]	z aa n ah t
+2	[ZONATED]	z aa n ah t ih d
+2	[ZONATION]	z aa n ey sh ah n
+2	[ZONATIONS]	z aa n ey sh ah n z
+2	[ZONE]	z ow n
+2	[ZONED]	z ow n d
+2	[ZONELESS]	z aa n ih l ah s
+2	[ZONER]	z ow n ah
+2	[ZONERS]	z ow n ah z
+2	[ZONES]	z ow n z
+2	[ZONETIME]	z ow n ih t ay m
+2	[ZONETIMES]	z ow n ih t ay m z
+2	[ZONING]	z ow n ih ng
+2	[ZONINGS]	z ow n ih ng z
+2	[ZONK]	z aa ng k
+2	[ZONKED]	z aa ng k t
+2	[ZONKEY]	z aa ng k iy
+2	[ZONKEYS]	z aa ng k iy z
+2	[ZONKING]	z aa ng k ih ng
+2	[ZONKS]	z aa ng k s
+2	[ZONULA]	z aa n y ah l ah
+2	[ZONULAE]	z aa n y ah l aa
+2	[ZONULAR]	z aa n y ah l er
+2	[ZONULAS]	z aa n y ah l ah s
+2	[ZONULE]	z aa n w ah l
+2	[ZONULES]	z aa n y ah l z
+2	[ZOO]	z uw
+2	[ZOOCHORE]	z uw hh ao r
+2	[ZOOCHORES]	z uw hh er z
+2	[ZOODLE]	z uw d ah l
+2	[ZOODLES]	z uw d l z
+2	[ZOOECIA]	s uw ow s iy ah
+2	[ZOOECIUM]	s uw ah s iy z iy ah m
+2	[ZOOEY]	z ow iy
+2	[ZOOGAMETE]	z uw g ah m ey t
+2	[ZOOGAMETES]	z uw g ah m ey t s
+2	[ZOOGENIC]	z uw jh ah n ih t ih k
+2	[ZOOGENIES]	z uw jh ah n iy jh iy z
+2	[ZOOGENOUS]	z uw g ah n ah s
+2	[ZOOGENY]	z uw g ah n iy
+2	[ZOOGEOGRAPHER]	y uw s ow g er aa f ih k
+2	[ZOOGEOGRAPHERS]	y uw s ow g aa r ih f ao r ih ng
+2	[ZOOGEOGRAPHIC]	z uw g iy aa r g ih f ih k
+2	[ZOOGEOGRAPHICAL]	z uw jh ah p r ey jh ah k ah l
+2	[ZOOGEOGRAPHIES]	y uw jh ow g r ah f ey s iy
+2	[ZOOGEOGRAPHY]	y uw ow s g aa r ah f ey ih k
+2	[ZOOGLEA]	z uw g l iy ah
+2	[ZOOGLEAE]	z uw g l iy
+2	[ZOOGLEAL]	z uw g l iy ah
+2	[ZOOGLEAS]	y uw z g l iy ah z
+2	[ZOOGLOEA]	z ow ah g l iy ah
+2	[ZOOGLOEAE]	z uw g l iy ow
+2	[ZOOGLOEAL]	z uw g l iy ow
+2	[ZOOGLOEAS]	z ow g l ow p ah z
+2	[ZOOGLOEIC]	z uw g l ow y
+2	[ZOOGRAPHIES]	y uw g r ah f ay z iy z
+2	[ZOOGRAPHY]	y uw g r ae f s iy
+2	[ZOOID]	z ow oy d
+2	[ZOOIDAL]	z uw d ah l
+2	[ZOOIDS]	z uw ih d z
+2	[ZOOIER]	z uw iy er
+2	[ZOOIEST]	z uw iy ah s t
+2	[ZOOKEEPER]	z uw k iy p er
+2	[ZOOKEEPERS]	y uw k s p iy r ih ng z
+2	[ZOOKS]	z uh k s
+2	[ZOOLATER]	z uw l ey t er
+2	[ZOOLATERS]	s uw l ah t er z
+2	[ZOOLATRIES]	s uw l ah t r ay z
+2	[ZOOLATRY]	z ow aa l ah t r iy
+2	[ZOOLOGIC]	z ow l aa jh ih k
+2	[ZOOLOGICAL]	z uw l aa jh ih k ah l
+2	[ZOOLOGICALLY]	z ow jh aa l ah k ah l iy
+2	[ZOOLOGIES]	z ow l aa jh iy ow z
+2	[ZOOLOGIST]	z ow aa l ah jh ah s t
+2	[ZOOLOGISTS]	z ow aa l ah jh ah s t s
+2	[ZOOLOGY]	z ow aa l ah jh iy
+2	[ZOOM]	z uw m
+2	[ZOOMABLE]	z uw m ah b ah l
+2	[ZOOMANIA]	s uw m ow n iy ah
+2	[ZOOMANIAS]	s uw m aa n iy ah s
+2	[ZOOMED]	z uw m d
+2	[ZOOMER]	z uw m er
+2	[ZOOMERS]	z uw m er z
+2	[ZOOMETRIC]	z uw m ih r t iy k
+2	[ZOOMETRIES]	s uw m ah t r ay z
+2	[ZOOMETRY]	z uw m eh t r iy
+2	[ZOOMING]	z uw m ih ng
+2	[ZOOMORPH]	z uw m ao r p
+2	[ZOOMORPHIC]	z ow ah m ao r f ih k
+2	[ZOOMORPHISM]	z uw m er hh ih z m ah n t s
+2	[ZOOMORPHISMS]	z uw m er hh ih z m ih n z
+2	[ZOOMORPHS]	z uw m ao r f s
+2	[ZOOMS]	z uw m z
+2	[ZOON]	z ow aa n
+2	[ZOONAL]	z uw n ah l
+2	[ZOONED]	z uw n d
+2	[ZOONING]	z uw n ih ng
+2	[ZOONOSES]	z uh uw n ow s ih iy s
+2	[ZOONOSIS]	z ow aa n ah s ih s
+2	[ZOONOTIC]	z ow ah n aa t ih k
+2	[ZOONS]	z ow aa n z
+2	[ZOOPHILE]	z ow ah f ay l
+2	[ZOOPHILES]	s uw f ah l z
+2	[ZOOPHILIA]	z ow ah f ih l iy ah
+2	[ZOOPHILIAS]	s uw p iy l hh iy ah z
+2	[ZOOPHILIC]	z ow ah f ih l ih k
+2	[ZOOPHILIES]	s uw f ah l ay z ah z
+2	[ZOOPHILOUS]	z uw aa f ih l ah s
+2	[ZOOPHILY]	z uw f ah l iy
+2	[ZOOPHOBE]	z uw f ow b
+2	[ZOOPHOBES]	z uw f ow b z
+2	[ZOOPHOBIA]	z uw f ow b iy ah
+2	[ZOOPHOBIAS]	s uw f ow b iy ah z
+2	[ZOOPHYTE]	z ow ah f ay t
+2	[ZOOPHYTES]	z ow ah f ay t s
+2	[ZOOPHYTIC]	z uw p ih t ih k
+2	[ZOOPLANKTER]	z ow p l ao ng k t er
+2	[ZOOPLANKTERS]	z uw p l aa ng k t er z
+2	[ZOOPLANKTON]	z ow ah p l ae ng t ah n
+2	[ZOOPLANKTONIC]	z uw p l ah ng t aa k ih n s
+2	[ZOOPLANKTONS]	z ow p l aa ng k t ah n z
+2	[ZOOS]	z uw z
+2	[ZOOSPERM]	z ow ah s p er m
+2	[ZOOSPERMS]	z uw s p er m z
+2	[ZOOSPORANGIA]	z uw s ao r p aa zh ah n
+2	[ZOOSPORANGIUM]	z uw s ao r p ah g n aa m ih k
+2	[ZOOSPORE]	z ow ah s p ow r
+2	[ZOOSPORES]	z uw s p ao r z
+2	[ZOOSPORIC]	z uw s aa p r ah k
+2	[ZOOSTEROL]	z uw s t er ow l
+2	[ZOOSTEROLS]	s uw z er t ow l z
+2	[ZOOTECHNICAL]	s uw t ah k t eh n k ah l
+2	[ZOOTECHNICS]	s uw t ah k eh n t ih k s
+2	[ZOOTIER]	s uw t iy er
+2	[ZOOTIEST]	s uw t iy ah s t
+2	[ZOOTOMIC]	z uw t ow m ae k
+2	[ZOOTOMIES]	s uw t ow m ay z
+2	[ZOOTOMIST]	z uw t ow m ih s t
+2	[ZOOTOMISTS]	z uw t ow m ih s t s
+2	[ZOOTOMY]	z ow aa t ah m iy
+2	[ZOOTY]	z uw t iy
+2	[ZOOXANTHELLA]	z uw z ae n th eh l ah
+2	[ZOOXANTHELLAE]	z uw k s ae n th ah m ah n t
+2	[ZORI]	z ao r iy
+2	[ZORIL]	z ao r ah l
+2	[ZORILLA]	z ao r ih l ah
+2	[ZORILLAS]	z ao r ih l ah z
+2	[ZORILLE]	z ao r ih l
+2	[ZORILLES]	z ao r ih l z
+2	[ZORILLO]	z ao r ih l ow
+2	[ZORILLOS]	z ao r ih l ow z
+2	[ZORILS]	z ao r ah l z
+2	[ZORIS]	z ao r ih s
+2	[ZOSTER]	z aa s t er
+2	[ZOSTERS]	z aa s t er z
+2	[ZOUAVE]	z uw aa v
+2	[ZOUAVES]	z ow ey v z
+2	[ZOUK]	z uw k
+2	[ZOUKS]	z aw k s
+2	[ZOUNDS]	z aw n d z
+2	[ZOWEE]	z ow iy
+2	[ZOWIE]	z aw ih
+2	[ZOYSIA]	z ow y iy ah
+2	[ZOYSIAS]	z oy ow s ah
+2	[ZUCCHETTI]	z ah k eh t iy
+2	[ZUCCHETTO]	t s uh k eh t ow
+2	[ZUCCHETTOS]	z ah k eh t ow z
+2	[ZUCCHINI]	z uw k iy n iy
+2	[ZUCCHINIS]	z uw k iy n iy z
+2	[ZUGZWANG]	z ah g z w ae ng
+2	[ZUGZWANGS]	z ah g z aa n f s
+2	[ZUKE]	z uw k
+2	[ZUKES]	z uw k s
+2	[ZUPPA]	z uw p ah
+2	[ZUPPAS]	z uw p ah z
+2	[ZUZ]	z ah z
+2	[ZUZIM]	z uw z ah m
+2	[ZWIEBACK]	t s v iy b ay k
+2	[ZWIEBACKS]	z w iy b ae k s
+2	[ZWITTERION]	t s v ih t ah r ay ah n
+2	[ZWITTERIONIC]	z w ih t er sh iy n ih ng
+2	[ZWITTERIONS]	z w ih t r iy ah n z
+2	[ZYDECO]	z ay d ah k ow
+2	[ZYDECOS]	z ay d eh k ow s
+2	[ZYGAPOPHYSES]	z ay g ae f ah p iy z ih ng
+2	[ZYGAPOPHYSIS]	z ay g ah p aa f ih s ih s
+2	[ZYGODACTYL]	z ay g aa l ah d ih k t
+2	[ZYGODACTYLOUS]	z ey g ow d ae k t ah l ah s
+2	[ZYGOID]	z ih g oy d
+2	[ZYGOMA]	z ay g ow m ah
+2	[ZYGOMAS]	z ay g ow m ah z
+2	[ZYGOMATA]	z ey g ow m ae t ah m
+2	[ZYGOMATIC]	z ay g ah m ae t ih k
+2	[ZYGOMATICS]	z ay g ah m ae t ih k s
+2	[ZYGOMORPHIC]	z ay g aa r m ah f ih k
+2	[ZYGOMORPHIES]	z ih g aa m f er iy z
+2	[ZYGOMORPHY]	z ay g ah m ao r f iy
+2	[ZYGOSE]	z ih g ow s
+2	[ZYGOSES]	z ih g ah s ih z
+2	[ZYGOSIS]	z ay g ow s ah s
+2	[ZYGOSITIES]	z ay g ow s ah t iy z
+2	[ZYGOSITY]	z ay g aa s ah t iy
+2	[ZYGOSPORE]	z ih g ow s p ow er
+2	[ZYGOSPORES]	z ih g ow s p ow er z
+2	[ZYGOTE]	z ay g ow t
+2	[ZYGOTENE]	z ih g ah t ow n
+2	[ZYGOTENES]	z ih g ah t iy n z
+2	[ZYGOTES]	z ih g ah t s
+2	[ZYGOTIC]	z ay g aa t ih k
+2	[ZYGOTICALLY]	z ay g aa t ih k l iy
+2	[ZYMASE]	z ih m ey z
+2	[ZYMASES]	z ih m s ah z
+2	[ZYME]	z ay m
+2	[ZYMES]	z ay m z
+2	[ZYMOGEN]	z ih m ah jh ah n
+2	[ZYMOGENE]	z ih m ah jh iy n
+2	[ZYMOGENES]	z ih m ah jh ah n ah s
+2	[ZYMOGENIC]	z ih m ah jh ah n ih k
+2	[ZYMOGENS]	z ih m ah jh ah n z
+2	[ZYMOGRAM]	z ay m ah g r ae m
+2	[ZYMOGRAMS]	z ay m aa r g ah m z
+2	[ZYMOLOGIC]	z ih m ah l aa jh ih k
+2	[ZYMOLOGIES]	z ih m ah l ow jh iy z
+2	[ZYMOLOGY]	z ay m aa l ah jh iy
+2	[ZYMOLYSES]	z ih m ah s l ay z ah z
+2	[ZYMOLYSIS]	z ay m aa l ih s ih s
+2	[ZYMOLYTIC]	z ih m ah l ih t ih k
+2	[ZYMOMETER]	z ih m ah m eh t er
+2	[ZYMOMETERS]	z ih m ah m eh t er z
+2	[ZYMOSAN]	z ay m s ah s
+2	[ZYMOSANS]	z ay m ow s ah n z
+2	[ZYMOSES]	z ih m s ow z
+2	[ZYMOSIS]	z ay m ow s ah s
+2	[ZYMOTIC]	z ay m aa t ih k
+2	[ZYMURGIES]	z ih m er jh iy z
+2	[ZYMURGY]	z ay m er jh iy
+2	[ZYZZYVA]	z ih z ih v ah
+2	[ZYZZYVAS]	z ih z iy v ah z
+2	[ZZZ]	z

@@ -1,0 +1,3449 @@
+0	[<s>]	sil
+1	[</s>]	sil
+2	[KA]	k aa
+2	[KAAL]	k aa l
+2	[KAAMA]	k aa m ah
+2	[KAAMAS]	k aa m ah z
+2	[KAAMCHOR]	k ae m hh ao r
+2	[KAAMCHORS]	k ae m hh ao r z
+2	[KAAS]	k aa s
+2	[KAASES]	k aa z ah s
+2	[KAB]	k ae b
+2	[KABAB]	k ae b ah b
+2	[KABABBED]	k ah b ae b d
+2	[KABABBING]	k ah b ae b ih ng
+2	[KABABS]	k ae b ah b z
+2	[KABADDI]	k ah b ah d iy
+2	[KABADDIS]	k ah b ae d ih s
+2	[KABAKA]	k ah b aa k ah
+2	[KABAKAS]	k ah b aa k ah z
+2	[KABALA]	k ah b aa l ah
+2	[KABALAS]	k ah b aa l ah s
+2	[KABALISM]	k ae b ah l ih z ah m
+2	[KABALISMS]	k ae b ah l ih z ah m z
+2	[KABALIST]	k ae b ah l ah s t
+2	[KABALISTIC]	k ah b ae l ih s t ih k
+2	[KABALISTS]	k ae b ah l ah s t s
+2	[KABAR]	k ae b er
+2	[KABARAGOYA]	k aa b er iy aa g ow
+2	[KABARAGOYAS]	k aa b er aa g ah z
+2	[KABARS]	k ae b er z
+2	[KABAYA]	k ah b ay ah
+2	[KABAYAS]	k ah b ay ah z
+2	[KABBALA]	k ah b aa l ah
+2	[KABBALAH]	k ah b aa l ah
+2	[KABBALAHS]	k ah b aa l ah
+2	[KABBALAS]	k ah b aa l ah z
+2	[KABBALISM]	k ae b ah l ah z ah m
+2	[KABBALISMS]	k ae b ah l ah s ih z ah m
+2	[KABBALIST]	k ae b ah l ah s t
+2	[KABBALISTIC]	k ay b ah l ih s t ih k
+2	[KABBALISTS]	k ae b ah l ah s t s
+2	[KABELE]	k ah b eh l iy
+2	[KABELES]	k ah b iy l z
+2	[KABELJOU]	k aa b ah l y aw
+2	[KABELJOUS]	k ah b eh l ah jh ah s
+2	[KABELJOUW]	k ah b eh l hh aw
+2	[KABELJOUWS]	k ey b ah l hh aw s
+2	[KABIKI]	k ah b iy ch iy
+2	[KABIKIS]	k ah b iy k ih s
+2	[KABLOOEY]	k ae b l uw iy
+2	[KABLOOEYS]	k ae b l ah w iy z
+2	[KABLOOIE]	k ah b l uw iy
+2	[KABLOOIES]	k ae b l oy z
+2	[KABLOONA]	k ah b l uw n ah
+2	[KABLOONAS]	k ae b l uw n ah z
+2	[KABLOONAT]	k ae b l ah n aa t
+2	[KABOB]	k ae b ow
+2	[KABOBBED]	k ae b ow b d
+2	[KABOBBING]	k ah b ao b ih ng
+2	[KABOBS]	k ae b ah b z
+2	[KABOCHA]	k ah b aa ch ah
+2	[KABOCHAS]	k ah b aa ch ah z
+2	[KABOODLE]	k ae b ow d
+2	[KABOODLES]	k ae b ow d ah l z
+2	[KABOOM]	k ah b uw m
+2	[KABOOMS]	k ae b uw m z
+2	[KABS]	k ae b z
+2	[KABUKI]	k ah b uw k iy
+2	[KABUKIS]	k ah b uw k ih s
+2	[KACCHA]	k ae k ah
+2	[KACCHAS]	k ae k ah z
+2	[KACHA]	k ae ch ah
+2	[KACHAHARI]	k ae k hh aa r aa iy
+2	[KACHAHARIS]	k ae k ah hh aa r eh z
+2	[KACHAHRI]	k aa ch aa r iy
+2	[KACHAHRIS]	k ah hh ae r ih ch ah z
+2	[KACHCHA]	k aa ch ah
+2	[KACHERI]	k ah sh eh r iy
+2	[KACHERIS]	k ah hh eh r ih s
+2	[KACHINA]	k ah ch iy n ah
+2	[KACHINAS]	k ah sh iy n ah z
+2	[KACHORI]	k ah hh ao r iy
+2	[KACHORIS]	k aa k er ih s
+2	[KACHUMBER]	k ah k ah m er
+2	[KACHUMBERS]	k ah k uw m er z
+2	[KACK]	k ae k
+2	[KACKS]	k ae k s
+2	[KADAI]	k aa d iy
+2	[KADAIS]	k ah d ey
+2	[KADAITCHA]	k aa d ch ay k ah
+2	[KADAITCHAS]	k ae d ch ah ch ah z
+2	[KADDISH]	k ae d ih sh
+2	[KADDISHES]	k ae d ih sh ih z
+2	[KADDISHIM]	k ae d ih hh ay m
+2	[KADE]	k ey d
+2	[KADES]	k ey d z
+2	[KADI]	k aa d iy
+2	[KADIS]	k ey d ih s
+2	[KAE]	k ey
+2	[KAED]	k ey d
+2	[KAEING]	k iy ih ng
+2	[KAES]	k ey z
+2	[KAF]	k ae f
+2	[KAFFEEKLATSCH]	k ae f ih k ah l ah th
+2	[KAFFEEKLATSCHES]	k ae f ih k ah l ah s t s
+2	[KAFFIYAH]	k ae f iy ah
+2	[KAFFIYAHS]	k aa f iy ey ah z
+2	[KAFFIYEH]	k ae f iy ih hh
+2	[KAFFIYEHS]	k ae f iy ih sh ih z
+2	[KAFILA]	k ah f iy l ah
+2	[KAFILAS]	k ae f ih l ah s
+2	[KAFS]	k ae f s
+2	[KAFTAN]	k ae f t ae n
+2	[KAFTANS]	k ae f t ah n z
+2	[KAFUFFLE]	k ae f ah f ah l
+2	[KAFUFFLES]	k ae f ah l f s
+2	[KAGO]	k aa g ow
+2	[KAGOOL]	k ae g uh l
+2	[KAGOOLS]	k ah g uw l z
+2	[KAGOS]	k aa g ow s
+2	[KAGOUL]	k ah g uw l
+2	[KAGOULE]	k ah g uw l
+2	[KAGOULES]	k ah g uw l z
+2	[KAGOULS]	k ae g ah l z
+2	[KAGU]	k aa g uw
+2	[KAGUS]	k aa g ah s
+2	[KAHAL]	k ah hh aa l
+2	[KAHALS]	k ah hh aa l z
+2	[KAHAWAI]	k aa hh aa w aa
+2	[KAHAWAIS]	k ah hh aa w eh z
+2	[KAHIKATEA]	k ah hh ih k ah t eh ah
+2	[KAHIKATEAS]	k aa hh iy k aa t ih k ah s
+2	[KAHIKATOA]	k aa hh ih k aa t ah k ah
+2	[KAHIKATOAS]	k aa hh iy k aa t ah k ah z
+2	[KAHUNA]	k ah hh uw n ah
+2	[KAHUNAS]	k ah hh uw n ah z
+2	[KAI]	k ay
+2	[KAIAK]	k ey ah k iy
+2	[KAIAKED]	k ay ah k ey d
+2	[KAIAKING]	k ay ah k ey ih ng
+2	[KAIAKS]	k ey ah k s
+2	[KAID]	k aa iy d
+2	[KAIDS]	k ey d z
+2	[KAIE]	k ay
+2	[KAIES]	k ay z
+2	[KAIF]	k iy f
+2	[KAIFS]	k ey f s
+2	[KAIK]	k ey k
+2	[KAIKA]	k ey k ah
+2	[KAIKAI]	k ey k ey
+2	[KAIKAIS]	k ay k ey z
+2	[KAIKAS]	k ey k ah z
+2	[KAIKAWAKA]	k ey k ah w aa k ah
+2	[KAIKAWAKAS]	k ey k ah w aa k ah z
+2	[KAIKOMAKO]	k aa k ow m ow k ow
+2	[KAIKOMAKOS]	k aa k ow m ow k ow z
+2	[KAIKS]	k ey k s
+2	[KAIL]	k ey l
+2	[KAILS]	k ey l z
+2	[KAILYAIRD]	k ey l y aa r d
+2	[KAILYAIRDS]	k ey l y aa r d z
+2	[KAILYARD]	k ey l y aa r d
+2	[KAILYARDS]	k ey l y aa r d z
+2	[KAIM]	k ey m
+2	[KAIMAKAM]	k ay m ah k aa m
+2	[KAIMAKAMS]	k ay m ey k ah z
+2	[KAIMS]	k ey m z
+2	[KAIN]	k ey n
+2	[KAING]	k ey ng
+2	[KAINGA]	k ey ng g ah
+2	[KAINGAS]	k ey ng g ah s
+2	[KAINIT]	k ey n ih t
+2	[KAINITE]	k ah n iy t ah
+2	[KAINITES]	k ah n ay t ah s
+2	[KAINITS]	k ey n ah t s
+2	[KAINOGENESES]	k aa n y ah jh iy n ah s ah z
+2	[KAINOGENESIS]	k aa n y ah jh iy n ah s ah s
+2	[KAINOGENETIC]	k ey n ow jh eh n t ih k ih
+2	[KAINS]	k ey n z
+2	[KAIROMONE]	k ay r ah m ow n
+2	[KAIROMONES]	k eh r ah m ow n z
+2	[KAIS]	k ey z
+2	[KAISER]	k ay z er
+2	[KAISERDOM]	k ay s er d aa m
+2	[KAISERDOMS]	k ay s er d aa m z
+2	[KAISERIN]	k ay z er ih n
+2	[KAISERINS]	k ay z er ih n z
+2	[KAISERISM]	k ay z er ih z ah m
+2	[KAISERISMS]	k ay z er ih z ah m z
+2	[KAISERS]	k ay z ah z
+2	[KAISERSHIP]	k ay z er sh ih p
+2	[KAISERSHIPS]	k ay z er sh ih p s
+2	[KAIZEN]	k ay z ah n
+2	[KAIZENS]	k ey z ah n z
+2	[KAJAWAH]	k ah jh aa w ah
+2	[KAJAWAHS]	k ah jh aa w ah
+2	[KAJEPUT]	k ey jh p ah t
+2	[KAJEPUTS]	k ey jh p ah t s
+2	[KAK]	k ae k
+2	[KAKA]	k aa k ah
+2	[KAKAPO]	k aa k ah p ow
+2	[KAKAPOS]	k aa k aa p ow z
+2	[KAKARIKI]	k aa k er iy k iy
+2	[KAKARIKIS]	k ah k aa r ih k ih s
+2	[KAKAS]	k aa k aa z
+2	[KAKEMONO]	k aa k ey m ow n ow
+2	[KAKEMONOS]	k ae k ih m ow n ow z
+2	[KAKI]	k aa k iy
+2	[KAKIEMON]	k aa k iy ey m aa n
+2	[KAKIEMONS]	k ae k iy m ow n z
+2	[KAKIS]	k ae k ih s
+2	[KAKISTOCRACIES]	k ae k ih s t aa k r ah s ih z
+2	[KAKISTOCRACY]	k ae k ih s t aa k r ah s ih
+2	[KAKIVAK]	k ae k ih v ae k
+2	[KAKIVAKS]	k ae k ih v ae k s
+2	[KAKODYL]	k ae k ah d ih l
+2	[KAKODYLS]	k ae k ah d ih s l iy
+2	[KAKS]	k ae k s
+2	[KAKURO]	k aa k uh ah r ow
+2	[KAKUROS]	k ae k y er ow z
+2	[KALAM]	k ae l ah m
+2	[KALAMANSI]	k ae l ah m ae n z iy
+2	[KALAMATA]	k ae l ah m aa t ah
+2	[KALAMATAS]	k ae l ah m aa t ah z
+2	[KALAMDAN]	k ae l ah m d ah n
+2	[KALAMDANS]	k ae l ah m d ah n z
+2	[KALAMKARI]	k ae l ah m aa k r iy
+2	[KALAMKARIS]	k ae l ah m aa k er ih s
+2	[KALAMS]	k aa l ah m z
+2	[KALANCHOE]	k ae l ah n k ow ih
+2	[KALANCHOES]	k ae l ah n k ow z
+2	[KALASHNIKOV]	k ah l ae sh n ih k aa v
+2	[KALASHNIKOVS]	k ah l ae sh n ah k ah s
+2	[KALE]	k ey l
+2	[KALEIDOPHONE]	k ae l ah d ey hh ow n ow
+2	[KALEIDOPHONES]	k ae l ah d ey hh ow n ih s
+2	[KALEIDOSCOPE]	k ah l ay d ah s k ow p
+2	[KALEIDOSCOPES]	k ah l ay d ah s k ow p s
+2	[KALEIDOSCOPIC]	k ah l ay d ah s k aa p ih k
+2	[KALENDAR]	k ae l ah n d er
+2	[KALENDARED]	k ae l ah n d er d
+2	[KALENDARING]	k ae l ah n d er ih ng
+2	[KALENDARS]	k ae l ah n d er z
+2	[KALENDS]	k ae l eh n d z
+2	[KALES]	k ey l s
+2	[KALEWIFE]	k ae l ah w ay f
+2	[KALEWIVES]	k ae l ah w ay v z
+2	[KALEYARD]	k ey l y aa r d
+2	[KALEYARDS]	k ey l y aa r d z
+2	[KALI]	k aa l iy
+2	[KALIAN]	k ae l iy ah n
+2	[KALIANS]	k ae l iy ah n z
+2	[KALIF]	k ae l ih f
+2	[KALIFATE]	k ae l ah f ey t
+2	[KALIFATES]	k ae l ah f ey t s
+2	[KALIFS]	k ae l ih f s
+2	[KALIMBA]	k ah l ih m b ah
+2	[KALIMBAS]	k ah l ih m b ah z
+2	[KALINITE]	k ah l ih n ah t
+2	[KALINITES]	k ae l ah n ay t s
+2	[KALIPH]	k ae l ah f
+2	[KALIPHATE]	k ae l ah f ey t
+2	[KALIPHATES]	k ae l ah f ey t s
+2	[KALIPHS]	k ae l ah f ih z
+2	[KALIS]	k ae l ih s
+2	[KALIUM]	k ae l iy ah m
+2	[KALIUMS]	k ae l iy ah m z
+2	[KALLIDIN]	k ae l ah d ah n
+2	[KALLIDINS]	k ae l ah d ah n z
+2	[KALLIKREIN]	k ae l ah k r iy ih n
+2	[KALLIKREINS]	k ae l ah k w ih n er z
+2	[KALLITYPE]	k ao l ah t ay p
+2	[KALLITYPES]	k ao l ah t ay p s
+2	[KALMIA]	k aa l m iy ah
+2	[KALMIAS]	k aa l m iy ah z
+2	[KALONG]	k ae l ao ng
+2	[KALONGS]	k ae l ah ng z
+2	[KALONJI]	k ah l aa n jh iy
+2	[KALONJIS]	k ah l aa n jh ih s
+2	[KALOOKI]	k ah l uw k iy
+2	[KALOOKIE]	k ae l ah k oy
+2	[KALOOKIES]	k ae l ah k oy z
+2	[KALOOKIS]	k ae l uw k iy z
+2	[KALOTYPE]	k ae l ah t ay p
+2	[KALOTYPES]	k ae l ah t ay p s
+2	[KALPA]	k ah l p ah
+2	[KALPAC]	k ae l p ae k
+2	[KALPACS]	k ae l p ae k s
+2	[KALPAK]	k ae l p ae k
+2	[KALPAKS]	k ae l p ae k s
+2	[KALPAS]	k ae l p ah s
+2	[KALPIS]	k ae l p ih s
+2	[KALPISES]	k ae l p ay z ah z
+2	[KALSOMINE]	k aa l z ow m iy n iy
+2	[KALSOMINED]	k ae l z ah m ay n d
+2	[KALSOMINES]	k ae l s ah m iy n z
+2	[KALSOMINING]	k ae l z ah m ay n ih ng
+2	[KALUKI]	k ah l uw k iy
+2	[KALUKIS]	k ah l uw k ih s
+2	[KALUMPIT]	k ae l ah m p t
+2	[KALUMPITS]	k ae l ah m p t s
+2	[KALYPTRA]	k ah l ih p r ah t ah
+2	[KALYPTRAS]	k ah l ih p r ah t s
+2	[KAM]	k ae m
+2	[KAMA]	k aa m ah
+2	[KAMAAINA]	k aa m ah n iy ah
+2	[KAMAAINAS]	k aa m ah y aa n ah z
+2	[KAMABOKO]	k aa m ah b ow k ow
+2	[KAMABOKOS]	k aa m ah b ow k ow z
+2	[KAMACITE]	k aa m ah s ay t
+2	[KAMACITES]	k aa m ah s ay t s
+2	[KAMAHI]	k aa m aa hh iy
+2	[KAMAHIS]	k aa m ah hh ih s
+2	[KAMALA]	k ah m l ah
+2	[KAMALAS]	k aa m ah l ah s
+2	[KAMAS]	k aa m ah s
+2	[KAMCHOR]	k ae m k er
+2	[KAMCHORS]	k ae m k er z
+2	[KAME]	k ey m
+2	[KAMEES]	k ah m iy z
+2	[KAMEESES]	k ah m iy s iy z
+2	[KAMEEZ]	k ah m iy z
+2	[KAMEEZES]	k ae m ah z iy z
+2	[KAMELA]	k ah m iy l ah
+2	[KAMELAS]	k ae m ah l ah s
+2	[KAMELAUKION]	k ae m ah l ao k y ah n ah l
+2	[KAMELAUKIONS]	k ae m ah l ao k y ah n ah s
+2	[KAMERAD]	k ae m er ae d
+2	[KAMERADED]	k ae m er d ey d
+2	[KAMERADING]	k ae m er d ay ih ng
+2	[KAMERADS]	k ae m er ae d z
+2	[KAMES]	k ey m z
+2	[KAMI]	k aa m iy
+2	[KAMICHI]	k aa m iy ch iy
+2	[KAMICHIS]	k ae m ah k ih s
+2	[KAMIK]	k aa m ih k
+2	[KAMIKAZE]	k aa m ah k aa z iy
+2	[KAMIKAZES]	k ae m ah k ey z ih z
+2	[KAMIKS]	k ae m ih k s
+2	[KAMILA]	k ah m iy l ah
+2	[KAMILAS]	k ah m iy l ah s
+2	[KAMIS]	k ae m ih s
+2	[KAMISES]	k ah m iy s ih z
+2	[KAMME]	k ae m
+2	[KAMOKAMO]	k aa m ow k aa m ow
+2	[KAMOKAMOS]	k aa m ow k aa m ow s
+2	[KAMOTIK]	k ah m aa t ih k
+2	[KAMOTIKS]	k ah m aa t ih k s
+2	[KAMOTIQ]	k ah m aa t ih k
+2	[KAMOTIQS]	k ah m aa t ih k s
+2	[KAMPONG]	k aa m p ao ng
+2	[KAMPONGS]	k ae m p ao ng z
+2	[KAMSEEN]	k ah m s iy n
+2	[KAMSEENS]	k ae m s iy n z
+2	[KAMSIN]	k ae m s ih n
+2	[KAMSINS]	k ae m s ah n z
+2	[KANA]	k ae n ah
+2	[KANAE]	k ae n ey
+2	[KANAES]	k ey n z
+2	[KANAMYCIN]	k ae n ah m ay s ih n
+2	[KANAMYCINS]	k ae n ah m ih s ah n z
+2	[KANAS]	k aa n ah z
+2	[KANBAN]	k ae n b ae n
+2	[KANBANS]	k ae n b ah n z
+2	[KANDIES]	k ae n d iy z
+2	[KANDY]	k ae n d iy
+2	[KANE]	k ey n
+2	[KANEH]	k ae n iy
+2	[KANEHS]	k ae n ih s
+2	[KANES]	k ey n z
+2	[KANG]	k ae ng
+2	[KANGA]	k ae ng g ah
+2	[KANGAROO]	k ae ng g er uw
+2	[KANGAROOED]	k ae ng g er uw d
+2	[KANGAROOING]	k ae ng g er ay w ih ng
+2	[KANGAROOS]	k ae ng g er uw z
+2	[KANGAS]	k ae ng g ah z
+2	[KANGHA]	k ae ng hh ah
+2	[KANGHAS]	k ae ng hh ah z
+2	[KANGS]	k ae ng z
+2	[KANJI]	k ae n jh iy
+2	[KANJIS]	k ae n jh iy z
+2	[KANJOOS]	k ae n jh uw z
+2	[KANJOOSES]	k ae n jh uw s ih z
+2	[KANJUS]	k ae n jh ah s
+2	[KANJUSES]	k ae n jh uw s ih z
+2	[KANKAR]	k ae ng k er
+2	[KANKARS]	k ae ng k er z
+2	[KANS]	k ae n z
+2	[KANSES]	k ae n z ah z
+2	[KANT]	k ae n t
+2	[KANTAR]	k ah n t aa
+2	[KANTARS]	k ae n t er z
+2	[KANTED]	k ae n t ah d
+2	[KANTELA]	k aa n t eh l ah
+2	[KANTELAS]	k ah n t eh l ah z
+2	[KANTELE]	k ae n t ah l ah
+2	[KANTELES]	k ae n t ah l z
+2	[KANTEN]	k ae n t ah n
+2	[KANTENS]	k ae n t ah n z
+2	[KANTHA]	k ae n th ah
+2	[KANTHAROI]	k aa n th r aa y ow
+2	[KANTHAROS]	k ae n th er ow z
+2	[KANTHAS]	k ae n th ah z
+2	[KANTIKOY]	k ae n t ih k oy
+2	[KANTIKOYED]	k ae n t ih k oy d
+2	[KANTIKOYING]	k ae n t ih k ao ng ay k
+2	[KANTIKOYS]	k ae n t ih k ow z
+2	[KANTING]	k ae n t ih ng
+2	[KANTS]	k ae n t s
+2	[KANUKA]	k ah n uw k ah
+2	[KANUKAS]	k ah n uw k ah z
+2	[KANZU]	k ae n z uw
+2	[KANZUS]	k ae n z ah s
+2	[KAOLIANG]	k ah l ay ah ng
+2	[KAOLIANGS]	k ow l iy ah ng z
+2	[KAOLIN]	k aw l ih n
+2	[KAOLINE]	k ow l iy n iy
+2	[KAOLINES]	k aw l ay n z
+2	[KAOLINIC]	k ow l ih n ih k
+2	[KAOLINISE]	k aa l ah n ay z
+2	[KAOLINISED]	k aa l ah n ay z d
+2	[KAOLINISES]	k aa l ah n ay z ih z
+2	[KAOLINISING]	k aw ah l ay n ih s ih ng
+2	[KAOLINITE]	k ah l ih n ah t
+2	[KAOLINITES]	k ah l ih n ah t s
+2	[KAOLINITIC]	k ow l iy n ih t ih k
+2	[KAOLINIZE]	k aa l ah n ay z
+2	[KAOLINIZED]	k aa l ah n ay z d
+2	[KAOLINIZES]	k aa l ah n ay z ih z
+2	[KAOLINIZING]	k aw l ay z ih n ih ng z
+2	[KAOLINOSES]	k ow l iy n ow z ah n z
+2	[KAOLINOSIS]	k ow l iy n ow s ah n z
+2	[KAOLINS]	k aa l ah n z
+2	[KAON]	k ey aa n
+2	[KAONIC]	k aa ah n ih k
+2	[KAONS]	k ao n z
+2	[KAPA]	k aa p ah
+2	[KAPAS]	k aa p ah z
+2	[KAPEEK]	k ey p iy k
+2	[KAPELLMEISTER]	k ah p eh m ah l s t er
+2	[KAPELLMEISTERS]	k ae p ah m eh l t er z
+2	[KAPEYKA]	k ah p iy k ah
+2	[KAPH]	k aa f
+2	[KAPHS]	k ae f s
+2	[KAPOK]	k ey p aa k
+2	[KAPOKS]	k ey p aa k s
+2	[KAPOW]	k ah p aw
+2	[KAPOWS]	k ae p ow z
+2	[KAPPA]	k ae p ah
+2	[KAPPAS]	k ae p ah s
+2	[KAPU]	k aa p uw
+2	[KAPUKA]	k ah p uw k ah
+2	[KAPUKAS]	k ah p uw k ah z
+2	[KAPUS]	k ey p ah s
+2	[KAPUT]	k ah p uh t
+2	[KAPUTT]	k ae p ah t
+2	[KARA]	k eh r ah
+2	[KARABINER]	k eh r ah b iy n er
+2	[KARABINERS]	k eh r ah b iy n er z
+2	[KARAHI]	k ah r ay
+2	[KARAHIS]	k er ae hh ih s
+2	[KARAISM]	k ae r ah ih z ah m
+2	[KARAISMS]	k er ey z m ih z
+2	[KARAIT]	k eh r ah t
+2	[KARAITS]	k er ay t s
+2	[KARAKA]	k aa r aa k ah
+2	[KARAKAS]	k eh r ah k ah s
+2	[KARAKIA]	k er aa k iy ah
+2	[KARAKIAS]	k er ae k iy ah z
+2	[KARAKUL]	k eh r ah k y uw l
+2	[KARAKULS]	k eh r ah k aw l z
+2	[KARAMU]	k er ae m uw
+2	[KARAMUS]	k er ae m ah s
+2	[KARANGA]	k er aa ng g ah
+2	[KARANGAED]	k eh r ah n jh d
+2	[KARANGAING]	k er ae ng g ih n
+2	[KARANGAS]	k er ae ng g ah s
+2	[KARAOKE]	k eh r iy ow k iy
+2	[KARAOKES]	k er uw k iy z
+2	[KARAS]	k aa r ah z
+2	[KARAT]	k eh r ah t
+2	[KARATE]	k er aa t iy
+2	[KARATEIST]	k eh r ah t ay t s
+2	[KARATEISTS]	k eh r ah t ay s t s
+2	[KARATEKA]	k eh r ah t eh k ah
+2	[KARATEKAS]	k eh r ah t eh k ah s
+2	[KARATES]	k er ey t s
+2	[KARATS]	k ae r ah t
+2	[KAREAREA]	k er iy r iy ah
+2	[KAREAREAS]	k er iy r iy z
+2	[KARENGO]	k eh r g ah n ow
+2	[KARENGOS]	k eh r g ah n ow s
+2	[KARITE]	k eh r ay t
+2	[KARITES]	k eh r ih t s
+2	[KARK]	k aa r k
+2	[KARKED]	k aa r k t
+2	[KARKING]	k aa r k ih ng
+2	[KARKS]	k aa r k s
+2	[KARMA]	k aa r m ah
+2	[KARMAS]	k aa m ah z
+2	[KARMIC]	k aa r m ih k
+2	[KARMICALLY]	k aa r m ih k l iy
+2	[KARN]	k aa r n
+2	[KARNS]	k aa r n z
+2	[KARO]	k aa r ow
+2	[KAROO]	k ah r uw
+2	[KAROOS]	k er uw z
+2	[KARORO]	k er ao r ow
+2	[KAROROS]	k er ao r ow s
+2	[KAROS]	k aa r ow s
+2	[KAROSHI]	k ah r ow sh iy
+2	[KAROSHIS]	k er aa sh ih s
+2	[KAROSS]	k eh r ah s
+2	[KAROSSES]	k er aa s ah s
+2	[KARRI]	k eh r iy
+2	[KARRIS]	k ae r ih s
+2	[KARROO]	k aa r ow
+2	[KARROOS]	k aa r ow z
+2	[KARSEY]	k aa z iy
+2	[KARSEYS]	k aa z iy
+2	[KARSIES]	k aa z iy
+2	[KARST]	k aa r s t
+2	[KARSTIC]	k aa r s t ih k
+2	[KARSTIFICATION]	k aa r s t ah f ah k ey sh ah n
+2	[KARSTIFICATIONS]	k aa r s t ah f ah k ey sh ah n z
+2	[KARSTIFIED]	k aa r s t ah f ay t
+2	[KARSTIFIES]	k aa r s t ah f ay z
+2	[KARSTIFY]	k aa r s t ah f ay
+2	[KARSTIFYING]	k aa r s t ah f ay ih ng
+2	[KARSTS]	k aa r s t s
+2	[KARSY]	k aa z iy
+2	[KART]	k aa r t
+2	[KARTER]	k aa r t er
+2	[KARTERS]	k aa r t er z
+2	[KARTING]	k aa t ih ng
+2	[KARTINGS]	k aa r t ih ng z
+2	[KARTS]	k aa r t s
+2	[KARUHIRUHI]	k aa r uw hh ih r iy ah
+2	[KARUHIRUHIS]	k aa r uw hh ih r iy ah s
+2	[KARYOGAMIC]	k eh r iy ow g ae m ih k
+2	[KARYOGAMIES]	k eh r iy ow g ey m iy k aw s
+2	[KARYOGAMY]	k eh r iy ow g ey m iy ah n
+2	[KARYOGRAM]	k eh r iy aa g r ah m
+2	[KARYOGRAMS]	k eh r iy g aa r m ah s
+2	[KARYOKINESES]	k eh r iy ow k ay ah n s ih z
+2	[KARYOKINESIS]	k eh r iy ow k ay ah n s ih s
+2	[KARYOKINETIC]	k eh r iy ow k ah t ih n ih k
+2	[KARYOLOGIC]	k eh r iy ow l aa jh ih k
+2	[KARYOLOGICAL]	k eh r iy ow l ey jh ih k ah l
+2	[KARYOLOGIES]	k eh r iy ow g ey l iy z
+2	[KARYOLOGIST]	k eh r iy ow l ay jh ah s t
+2	[KARYOLOGISTS]	k eh r iy ow l ay jh ah s t s
+2	[KARYOLOGY]	k ae r iy aa l ah jh iy
+2	[KARYOLYMPH]	k eh r iy ah l m ih f
+2	[KARYOLYMPHS]	k eh r iy ah l ih f s
+2	[KARYOLYSES]	k eh r iy ow l ih s ih z
+2	[KARYOLYSIS]	k eh r iy ow l ih s ih s
+2	[KARYOLYTIC]	k eh r iy ow l ih t ih k
+2	[KARYOMAPPING]	k eh r iy ow m ae p ih ng
+2	[KARYOMAPPINGS]	k eh r iy ow m ae p ih s ih ng
+2	[KARYON]	k ae r iy ah n
+2	[KARYONS]	k eh r iy ah n z
+2	[KARYOPLASM]	k eh r iy ow p ae l ah s ah z
+2	[KARYOPLASMIC]	k eh r iy ow p ae l s ah m ih s
+2	[KARYOPLASMS]	k eh r iy ow p l ey s ah m z
+2	[KARYOSOME]	k eh r iy ow s ey m
+2	[KARYOSOMES]	k eh r iy ow s ey m z
+2	[KARYOTIN]	k eh r iy ah t ah n
+2	[KARYOTINS]	k eh r iy ah t ah n z
+2	[KARYOTYPE]	k ae r ih ah t ay p
+2	[KARYOTYPED]	k eh r iy ow t ay p t
+2	[KARYOTYPES]	k eh r iy ah t ay p s
+2	[KARYOTYPIC]	k eh r iy ow t ay k p ah s
+2	[KARYOTYPICAL]	k eh r iy ow t ih p ih k ah l
+2	[KARYOTYPICALLY]	k eh r iy ow t eh p ih k l iy
+2	[KARYOTYPING]	k eh r iy ah t ay p ih ng
+2	[KARZIES]	k aa z iy
+2	[KARZY]	k aa z iy
+2	[KAS]	k ae s
+2	[KASBAH]	k ae s b ah
+2	[KASBAHS]	k ae s b ah hh ah s
+2	[KASES]	k ey s ah z
+2	[KASHA]	k aa sh ah
+2	[KASHAS]	k ae sh ah z
+2	[KASHER]	k aa sh er
+2	[KASHERED]	k ae sh er d
+2	[KASHERING]	k ae sh ah r ih ng
+2	[KASHERS]	k ae sh er z
+2	[KASHMIR]	k ae sh m ih r
+2	[KASHMIRS]	k ae sh m er z
+2	[KASHRUS]	k ae sh r ah s
+2	[KASHRUSES]	k ae sh r ah s ih z
+2	[KASHRUT]	k aa sh r ah s
+2	[KASHRUTH]	k ae sh r uw th
+2	[KASHRUTHS]	k ae sh r ah s t
+2	[KASHRUTS]	k ae sh r ah t s
+2	[KASME]	k ae s ah m
+2	[KAT]	k ae t
+2	[KATA]	k ae t ah
+2	[KATABASES]	k ae t ah b ey s ih z
+2	[KATABASIS]	k ah t ae b ah s ih s
+2	[KATABATIC]	k ae t ah b ae t ih k
+2	[KATABOLIC]	k ae t ah b aa l ih k
+2	[KATABOLICALLY]	k ae t ah b ae l ih k ah l iy
+2	[KATABOLISM]	k ae t ah b ah l ih z ah m
+2	[KATABOLISMS]	k ey t ah b l ah s ih z ah m
+2	[KATABOTHRON]	k ae t ah th ao r b ah n
+2	[KATABOTHRONS]	k ae t ah th ao r ah n z
+2	[KATADROMOUS]	k ah t ae d er ah m ah s
+2	[KATAKANA]	k ae t ah k ae n ah
+2	[KATAKANAS]	k aa t ah k aa n ah z
+2	[KATAL]	k ey t ah l
+2	[KATALS]	k ey t ah l z
+2	[KATANA]	k aa t aa n aa
+2	[KATANAS]	k ah t aa n ah z
+2	[KATAS]	k aa t ah z
+2	[KATATHERMOMETER]	k ah t ae dh ah m er t iy t er
+2	[KATAVOTHRON]	k ae t ah v ao r th ah n
+2	[KATAVOTHRONS]	k ae t ah v ao r ah n z
+2	[KATCHINA]	k ah ch iy n ah
+2	[KATCHINAS]	k ae ch ah n ah s
+2	[KATCHURI]	k ae ch er iy
+2	[KATCHURIS]	k ae ch er ih s
+2	[KATCINA]	k ah t s ih n ah
+2	[KATCINAS]	k ae ch ah n ah n z
+2	[KATHAK]	k ae th ah k
+2	[KATHAKALI]	k ae t ah k ae l iy
+2	[KATHAKALIS]	k ae th ah k ae l ah s
+2	[KATHAKS]	k ae th ah k s
+2	[KATHAREVOUSA]	k ae th ah r eh v uw s ah
+2	[KATHAREVOUSAS]	k aa th er ah v eh s t s
+2	[KATHAROMETER]	k ae th ah r aa m iy t ah r
+2	[KATHAROMETERS]	k ae th er aa m ah t er z
+2	[KATHARSES]	k ae th er z ih z
+2	[KATHARSIS]	k ah th aa r s ah s
+2	[KATHODAL]	k ae th ah d aa l
+2	[KATHODE]	k ae th ow d
+2	[KATHODES]	k ae th ow d z
+2	[KATHODIC]	k ah th aa d ih k
+2	[KATHUMP]	k ae th ah m p
+2	[KATHUMPS]	k ae th ah m p ah s
+2	[KATI]	k ey t iy
+2	[KATION]	k ae t iy ah n
+2	[KATIONS]	k ae t iy ah n z
+2	[KATIPO]	k ah t ih p ow
+2	[KATIPOS]	k ah t ih p ow z
+2	[KATIS]	k ae t ih s
+2	[KATORGA]	k ah t ao r jh ah
+2	[KATORGAS]	k ah t ao r g ah s
+2	[KATS]	k ae t s
+2	[KATSINA]	k ah t s ih n ah
+2	[KATSINAM]	k ae t s ih n ae m
+2	[KATSINAS]	k ae t s ih n ah z
+2	[KATSURA]	k ah t s uh r ah
+2	[KATSURAS]	k ah t s uh r ah s
+2	[KATTI]	k ae t iy
+2	[KATTIS]	k ae t ih s
+2	[KATYDID]	k ey t iy d ih d
+2	[KATYDIDS]	k ey t ah d ih s t
+2	[KATZENJAMMER]	k ae t s ah n jh ae m ah
+2	[KATZENJAMMERS]	k ae t s ah n d ey er z
+2	[KAUGH]	k ao
+2	[KAUGHS]	k ao z
+2	[KAUMATUA]	k ah uw m ah t uw ah
+2	[KAUMATUAS]	k aw m uw t ow ah z
+2	[KAUPAPA]	k ow p ae p ah
+2	[KAUPAPAS]	k ow p ae p ah z
+2	[KAURI]	k aw r iy
+2	[KAURIES]	k ao r iy z
+2	[KAURIS]	k aw r ih s
+2	[KAURU]	k aw r uw
+2	[KAURUS]	k aw r ah s
+2	[KAURY]	k aw r iy
+2	[KAVA]	k aa v ah
+2	[KAVAKAVA]	k aa v ah k aa f ah
+2	[KAVAKAVAS]	k ah v ae k ah g ah s
+2	[KAVAL]	k ey v ah l
+2	[KAVALS]	k ey v ah l z
+2	[KAVAS]	k aa v aa z
+2	[KAVASS]	k aa v aa z
+2	[KAVASSES]	k ah v ae s ah z
+2	[KAW]	k ao
+2	[KAWA]	k aa w ah
+2	[KAWAII]	k ah w ay iy
+2	[KAWAIIS]	k aa w aa iy z
+2	[KAWAKAWA]	k aa w aa k aa w ah
+2	[KAWAKAWAS]	k ao w ao k ah w ah z
+2	[KAWANATANGA]	k aa w aa n g aa t ah
+2	[KAWANATANGAS]	k aa w aa n g ey t ah s
+2	[KAWAS]	k aa w aa z
+2	[KAWAU]	k aa w aa
+2	[KAWAUS]	k aa w aa s
+2	[KAWED]	k ao d
+2	[KAWING]	k ao ih ng
+2	[KAWS]	k aa z
+2	[KAY]	k ey
+2	[KAYAK]	k ay ae k
+2	[KAYAKED]	k ay ey k t
+2	[KAYAKER]	k ay ae k er
+2	[KAYAKERS]	k ay ae k er z
+2	[KAYAKING]	k ay ae k ih ng
+2	[KAYAKINGS]	k ay ah k ey ih ng z
+2	[KAYAKS]	k ay ae k s
+2	[KAYFABE]	k ey f ey b
+2	[KAYFABES]	k ay f ah b ah s
+2	[KAYLE]	k ey l
+2	[KAYLES]	k ey l z
+2	[KAYLIED]	k ey l iy d
+2	[KAYO]	k ey ow
+2	[KAYOED]	k ey ow d
+2	[KAYOES]	k iy ow z
+2	[KAYOING]	k ey ih ng
+2	[KAYOINGS]	k ay ow ih ng z
+2	[KAYOS]	k ey ow z
+2	[KAYS]	k ey z
+2	[KAZACHKI]	k ah z aa k iy
+2	[KAZACHOC]	k aa z aa k
+2	[KAZACHOCS]	k aa z aa k aa k s
+2	[KAZACHOK]	k aa z aa k ow
+2	[KAZACHOKS]	k aa z aa k ow z
+2	[KAZATSKI]	k ah z ae t s k iy
+2	[KAZATSKIES]	k ah z ae t s k iy z
+2	[KAZATSKY]	k ah z ae t s k iy
+2	[KAZATZKA]	k ah z ae t k s ah
+2	[KAZATZKAS]	k ah z ae t k s ah z
+2	[KAZI]	k aa z iy
+2	[KAZILLION]	k ah z ih l y ah n
+2	[KAZILLIONS]	k ah z ih l y ah n z
+2	[KAZIS]	k ae z ih s
+2	[KAZOO]	k ah z uw
+2	[KAZOOS]	k ey z ow
+2	[KBAR]	k aa b r ey
+2	[KBARS]	k aa b r ah s
+2	[KEA]	k iy
+2	[KEAS]	k iy z
+2	[KEASAR]	k iy s er
+2	[KEASARS]	k iy s er z
+2	[KEAVIE]	k iy v iy
+2	[KEAVIES]	k iy v iy z
+2	[KEB]	k eh b
+2	[KEBAB]	k ah b aa b
+2	[KEBABBED]	k eh b ah b d
+2	[KEBABBING]	k eh b ah b ih ng
+2	[KEBABS]	k ah b ae b z
+2	[KEBAR]	k eh b aa r
+2	[KEBARS]	k eh b aa r z
+2	[KEBBED]	k eh b d
+2	[KEBBIE]	k eh b iy
+2	[KEBBIES]	k eh b iy z
+2	[KEBBING]	k eh b ih ng
+2	[KEBBOCK]	k eh b ah k
+2	[KEBBOCKS]	k eh b ah k s
+2	[KEBBUCK]	k eh b ah k
+2	[KEBBUCKS]	k eh b k ah s
+2	[KEBELE]	k eh b ah l
+2	[KEBELES]	k eh b ah l ah s
+2	[KEBLAH]	k eh b l ah
+2	[KEBLAHS]	k eh b l ah s
+2	[KEBOB]	k eh b ah b
+2	[KEBOBBED]	k eh b ow b d
+2	[KEBOBBING]	k eh b ow b ih ng
+2	[KEBOBS]	k eh b ah ng z
+2	[KEBS]	k eh b z
+2	[KECK]	k eh k
+2	[KECKED]	k eh k t
+2	[KECKING]	k eh k ih ng
+2	[KECKLE]	k eh k ah l
+2	[KECKLED]	k eh k ah l d
+2	[KECKLES]	k eh k ah l z
+2	[KECKLING]	k eh k ah l ih ng
+2	[KECKLINGS]	k eh k l ih ng z
+2	[KECKS]	k eh k s
+2	[KECKSES]	k eh k s ah z
+2	[KECKSIES]	k eh k s iy z
+2	[KECKSY]	k eh k s iy
+2	[KED]	k eh d
+2	[KEDDAH]	k eh d ah
+2	[KEDDAHS]	k eh d ah hh s
+2	[KEDGE]	k eh jh
+2	[KEDGED]	k eh jh d
+2	[KEDGER]	k eh jh er
+2	[KEDGEREE]	k eh jh ah r iy
+2	[KEDGEREES]	k eh jh er iy z
+2	[KEDGERS]	k eh jh er z
+2	[KEDGES]	k eh jh ih z
+2	[KEDGIER]	k eh jh iy er
+2	[KEDGIEST]	k eh jh iy s t
+2	[KEDGING]	k eh jh ih ng
+2	[KEDGY]	k eh jh iy
+2	[KEDS]	k eh d z
+2	[KEECH]	k iy ch
+2	[KEECHES]	k iy ch ih z
+2	[KEEF]	k iy f
+2	[KEEFS]	k iy f s
+2	[KEEK]	k iy k
+2	[KEEKED]	k iy k t
+2	[KEEKER]	k iy k er
+2	[KEEKERS]	k iy k er z
+2	[KEEKING]	k iy k ih ng
+2	[KEEKS]	k iy k s
+2	[KEEL]	k iy l
+2	[KEELAGE]	k iy l ah jh
+2	[KEELAGES]	k iy l ah jh ah z
+2	[KEELBOAT]	k iy l b ow t
+2	[KEELBOATS]	k iy l b aw t s
+2	[KEELED]	k iy l d
+2	[KEELER]	k iy l er
+2	[KEELERS]	k iy l er z
+2	[KEELHALE]	k iy l hh ey l
+2	[KEELHALED]	k iy l hh ey l d
+2	[KEELHALES]	k iy l hh ey l z
+2	[KEELHALING]	k iy l hh ey l ih ng
+2	[KEELHAUL]	k iy l hh ao l
+2	[KEELHAULED]	k iy hh ow l d ao r
+2	[KEELHAULING]	k iy l hh ao l ih ng
+2	[KEELHAULINGS]	k iy l hh ao l ih ng z
+2	[KEELHAULS]	k iy hh aw l z
+2	[KEELIE]	k iy l iy
+2	[KEELIES]	k iy l iy z
+2	[KEELING]	k iy l ih ng
+2	[KEELINGS]	k iy l ih ng z
+2	[KEELIVINE]	k iy l ay v ah n
+2	[KEELIVINES]	k iy l iy v ay n z
+2	[KEELLESS]	k iy l ah s
+2	[KEELMAN]	k iy l m ah n
+2	[KEELMEN]	k iy l m ah n
+2	[KEELS]	k iy l z
+2	[KEELSON]	k eh l s ah n
+2	[KEELSONS]	k iy l s ah n z
+2	[KEELYVINE]	k iy l ay v ah n
+2	[KEELYVINES]	k iy l iy v ih n z
+2	[KEEMA]	k iy m ah
+2	[KEEMAS]	k iy m ah z
+2	[KEEN]	k iy n
+2	[KEENED]	k iy n d
+2	[KEENER]	k iy n er
+2	[KEENERS]	k iy n er z
+2	[KEENEST]	k iy n ah s t
+2	[KEENING]	k iy n ih ng
+2	[KEENINGS]	k iy n ih ng z
+2	[KEENLY]	k iy n l iy
+2	[KEENNESS]	k iy n n ah s
+2	[KEENNESSES]	k iy n z ah s
+2	[KEENO]	k iy n ow
+2	[KEENOS]	k iy n ow z
+2	[KEENS]	k iy n z
+2	[KEEP]	k iy p
+2	[KEEPABLE]	k iy p ah b ah l
+2	[KEEPER]	k iy p er
+2	[KEEPERLESS]	k iy p er l ah s
+2	[KEEPERS]	k iy p er z
+2	[KEEPERSHIP]	k iy p ah sh ih p
+2	[KEEPERSHIPS]	k iy p sh er sh ih p s
+2	[KEEPING]	k iy p ih ng
+2	[KEEPINGS]	k iy p ih ng z
+2	[KEEPNET]	k iy p n eh t
+2	[KEEPNETS]	k iy p n eh t s
+2	[KEEPS]	k iy p s
+2	[KEEPSAKE]	k iy p s ey k
+2	[KEEPSAKES]	k iy p s ey k s
+2	[KEEPSAKIER]	k iy p s k ey p er
+2	[KEEPSAKIEST]	k iy p s ey k ah t s
+2	[KEEPSAKY]	k iy p s ey k iy
+2	[KEESHOND]	k ey s n d
+2	[KEESHONDEN]	k iy sh ah n d ah n
+2	[KEESHONDS]	k iy sh ah n d z
+2	[KEESTER]	k iy s t er
+2	[KEESTERS]	k iy s t er z
+2	[KEET]	k iy t
+2	[KEETS]	k iy t s
+2	[KEEVE]	k iy v
+2	[KEEVES]	k iy v z
+2	[KEF]	k eh f
+2	[KEFFEL]	k eh f ah l
+2	[KEFFELS]	k eh f ah l z
+2	[KEFFIYAH]	k eh f iy ah
+2	[KEFFIYAHS]	k eh f iy ah hh ah s
+2	[KEFFIYEH]	k ah f iy ah
+2	[KEFFIYEHS]	k eh f iy ih sh ih z
+2	[KEFIR]	k ah f ih ah
+2	[KEFIRS]	k eh f ih r z
+2	[KEFS]	k eh f s
+2	[KEFTEDES]	k eh f t ah d iy z
+2	[KEFUFFLE]	k ah f aa f ah l
+2	[KEFUFFLED]	k eh f ah l d
+2	[KEFUFFLES]	k ah f aa l ah s
+2	[KEFUFFLING]	k ah f ao f ah l ih ng
+2	[KEG]	k eh g
+2	[KEGELER]	k eh g ah l er
+2	[KEGELERS]	k eh g ah l er z
+2	[KEGGED]	k eh g d
+2	[KEGGER]	k eh g er
+2	[KEGGERS]	k eh g er z
+2	[KEGGING]	k eh g ih ng
+2	[KEGLER]	k eh g l er
+2	[KEGLERS]	k eh g l er z
+2	[KEGLING]	k eh g l ih ng
+2	[KEGLINGS]	k eh g l ih ng z
+2	[KEGS]	k eh g z
+2	[KEHUA]	k eh hh y uw ah
+2	[KEHUAS]	k eh hh y uw z
+2	[KEIGHT]	k ey t
+2	[KEIR]	k iy r
+2	[KEIREN]	k ay r ah n
+2	[KEIRENS]	k ay r ah n z
+2	[KEIRETSU]	k ih r eh t s uw
+2	[KEIRETSUS]	k ay r eh t s ah s
+2	[KEIRIN]	k ay r ih n
+2	[KEIRINS]	k ay r ih n z
+2	[KEIRS]	k iy r z
+2	[KEISTER]	k iy ih s t er
+2	[KEISTERS]	k ay s t er z
+2	[KEITLOA]	k ay t l ow ah
+2	[KEITLOAS]	k iy t l ow ah s
+2	[KEKENO]	k eh k eh n ow
+2	[KEKENOS]	k eh k iy n ow s
+2	[KEKERENGU]	k eh k er eh ng g ah
+2	[KEKERENGUS]	k eh k er eh ng g ah s
+2	[KEKS]	k eh k s
+2	[KEKSYE]	k eh k s iy
+2	[KEKSYES]	k eh k s iy z
+2	[KELEP]	k eh l ah p
+2	[KELEPS]	k eh l ah p s
+2	[KELIM]	k eh l ih m
+2	[KELIMS]	k eh l ih m z
+2	[KELL]	k eh l
+2	[KELLAUT]	k eh l aw t
+2	[KELLAUTS]	k eh l ah t s
+2	[KELLIES]	k eh l iy z
+2	[KELLS]	k eh l z
+2	[KELLY]	k eh l iy
+2	[KELOID]	k iy l oy d
+2	[KELOIDAL]	k eh l ah d ey l
+2	[KELOIDS]	k eh l ah d z
+2	[KELP]	k eh l p
+2	[KELPED]	k eh l p t
+2	[KELPER]	k eh l p er
+2	[KELPERS]	k eh l p er z
+2	[KELPFISH]	k eh l p f ih sh
+2	[KELPFISHES]	k eh l p f ih sh ih z
+2	[KELPIE]	k eh l p iy
+2	[KELPIES]	k eh l p iy z
+2	[KELPING]	k eh l p ih ng
+2	[KELPS]	k eh l p s
+2	[KELPY]	k eh l p iy
+2	[KELSON]	k eh l s ah n
+2	[KELSONS]	k eh l s ah n z
+2	[KELT]	k eh l t
+2	[KELTER]	k eh l t er
+2	[KELTERS]	k eh l t er z
+2	[KELTIE]	k eh l t iy
+2	[KELTIES]	k eh l t iy z
+2	[KELTS]	k eh l t s
+2	[KELTY]	k eh l t iy
+2	[KELVIN]	k eh l v ah n
+2	[KELVINS]	k eh l v ah n z
+2	[KELYPHITIC]	k eh l ah p ih th ih t ih k
+2	[KEMB]	k eh m
+2	[KEMBED]	k eh m b eh d
+2	[KEMBING]	k eh m b ih ng
+2	[KEMBLA]	k eh m b l ah
+2	[KEMBLAS]	k eh m b l ah s
+2	[KEMBO]	k eh m b ow
+2	[KEMBOED]	k eh m b uh d
+2	[KEMBOING]	k eh m b oy ng
+2	[KEMBOS]	k eh m b ow z
+2	[KEMBS]	k eh m z
+2	[KEMP]	k eh m p
+2	[KEMPED]	k eh m p t
+2	[KEMPER]	k eh m p er
+2	[KEMPERS]	k eh m p er z
+2	[KEMPIER]	k eh m p iy er
+2	[KEMPIEST]	k eh m p iy ah s t
+2	[KEMPING]	k eh m p ih ng
+2	[KEMPINGS]	k eh m p ih ng z
+2	[KEMPLE]	k eh m p ah l
+2	[KEMPLES]	k eh m p ah l z
+2	[KEMPS]	k eh m p s
+2	[KEMPT]	k eh m t
+2	[KEMPY]	k eh m p iy
+2	[KEN]	k eh n
+2	[KENAF]	k eh n ae f
+2	[KENAFS]	k eh n ah f s
+2	[KENCH]	k eh n ch
+2	[KENCHES]	k eh n ch ih z
+2	[KENDO]	k eh n d ow
+2	[KENDOIST]	k eh n oy d ah s t
+2	[KENDOISTS]	k eh n d ow ih s t s
+2	[KENDOS]	k eh d ah n z
+2	[KENNED]	k eh n d
+2	[KENNEL]	k eh n ah l
+2	[KENNELED]	k eh n ah l d
+2	[KENNELING]	k eh n ah l ih ng
+2	[KENNELLED]	k eh n ah l d
+2	[KENNELLING]	k eh n ah l ih ng
+2	[KENNELMAN]	k eh n ah l m ah n
+2	[KENNELMEN]	k eh n ah l m ah n
+2	[KENNELS]	k eh n ah l z
+2	[KENNER]	k eh n er
+2	[KENNERS]	k eh n er z
+2	[KENNET]	k eh n ih t
+2	[KENNETS]	k eh n ah t s
+2	[KENNETT]	k eh n ah t
+2	[KENNETTED]	k eh n ah t ah d
+2	[KENNETTING]	k eh n ah t ih ng
+2	[KENNETTS]	k eh n ah t s
+2	[KENNING]	k eh n ih ng
+2	[KENNINGS]	k eh n ih ng z
+2	[KENO]	k iy n ow
+2	[KENOGENESES]	k eh n ah jh ah n iy z ih z
+2	[KENOGENESIS]	k eh n ah jh ah n iy s ah n z
+2	[KENOGENETIC]	k eh n ah jh eh n t ih k
+2	[KENOGENETICALLY]	k eh n ah jh ah n eh t ih k l iy
+2	[KENOPHOBIA]	k iy ah n f ow b iy ah
+2	[KENOPHOBIAS]	k ah n ow f ah b iy ah z
+2	[KENOS]	k iy n ow s
+2	[KENOSES]	k eh n ah s ah z
+2	[KENOSIS]	k ih n ow s ih s
+2	[KENOSISES]	k eh n ah s ay z ah z
+2	[KENOTIC]	k ah n aa t ih k
+2	[KENOTICIST]	k ah n aa p ah t ah s t
+2	[KENOTICISTS]	k ah n aa p ah t ah s ih z ah m
+2	[KENOTICS]	k ah n aa t ih k s
+2	[KENOTRON]	k eh n ah t r aa n
+2	[KENOTRONS]	k eh n ah t r aa n z
+2	[KENS]	k eh n z
+2	[KENSPECK]	k eh n s p eh k
+2	[KENSPECKLE]	k eh n s p eh k ah l
+2	[KENT]	k eh n t
+2	[KENTE]	k eh n t ey
+2	[KENTED]	k eh n t ih d
+2	[KENTES]	k eh n t iy z
+2	[KENTIA]	k eh n t iy ah
+2	[KENTIAS]	k eh n t iy ah s
+2	[KENTING]	k eh n t ih ng
+2	[KENTLEDGE]	k eh n t ah l ih jh
+2	[KENTLEDGES]	k eh n t ah l ih jh ah z
+2	[KENTS]	k eh n t s
+2	[KEP]	k eh p
+2	[KEPHALIC]	k eh f ah l ih k
+2	[KEPHALICS]	k eh f ah l ih k s
+2	[KEPHALIN]	k eh f ah l ah n
+2	[KEPHALINS]	k eh f ah l ah n z
+2	[KEPHIR]	k eh f ih r
+2	[KEPHIRS]	k eh f ih r z
+2	[KEPI]	k eh p iy
+2	[KEPIS]	k ey p ih z
+2	[KEPPED]	k eh p t
+2	[KEPPEN]	k eh p ah n
+2	[KEPPING]	k eh p ih ng
+2	[KEPPIT]	k eh p ih t
+2	[KEPS]	k eh p s
+2	[KEPT]	k eh p t
+2	[KERAMIC]	k er ae m ih k
+2	[KERAMICS]	k er ae m ih k s
+2	[KERATECTOMIES]	k eh r ah t eh k t ah m iy z
+2	[KERATECTOMY]	k eh r ah t eh k t ah m iy
+2	[KERATIN]	k eh r ah t ah n
+2	[KERATINISATION]	k eh r ah t ah n ah z ey sh ah n
+2	[KERATINISATIONS]	k eh r ah t ah n ah z ey sh ah n z
+2	[KERATINISE]	k eh r ah t iy n iy z
+2	[KERATINISED]	k eh r ah t ah n ay z d
+2	[KERATINISES]	k eh r ah t ah n ah s
+2	[KERATINISING]	k eh r ah t ay n ih s ih z
+2	[KERATINIZATION]	k ah r ae t ih n ay z ey sh ah n
+2	[KERATINIZATIONS]	k eh r ah t ah n ah z ey sh ah n z
+2	[KERATINIZE]	k eh r ah t n ay z
+2	[KERATINIZED]	k eh r ah t ay n ah s t
+2	[KERATINIZES]	k eh r ah t ay n ih s t s
+2	[KERATINIZING]	k eh r ah t ay n ih sh ih z
+2	[KERATINOPHILIC]	k eh r ah t ah n ih p l ah f
+2	[KERATINOUS]	k er ey t n ah s ah s
+2	[KERATINS]	k eh r ah t ah n z
+2	[KERATITIDES]	k eh r ah t ah t ah s t
+2	[KERATITIS]	k er ae t ih t s
+2	[KERATITISES]	k er ae t ah t ah s
+2	[KERATOGENOUS]	k eh r ah t ah jh iy n ah s
+2	[KERATOID]	k eh r ah t oy d
+2	[KERATOMA]	k eh r ah t ow m ah
+2	[KERATOMAS]	k eh r ah t ow m ah z
+2	[KERATOMATA]	k eh r ah t ah m ow t ah
+2	[KERATOMETER]	k er ae t ah m ah t er
+2	[KERATOMETERS]	k eh r ah t aa m ah t er z
+2	[KERATOPHYRE]	k eh r ah t ah f ay er
+2	[KERATOPHYRES]	k eh r ah t ow f er z
+2	[KERATOPLASTIC]	k eh r ah t ah p l ae s t ah k
+2	[KERATOPLASTIES]	k eh r ah t p aa l ah s t iy z
+2	[KERATOPLASTY]	k eh r ah t aa p l ah s ay d
+2	[KERATOSE]	k eh r ah t ow s
+2	[KERATOSES]	k eh r ah t ow s t s
+2	[KERATOSIC]	k eh r ah t ow s ih k
+2	[KERATOSIS]	k eh r ah t ow s ih s
+2	[KERATOTIC]	k eh r ah t aa t ih k
+2	[KERATOTOMIES]	k eh r ah t aa t ah m iy z
+2	[KERATOTOMY]	k eh r ah t ao t ah m iy
+2	[KERAUNOGRAPH]	k eh r ah n ao g r uw
+2	[KERAUNOGRAPHS]	k eh r ah n ao g r ah f s
+2	[KERB]	k er b
+2	[KERBAYA]	k er b ey ah
+2	[KERBAYAS]	k er b ey ah z
+2	[KERBED]	k er b d
+2	[KERBING]	k er b ih ng
+2	[KERBINGS]	k er b ih ng z
+2	[KERBLOOEY]	k er b l uw iy
+2	[KERBLOOEYS]	k er b l uw iy z
+2	[KERBS]	k er b z
+2	[KERBSIDE]	k er b s ay d
+2	[KERBSIDES]	k er b s ay d z
+2	[KERBSTONE]	k er b s t ow n
+2	[KERBSTONES]	k er b s t ow n z
+2	[KERCHIEF]	k er ch ah f
+2	[KERCHIEFED]	k er ch ah f t
+2	[KERCHIEFING]	k er ch ah f ih ng
+2	[KERCHIEFS]	k er ch ah f s
+2	[KERCHIEVES]	k er ch iy v z
+2	[KERCHOO]	k er k ow
+2	[KEREL]	k eh r ah l
+2	[KERELS]	k eh r ah l z
+2	[KERERU]	k eh r ah r uw
+2	[KERERUS]	k er iy r uw z
+2	[KERF]	k er f
+2	[KERFED]	k er f eh d
+2	[KERFING]	k er f ih ng
+2	[KERFLOOEY]	k ah f l uw iy
+2	[KERFS]	k er f s
+2	[KERFUFFLE]	k er f ah f ah l
+2	[KERFUFFLED]	k er f ah l f eh d
+2	[KERFUFFLES]	k ah f ay f ah l z
+2	[KERFUFFLING]	k er f ah l f ih ng
+2	[KERKIER]	k er k iy er
+2	[KERKIEST]	k er k iy ah s t
+2	[KERKY]	k er k iy
+2	[KERMA]	k er m ah
+2	[KERMAS]	k er m ah z
+2	[KERMES]	k er m iy z
+2	[KERMESES]	k er m ah s iy z
+2	[KERMESITE]	k er m ah s ay t
+2	[KERMESITES]	k er m ah s ay t s
+2	[KERMESS]	k er m ih s
+2	[KERMESSE]	k er m eh s
+2	[KERMESSES]	k er m ah s ah z
+2	[KERMIS]	k er m ih s
+2	[KERMISES]	k er m ah s ah z
+2	[KERMODE]	k er m ow d
+2	[KERMODES]	k er m ow d z
+2	[KERN]	k er n
+2	[KERNE]	k er n
+2	[KERNED]	k er n d
+2	[KERNEL]	k er n ah l
+2	[KERNELED]	k er n ah l d
+2	[KERNELING]	k er n ah l ih ng
+2	[KERNELLED]	k er n ah l d
+2	[KERNELLIER]	k er n ah l er iy
+2	[KERNELLIEST]	k er n ah l ah s t
+2	[KERNELLING]	k er n ah l ih ng
+2	[KERNELLY]	k er n ah l iy
+2	[KERNELS]	k er n ah l z
+2	[KERNES]	k er n z
+2	[KERNICTERUS]	k er n ih k t ah r ah s
+2	[KERNICTERUSES]	k er n ih k t er ah s n z
+2	[KERNING]	k er n ih ng
+2	[KERNINGS]	k er n ih ng z
+2	[KERNISH]	k er n ih sh
+2	[KERNITE]	k er n ay t
+2	[KERNITES]	k er n ah t s
+2	[KERNMANTEL]	k er n m ae n t ah l
+2	[KERNS]	k er n z
+2	[KERO]	k eh r ow
+2	[KEROGEN]	k eh r ow g ah n
+2	[KEROGENS]	k eh r ow g ah n z
+2	[KEROS]	k eh r ow s
+2	[KEROSENE]	k eh r ah s iy n
+2	[KEROSENES]	k eh r ah s iy n z
+2	[KEROSINE]	k eh r ah s iy n
+2	[KEROSINES]	k eh r ah s iy n z
+2	[KERPLUNK]	k ah p l ah ng k
+2	[KERPLUNKED]	k er p ah l k n ah ng
+2	[KERPLUNKING]	k er p ah l k n ih ng
+2	[KERPLUNKS]	k er p l ah ng k s
+2	[KERRIA]	k eh r iy ah
+2	[KERRIAS]	k eh r iy ah z
+2	[KERRIES]	k eh r iy z
+2	[KERRY]	k eh r iy
+2	[KERSANTITE]	k er s ah n t ay t
+2	[KERSANTITES]	k er s ah n t ay t s
+2	[KERSEY]	k er s iy
+2	[KERSEYMERE]	k ah z ih m ih ah
+2	[KERSEYMERES]	k er s ih m er z
+2	[KERSEYS]	k er s iy z
+2	[KERVE]	k er v
+2	[KERVED]	k er v d
+2	[KERVES]	k er v z
+2	[KERVING]	k er v ih ng
+2	[KERYGMA]	k ah r ih g m ah
+2	[KERYGMAS]	k er iy g r ah m z
+2	[KERYGMATA]	k eh r iy g aa m t ah
+2	[KERYGMATIC]	k eh r iy g ae m t ih k
+2	[KESAR]	k ey z ah
+2	[KESARS]	k eh s er z
+2	[KESH]	k eh sh
+2	[KESHES]	k eh sh ih z
+2	[KEST]	k eh s t
+2	[KESTING]	k eh s t ih ng
+2	[KESTREL]	k eh s t r ah l
+2	[KESTRELS]	k eh s t r ah l z
+2	[KESTS]	k eh s t s
+2	[KET]	k eh t
+2	[KETA]	k eh t ah
+2	[KETAINE]	k ah t ey n
+2	[KETAMINE]	k eh t ah m ih n
+2	[KETAMINES]	k eh t ah m iy n z
+2	[KETAS]	k iy t ah z
+2	[KETCH]	k eh ch
+2	[KETCHES]	k eh ch ih z
+2	[KETCHING]	k eh ch ih ng
+2	[KETCHUP]	k eh ch ah p
+2	[KETCHUPIER]	k eh ch ah p y er
+2	[KETCHUPIEST]	k eh ch ah p y ah s t
+2	[KETCHUPS]	k eh ch ah p s
+2	[KETCHUPY]	k eh ch ah p w iy
+2	[KETE]	k iy t
+2	[KETENE]	k eh t iy n
+2	[KETENES]	k eh t iy n ah s
+2	[KETES]	k iy t s
+2	[KETMIA]	k eh t m iy ah
+2	[KETMIAS]	k eh t m iy ah s
+2	[KETO]	k ey t ow
+2	[KETOACIDOSES]	k eh t ah s aa f ah s ah s
+2	[KETOACIDOSIS]	k eh t ah s aa f ah s ah s
+2	[KETOGENESES]	k eh t ah g ah n s ah z
+2	[KETOGENESIS]	k iy t ow jh eh n ih s ih s
+2	[KETOGENIC]	k iy t ow jh eh n ih k
+2	[KETOL]	k iy t aa l
+2	[KETOLS]	k eh t ah l z
+2	[KETONAEMIA]	k eh t ah n ey m iy ah
+2	[KETONAEMIAS]	k eh t ah n ey m iy ah z
+2	[KETONE]	k iy t ow n
+2	[KETONEMIA]	k eh t ah n ih m iy ah
+2	[KETONEMIAS]	k eh t ah n ih m iy ah z
+2	[KETONES]	k eh t ow n z
+2	[KETONIC]	k ah t aa n ih k
+2	[KETONURIA]	k eh t ah n w eh r iy ah
+2	[KETONURIAS]	k eh t ah n w eh r iy ah s
+2	[KETOSE]	k eh t s ow
+2	[KETOSES]	k eh t ow z ah z
+2	[KETOSIS]	k iy t ow s ih s
+2	[KETOSTEROID]	k eh t s ow t r oy d
+2	[KETOSTEROIDS]	k eh t s ow t r oy d z
+2	[KETOTIC]	k ah t aa t ih k
+2	[KETOXIME]	k ah t aa k s ah m
+2	[KETOXIMES]	k ah t aa k s ah m z
+2	[KETS]	k eh t s
+2	[KETTLE]	k eh t ah l
+2	[KETTLEBELL]	k eh t ah l b eh l
+2	[KETTLEBELLS]	k eh t ah l b eh l s
+2	[KETTLED]	k eh t ah l d
+2	[KETTLEDRUM]	k ey t l d r ay m
+2	[KETTLEDRUMMER]	k eh t ah l d r aw m er
+2	[KETTLEDRUMMERS]	k eh t ah l d er m er z
+2	[KETTLEDRUMS]	k ey t l d r ay m s
+2	[KETTLEFUL]	k eh t f ah l ah
+2	[KETTLEFULS]	k eh t f ah l ah g z
+2	[KETTLES]	k eh t ah l z
+2	[KETTLESTITCH]	k eh t ah l s t ih k
+2	[KETTLESTITCHES]	k eh t ah l s t ay k z
+2	[KETTLING]	k eh t ah l ih ng
+2	[KETTLINGS]	k eh t ah l ih ng z
+2	[KETUBAH]	k ah t uw b ah
+2	[KETUBAHS]	k eh t uw b aa s
+2	[KETUBOT]	k eh ch uw b aa t
+2	[KETUBOTH]	k eh t uw b aa th
+2	[KEVEL]	k eh v ah l
+2	[KEVELS]	k eh v ah l z
+2	[KEVIL]	k eh v ah l
+2	[KEVILS]	k eh v ah l z
+2	[KEWL]	k uw l
+2	[KEWLER]	k uw l er
+2	[KEWLEST]	k y uw l ah s t
+2	[KEWPIE]	k uw p iy
+2	[KEWPIES]	k uw p iy z
+2	[KEX]	k eh k s
+2	[KEXES]	k eh k s ah z
+2	[KEY]	k iy
+2	[KEYBOARD]	k iy b ao r d
+2	[KEYBOARDED]	k iy b ao r d ih d
+2	[KEYBOARDER]	k iy b ao d ah
+2	[KEYBOARDERS]	k iy b ao r d er z
+2	[KEYBOARDING]	k iy b ao r d ih ng
+2	[KEYBOARDINGS]	k iy b er ey d ih ng z
+2	[KEYBOARDIST]	k iy b ao d ih s t
+2	[KEYBOARDISTS]	k iy b er ah d s ih z
+2	[KEYBOARDS]	k iy b ao r d z
+2	[KEYBUGLE]	k iy b ah g ah l
+2	[KEYBUGLES]	k iy b ah g ah l z
+2	[KEYBUTTON]	k ey b ah t ah n t
+2	[KEYBUTTONS]	k ey b ah t s
+2	[KEYCARD]	k iy k er d
+2	[KEYCARDS]	k iy k er d z
+2	[KEYED]	k iy d
+2	[KEYER]	k ay er
+2	[KEYERS]	k ay er z
+2	[KEYEST]	k iy s t
+2	[KEYFRAME]	k iy f r ey m
+2	[KEYFRAMES]	k eh f r ey m z
+2	[KEYHOLE]	k iy hh ow l
+2	[KEYHOLES]	k iy hh ow l z
+2	[KEYING]	k iy ih ng
+2	[KEYINGS]	k iy ih ng z
+2	[KEYLESS]	k iy l ah s
+2	[KEYLINE]	k iy l ay n
+2	[KEYLINES]	k iy l ay n z
+2	[KEYLOGGER]	k iy l ao g er
+2	[KEYLOGGERS]	k iy l ao g er z
+2	[KEYLOGGING]	k ey l ao jh ih ng
+2	[KEYLOGGINGS]	k iy l ao g ih ng z
+2	[KEYNOTE]	k iy n ow t
+2	[KEYNOTED]	k iy n ow t ih d
+2	[KEYNOTER]	k iy n ow t ah r
+2	[KEYNOTERS]	k iy n ah t er z
+2	[KEYNOTES]	k iy n ow t s
+2	[KEYNOTING]	k ey n ow t ih ng
+2	[KEYPAD]	k iy p ae d
+2	[KEYPADS]	k iy p ae d z
+2	[KEYPAL]	k iy p ah l
+2	[KEYPALS]	k iy p ah l z
+2	[KEYPRESS]	k iy p r ah s
+2	[KEYPRESSES]	k eh p r ah s ah z
+2	[KEYPUNCH]	k iy p ay n ch
+2	[KEYPUNCHED]	k iy p ah n ch t
+2	[KEYPUNCHER]	k iy p ah n ch er
+2	[KEYPUNCHERS]	k iy p ah n ch er z
+2	[KEYPUNCHES]	k iy p ah n ch ih z
+2	[KEYPUNCHING]	k iy p ah n ch ih ng
+2	[KEYRING]	k iy r ih ng
+2	[KEYRINGS]	k iy r ih ng z
+2	[KEYS]	k iy z
+2	[KEYSET]	k iy s ih t
+2	[KEYSETS]	k iy s t ih r z
+2	[KEYSTER]	k iy s t er
+2	[KEYSTERS]	k iy s t er z
+2	[KEYSTONE]	k iy s t ow n
+2	[KEYSTONED]	k iy s t ah n d
+2	[KEYSTONES]	k iy s t ow n z
+2	[KEYSTONING]	k iy s t ah n ih ng
+2	[KEYSTROKE]	k iy s t r ow k
+2	[KEYSTROKED]	k iy s t r ow k t
+2	[KEYSTROKES]	k iy s t r ow k s
+2	[KEYSTROKING]	k iy s t r ow k ih ng
+2	[KEYSTROKINGS]	k iy s t r ow k ih ng z
+2	[KEYTAR]	k iy t er
+2	[KEYTARS]	k iy t er z
+2	[KEYWAY]	k iy w ey
+2	[KEYWAYS]	k iy w ey z
+2	[KEYWORD]	k iy w er d
+2	[KEYWORDS]	k iy w er d z
+2	[KEYWORKER]	k iy w er k er
+2	[KEYWORKERS]	k ay w er k er z
+2	[KGOTLA]	k ah t aa l ah
+2	[KGOTLAS]	k ah t aa l ah s
+2	[KHADDAR]	k aa d aa r
+2	[KHADDARS]	k ae d aa r z
+2	[KHADI]	k aa d iy
+2	[KHADIS]	k aa d ih s
+2	[KHAF]	k ae f
+2	[KHAFS]	k ae f s
+2	[KHAKI]	k aa k iy
+2	[KHAKILIKE]	k aa k ah l ay k
+2	[KHAKIS]	k ae k iy z
+2	[KHALAT]	k aa l ah t
+2	[KHALATS]	k aa l ah t s
+2	[KHALIF]	k aa l ih f
+2	[KHALIFA]	k ah l iy f ah
+2	[KHALIFAH]	k aa l ah f aa
+2	[KHALIFAHS]	k aa l ah f aa z
+2	[KHALIFAS]	k ah l ay f ah s
+2	[KHALIFAT]	k aa l ih f t ae t
+2	[KHALIFATE]	k aa l ah f ey t
+2	[KHALIFATES]	k ae l ah f ey t s
+2	[KHALIFATS]	k aa l ih f t s
+2	[KHALIFS]	k aa l ih f s
+2	[KHAMSEEN]	k ah m s iy n
+2	[KHAMSEENS]	k ae m s iy n ah s
+2	[KHAMSIN]	k ae m s ih n
+2	[KHAMSINS]	k ae m s ih n z
+2	[KHAN]	k aa n
+2	[KHANATE]	k aa n ey t
+2	[KHANATES]	k aa n ey t s
+2	[KHANDA]	k aa n d ah
+2	[KHANDAS]	k aa n d aa z
+2	[KHANGA]	k aa ng g ah
+2	[KHANGAS]	k aa ng g ah z
+2	[KHANJAR]	k ae n jh ah
+2	[KHANJARS]	k ae n jh er z
+2	[KHANS]	k aa n z
+2	[KHANSAMA]	k aa n s aa m ah
+2	[KHANSAMAH]	k aa n s ah m ah
+2	[KHANSAMAHS]	k aa n s ah m ah z
+2	[KHANSAMAS]	k aa n s ah m ah z
+2	[KHANUM]	k aa n ah m
+2	[KHANUMS]	k aa n ah m z
+2	[KHAPH]	k ae f
+2	[KHAPHS]	ch ae f s
+2	[KHARIF]	k eh r ah f
+2	[KHARIFS]	k eh r ah f s
+2	[KHAT]	k aa t
+2	[KHATS]	k ae t s
+2	[KHAYA]	k ey ah
+2	[KHAYAL]	k ey ah l
+2	[KHAYALS]	k ey ah l z
+2	[KHAYAS]	k ey ah s
+2	[KHAZEN]	ch ey z ah n
+2	[KHAZENIM]	k aa z ah n ih m
+2	[KHAZENS]	k ey z ah n z
+2	[KHAZI]	k aa z iy
+2	[KHAZIS]	k aa z ih s
+2	[KHEDA]	k iy d ah
+2	[KHEDAH]	k iy d ah
+2	[KHEDAHS]	k iy d ah hh s
+2	[KHEDAS]	k iy d ah s
+2	[KHEDIVA]	k ah d iy v ah
+2	[KHEDIVAL]	k eh d ih v ah l
+2	[KHEDIVAS]	k eh d ih v ah z
+2	[KHEDIVATE]	k eh d ih v ey t
+2	[KHEDIVATES]	k eh d ih v ey t s
+2	[KHEDIVE]	k ah d iy v
+2	[KHEDIVES]	k eh d ih v z
+2	[KHEDIVIAL]	k ah d ih v iy ah l
+2	[KHEDIVIATE]	k eh d ih v iy ey t
+2	[KHEDIVIATES]	k eh d ih v iy t s
+2	[KHEEMA]	k iy m ah
+2	[KHEEMAS]	k iy m ah z
+2	[KHET]	k eh t
+2	[KHETH]	k eh th
+2	[KHETHS]	k eh th s
+2	[KHETS]	k eh t s
+2	[KHI]	k iy
+2	[KHIDMATGAR]	k ih d m aa t g er
+2	[KHIDMATGARS]	k ih d g ae m t er z
+2	[KHIDMUTGAR]	k ih d m p y uw t er
+2	[KHIDMUTGARS]	k ih d m p y uw t er z
+2	[KHILAFAT]	k ah l ae f t ae t
+2	[KHILAFATS]	k ah l ae f t ae s
+2	[KHILAT]	k ah l ae t
+2	[KHILATS]	k ih l ah t s
+2	[KHILIM]	k ih l ih m
+2	[KHILIMS]	k ih l ih m z
+2	[KHIMAR]	k ih m aa
+2	[KHIMARS]	k iy m er z
+2	[KHIRKAH]	k er k ah
+2	[KHIRKAHS]	k er k ah z
+2	[KHIS]	k ih s
+2	[KHITMATGAR]	k ih t m ah t g aa
+2	[KHITMATGARS]	k ih t m aa t g aa r z
+2	[KHITMUTGAR]	k ih t m ah t g er
+2	[KHITMUTGARS]	k ih t m ah t g er z
+2	[KHODJA]	k aa jh ah
+2	[KHODJAS]	k aa jh ah z
+2	[KHOJA]	k ow jh ah
+2	[KHOJAS]	k ow jh ah z
+2	[KHOR]	k ao r
+2	[KHORS]	k ao r z
+2	[KHOTBAH]	k aa t b aa
+2	[KHOTBAHS]	k aa t b aa sh
+2	[KHOTBEH]	k aa t b eh
+2	[KHOTBEHS]	k aa t b eh sh ih z
+2	[KHOUM]	k aw m
+2	[KHOUMS]	k aw m z
+2	[KHUD]	k ah d
+2	[KHUDS]	k ah d z
+2	[KHUKURI]	k uw k uh r iy
+2	[KHUKURIS]	k uw k uh r ih s
+2	[KHURTA]	k uh r t ah
+2	[KHURTAS]	k uh r t ah z
+2	[KHUSKHUS]	k ah s k hh ih s
+2	[KHUSKHUSES]	k ah s k s uw z
+2	[KHUTBAH]	k uh t b ah
+2	[KHUTBAHS]	k ah t b aa sh
+2	[KHYAL]	k ay ah l
+2	[KHYALS]	k ay ah l z
+2	[KI]	k iy
+2	[KIAAT]	k iy aa t
+2	[KIAATS]	k ay ae t s
+2	[KIACK]	k iy k
+2	[KIACKS]	k iy k s
+2	[KIANG]	k iy aa ng
+2	[KIANGS]	k iy ih ng z
+2	[KIAUGH]	k y ao
+2	[KIAUGHS]	k y ao z
+2	[KIBBE]	k ih b
+2	[KIBBEH]	k ih b iy
+2	[KIBBEHS]	k ih b ah sh
+2	[KIBBES]	k ih b z
+2	[KIBBI]	k ih b iy
+2	[KIBBIS]	k ih b ih s
+2	[KIBBITZ]	k ih b ih t s
+2	[KIBBITZED]	k ih b ih t s t
+2	[KIBBITZER]	k ih b ih t er z
+2	[KIBBITZERS]	k ih b ih t er z
+2	[KIBBITZES]	k ih b ih t s
+2	[KIBBITZING]	k ih b z ih t ih ng
+2	[KIBBLE]	k ih b ah l
+2	[KIBBLED]	k ih b ah l d
+2	[KIBBLES]	k ih b ah l z
+2	[KIBBLING]	k ih b ah l ih ng
+2	[KIBBUTZ]	k ih b uh t s
+2	[KIBBUTZIM]	k ih b uh t s ih m
+2	[KIBBUTZNIK]	k ih b uh t s n ih k
+2	[KIBBUTZNIKS]	k ih b uh t s n ih k s
+2	[KIBE]	k ay b
+2	[KIBEI]	k ih b iy
+2	[KIBEIS]	k ih b iy z
+2	[KIBES]	k ay b z
+2	[KIBIBYTE]	k ih b ih b ay t
+2	[KIBIBYTES]	k ih b iy ah t s
+2	[KIBITKA]	k ih b ih t k ah
+2	[KIBITKAS]	k ih b ih t k ah z
+2	[KIBITZ]	k ih b ih t s
+2	[KIBITZED]	k ih b ah t s t
+2	[KIBITZER]	k ih b ih t s ah
+2	[KIBITZERS]	k ih b ih t er z
+2	[KIBITZES]	k ih b ah t s ih z
+2	[KIBITZING]	k ih b ih t s ih ng
+2	[KIBLA]	k ih b l ah
+2	[KIBLAH]	k ih b l ah
+2	[KIBLAHS]	k ih b l ah s
+2	[KIBLAS]	k ih b l ah s
+2	[KIBOSH]	k ay b aa sh
+2	[KIBOSHED]	k ih b ah sh t
+2	[KIBOSHES]	k ih b ah sh ih z
+2	[KIBOSHING]	k ih b ah sh ih ng
+2	[KICK]	k ih k
+2	[KICKABLE]	k ih k ah b ah l
+2	[KICKABOUT]	k ih k ah b aw t
+2	[KICKABOUTS]	k ih k ah m aw s t
+2	[KICKAROUND]	k ih k er aw n d
+2	[KICKAROUNDS]	k ih k er aa n d z
+2	[KICKBACK]	k ih k b ae k
+2	[KICKBACKS]	k ih k b ae k s
+2	[KICKBALL]	k ih k b ao l
+2	[KICKBALLS]	k ih k b ao l z
+2	[KICKBOARD]	k ih k b ao r d
+2	[KICKBOARDS]	k ih k b ao r d z
+2	[KICKBOX]	k ih k b aa k s
+2	[KICKBOXED]	k ih k b ao k s t
+2	[KICKBOXER]	k ih k b ao k s er
+2	[KICKBOXERS]	k ih k b ao k s er z
+2	[KICKBOXES]	k ih k b aa k s ih z
+2	[KICKBOXING]	k ih k b aa k s ih ng
+2	[KICKBOXINGS]	k ih k s b ae k ih ng z
+2	[KICKDOWN]	k ih k d aw n
+2	[KICKDOWNS]	k ih k d aw n z
+2	[KICKED]	k ih k t
+2	[KICKER]	k ih k er
+2	[KICKERS]	k ih k er z
+2	[KICKFLIP]	k ih k f l ih p
+2	[KICKFLIPPED]	k ih k f l ih f t
+2	[KICKFLIPPING]	k ih k f l ih p ih ng
+2	[KICKFLIPS]	k ih k f l ih p s
+2	[KICKIER]	k ih k iy er
+2	[KICKIEST]	k ih k iy ah s t
+2	[KICKING]	k ih k ih ng
+2	[KICKINGS]	k ih k ih ng z
+2	[KICKOFF]	k ih k ao f
+2	[KICKOFFS]	k ih k ao f s
+2	[KICKOUT]	k ih k aw t
+2	[KICKOUTS]	k ih k aw t s
+2	[KICKPLATE]	k ih k p l ey t
+2	[KICKPLATES]	k ih k p l ey t s
+2	[KICKS]	k ih k s
+2	[KICKSHAW]	k ih k sh ao
+2	[KICKSHAWS]	k ih k hh ao sh
+2	[KICKSHAWSES]	k ih k hh aw z ih z
+2	[KICKSORTER]	k ih k s ao r t er
+2	[KICKSORTERS]	k ih k s ao r t er z
+2	[KICKSTAND]	k ih k s t ae n d
+2	[KICKSTANDS]	k ih k s t ae n d z
+2	[KICKSTART]	k ih k s t aa r t
+2	[KICKSTARTED]	k ih k s t aa r t ah d
+2	[KICKSTARTING]	k ih k t s t aa r t ih ng
+2	[KICKSTARTS]	k ih k t s aa r t s
+2	[KICKUP]	k ih k ah p
+2	[KICKUPS]	k ih k ah p s
+2	[KICKY]	k ih k iy
+2	[KID]	k ih d
+2	[KIDDED]	k ih d ih d
+2	[KIDDER]	k ih d er
+2	[KIDDERS]	k ih d er z
+2	[KIDDIE]	k ih d iy
+2	[KIDDIED]	k ih d iy d
+2	[KIDDIER]	k ih d iy er
+2	[KIDDIERS]	k ih d iy er z
+2	[KIDDIES]	k ih d iy z
+2	[KIDDIEWINK]	k ih d w ih k ih n
+2	[KIDDIEWINKIE]	k ih d w ih k n iy
+2	[KIDDIEWINKIES]	k ih d w ih k ah n iy z
+2	[KIDDIEWINKS]	k ih d w ih k ah n z
+2	[KIDDING]	k ih d ih ng
+2	[KIDDINGLY]	k ih d ih ng l iy
+2	[KIDDINGS]	k ih d ih ng z
+2	[KIDDISH]	k ih d ih sh
+2	[KIDDISHNESS]	k ih d ih sh n ah s
+2	[KIDDISHNESSES]	k ih d ih sh n ah s ah s
+2	[KIDDLE]	k ih d ah l
+2	[KIDDLES]	k ih d ah l z
+2	[KIDDO]	k ih d ow
+2	[KIDDOES]	k ih d ow z
+2	[KIDDOS]	k ih d ow s
+2	[KIDDUSH]	k ih d uh sh
+2	[KIDDUSHES]	k ih d ah sh ah z
+2	[KIDDY]	k ih d iy
+2	[KIDDYING]	k ih d iy ih ng
+2	[KIDDYWINK]	k ih d w ih v ih k
+2	[KIDDYWINKS]	k ih d w ih v ih k s
+2	[KIDEL]	k ay d ah l
+2	[KIDELS]	k ay d ah l z
+2	[KIDGE]	k ih jh
+2	[KIDGIE]	k ih jh
+2	[KIDGIER]	k ih jh er
+2	[KIDGIEST]	k ih jh ih s t
+2	[KIDGLOVE]	k ih d g l ow v
+2	[KIDLET]	k ih d l ah t
+2	[KIDLETS]	k ih d l ah t s
+2	[KIDLIKE]	k ih d l ay k
+2	[KIDLING]	k ih d l ih ng
+2	[KIDLINGS]	k ih d l ih ng z
+2	[KIDLIT]	k ih d l ih t
+2	[KIDLITS]	k ih d l ih t s
+2	[KIDNAP]	k ih d n ae p
+2	[KIDNAPED]	k ih d n ae p t
+2	[KIDNAPEE]	k ih d n ey p iy
+2	[KIDNAPEES]	k ih d n ey p s
+2	[KIDNAPER]	k ih d n ae p er
+2	[KIDNAPERS]	k ih d n ae p er z
+2	[KIDNAPING]	k ih d n ae p ih ng
+2	[KIDNAPINGS]	k ih d n ae p ih ng z
+2	[KIDNAPPED]	k ih d n ae p t
+2	[KIDNAPPEE]	k ih d n p ey p
+2	[KIDNAPPEES]	k ih d n p ey z ah
+2	[KIDNAPPER]	k ih d n ae p er
+2	[KIDNAPPERS]	k ih d n ae p er z
+2	[KIDNAPPING]	k ih d n ae p ih ng
+2	[KIDNAPPINGS]	k ih d n ae p ih ng z
+2	[KIDNAPS]	k ih d n ae p s
+2	[KIDNEY]	k ih d n iy
+2	[KIDNEYLIKE]	k ih d n l ay k
+2	[KIDNEYS]	k ih d n iy z
+2	[KIDOLOGIES]	k ih d ao l ah jh iy z
+2	[KIDOLOGIST]	k ih d ah l ah jh ih s t
+2	[KIDOLOGISTS]	k ih d ah l oy z d z
+2	[KIDOLOGY]	k ih d ah l oy jh iy
+2	[KIDS]	k ih d z
+2	[KIDSKIN]	k ih d s k ih n
+2	[KIDSKINS]	k ih d s k ih n z
+2	[KIDSTAKES]	k ih d s t ey k s
+2	[KIDULT]	k ih d ah l t
+2	[KIDULTS]	k ih d ah l t s
+2	[KIDVID]	k ih d v ih d
+2	[KIDVIDS]	k ih d v ah d z
+2	[KIEF]	k iy f
+2	[KIEFS]	k iy f s
+2	[KIEKIE]	k iy k iy
+2	[KIEKIES]	k iy k iy z
+2	[KIELBASA]	k iy l b aa s ah
+2	[KIELBASAS]	k iy l b aa s ah z
+2	[KIELBASI]	k iy l b aa s iy
+2	[KIELBASY]	k iy l b aa s iy
+2	[KIER]	k ih r
+2	[KIERIE]	k ih ah r iy
+2	[KIERIES]	k iy r iy z
+2	[KIERS]	k iy r z
+2	[KIESELGUHR]	k iy z ah l g uh ah
+2	[KIESELGUHRS]	k iy s ah l hh er z
+2	[KIESELGUR]	k iy g s ah l er
+2	[KIESELGURS]	k iy g s ah l er z
+2	[KIESERITE]	k iy s er ay t
+2	[KIESERITES]	k iy s er ay t s
+2	[KIESTER]	k ay ih s t er
+2	[KIESTERS]	k iy s t er z
+2	[KIEV]	k iy eh v
+2	[KIEVE]	k iy v
+2	[KIEVES]	k iy v z
+2	[KIEVS]	k iy v z
+2	[KIF]	k iy f
+2	[KIFF]	k ih f
+2	[KIFS]	k ih f s
+2	[KIGHT]	k ay t
+2	[KIGHTS]	k ay t s
+2	[KIKOI]	k iy k ao iy
+2	[KIKOIS]	k iy k ow y uw z
+2	[KIKUMON]	k ih k m uw n
+2	[KIKUMONS]	k ih k m uw n z
+2	[KIKUYU]	k iy k uw y uw
+2	[KIKUYUS]	k iy k uw y uw z
+2	[KILD]	k ih l d
+2	[KILDERKIN]	k ih l d er k ah n
+2	[KILDERKINS]	k ih l d er k ah n z
+2	[KILERG]	k ay l er g
+2	[KILERGS]	k ay l er g z
+2	[KILEY]	k ay l iy
+2	[KILEYS]	k ay l iy z
+2	[KILIKITI]	k ih l ih k ih t iy
+2	[KILIKITIS]	k ah l ih k ah t ih s
+2	[KILIM]	k ih l iy m
+2	[KILIMS]	k ih l ih m z
+2	[KILL]	k ih l
+2	[KILLABLE]	k ih l ah b ah l
+2	[KILLADAR]	k ih l ah d aa r
+2	[KILLADARS]	k ih l ah d aa r z
+2	[KILLAS]	k ih l ah z
+2	[KILLASES]	k ih l aa s ih s
+2	[KILLCOW]	k ih l k aw
+2	[KILLCOWS]	k ih l k ow z
+2	[KILLCROP]	k ih l k r aa p
+2	[KILLCROPS]	k ih l k r aa p s
+2	[KILLDEE]	k ih l d iy
+2	[KILLDEER]	k ih l d ih r
+2	[KILLDEERS]	k ih l d er z
+2	[KILLDEES]	k ih l d iy z
+2	[KILLED]	k ih l d
+2	[KILLER]	k ih l er
+2	[KILLERS]	k ih l er z
+2	[KILLICK]	k ih l ih k
+2	[KILLICKS]	k ih l ih k s
+2	[KILLIE]	k ih l iy
+2	[KILLIES]	k ih l iy z
+2	[KILLIFISH]	k ih l ih f ih sh
+2	[KILLIFISHES]	k ih l iy f ih sh ih z
+2	[KILLIKINICK]	k ih l ih k ah n ih k
+2	[KILLIKINICKS]	k ih l ih k ah n ih k s
+2	[KILLING]	k ih l ih ng
+2	[KILLINGLY]	k ih l ih ng l ih
+2	[KILLINGS]	k ih l ih ng z
+2	[KILLJOY]	k ih l jh oy
+2	[KILLJOYS]	k ih l jh oy z
+2	[KILLOCK]	k ih l ah k
+2	[KILLOCKS]	k ih l ah k s
+2	[KILLOGIE]	k ih l ah jh iy
+2	[KILLOGIES]	k ih l ah jh iy z
+2	[KILLS]	k ih l z
+2	[KILLUT]	k ih l ah t
+2	[KILLUTS]	k ih l ah t s
+2	[KILN]	k ih l n
+2	[KILNED]	k ih l n d
+2	[KILNING]	k ih l n ih ng
+2	[KILNS]	k ih l n z
+2	[KILO]	k ih l ow
+2	[KILOAMPERE]	k ih l ah m p r uw
+2	[KILOAMPERES]	k ih l ah m p er z
+2	[KILOBAR]	k ih l ah b aa r k
+2	[KILOBARS]	k ih l ah b aa r z
+2	[KILOBASE]	k ih l ah b ey s
+2	[KILOBASES]	k ih l ah b ey s ih z
+2	[KILOBAUD]	k ih l ah b ao d
+2	[KILOBAUDS]	k ih l ah b ao d z
+2	[KILOBIT]	k ih l ah b ih t
+2	[KILOBITS]	k ah l aa b ah t s
+2	[KILOBYTE]	k ih l ow b ay t
+2	[KILOBYTES]	k ih l ow b ay t s
+2	[KILOCALORIE]	k ih l ah k ae l er iy
+2	[KILOCALORIES]	k ih l ah k ae l er iy z
+2	[KILOCURIE]	k ih l ah k y uh r iy
+2	[KILOCURIES]	k ah l aa k y er ah s
+2	[KILOCYCLE]	k ih l ah s ay k l
+2	[KILOCYCLES]	k ih l ah s ay k l z
+2	[KILOGAUSS]	k ih l ah g ao s
+2	[KILOGAUSSES]	k ih l ah g ow s ih z
+2	[KILOGRAM]	k ih l ah g r ae m
+2	[KILOGRAMME]	k ih l ah g r ae m
+2	[KILOGRAMMES]	k ih l ah g r ae m z
+2	[KILOGRAMS]	k ih l ah g r ae m z
+2	[KILOGRAY]	k ih l ah g r ey
+2	[KILOGRAYS]	k ih l ah g r ey z
+2	[KILOHERTZ]	k ih l ah hh er t s
+2	[KILOHERTZES]	k ih l ah er t ih f s t
+2	[KILOJOULE]	k ih l ah jh uw
+2	[KILOJOULES]	k ih l ah jh uw ah l z
+2	[KILOLITER]	k ih l ah t er ih ng
+2	[KILOLITERS]	k ih l ah t er ih z
+2	[KILOLITRE]	k ih l ah l iy t ah r
+2	[KILOLITRES]	k ih l ah l iy t ah z
+2	[KILOMETER]	k ah l aa m ah t er
+2	[KILOMETERS]	k ah l aa m ah t er z
+2	[KILOMETRE]	k ih l ao m ah t er
+2	[KILOMETRES]	k ih l ao m ah t er z
+2	[KILOMETRIC]	k ih l ah m eh t r ih k
+2	[KILOMETRICAL]	k ay l ow m eh t r ah k ey l
+2	[KILOMOLE]	k ih l ah m ow l
+2	[KILOMOLES]	k ih l ah m ow l z
+2	[KILOPARSEC]	k ih l ah p aa r s eh k
+2	[KILOPARSECS]	k ih l ah p aa r s eh k s
+2	[KILOPASCAL]	k ih l aa p ah k ah s ah l
+2	[KILOPASCALS]	k ih l ao p ah k ae s ih z
+2	[KILOPOND]	k ih l ah p aa n d
+2	[KILOPONDS]	k ih l ah p aa n d z
+2	[KILORAD]	k ih l er ae d
+2	[KILORADS]	k ih l er ae d z
+2	[KILOS]	k iy l ow z
+2	[KILOTON]	k ih l ah t ah n
+2	[KILOTONNE]	k ih l ah t ow n
+2	[KILOTONNES]	k ih l ah t ow n z
+2	[KILOTONS]	k ih l ah t ah n z
+2	[KILOVOLT]	k ih l ah v aa t
+2	[KILOVOLTS]	k ih l ah v ow l t s
+2	[KILOWATT]	k ih l ah w aa t
+2	[KILOWATTS]	k ih l ah w aa t s
+2	[KILP]	k ih l p
+2	[KILPS]	k ih l p s
+2	[KILT]	k ih l t
+2	[KILTED]	k ih l t ah d
+2	[KILTER]	k ih l t er
+2	[KILTERS]	k ih l t er z
+2	[KILTIE]	k ih l t iy
+2	[KILTIES]	k ih l t iy z
+2	[KILTING]	k ih l t ih ng
+2	[KILTINGS]	k ih l t ih ng z
+2	[KILTLIKE]	k ih l t k l ay k
+2	[KILTS]	k ih l t s
+2	[KILTY]	k ih l t iy
+2	[KIMBERLITE]	k ih m b er l ay t
+2	[KIMBERLITES]	k ih m b er ah l t s
+2	[KIMBO]	k ih m b ow
+2	[KIMBOED]	k ih m b oy d
+2	[KIMBOING]	k ih m b ao ng
+2	[KIMBOS]	k ih m b ow s
+2	[KIMCHEE]	k ih m ch iy
+2	[KIMCHEES]	k ih m ch iy z
+2	[KIMCHI]	k ih m ch iy
+2	[KIMCHIS]	k ih m ch iy z
+2	[KIMMER]	k ih m er
+2	[KIMMERS]	k ih m er z
+2	[KIMONO]	k ah m ow n ah
+2	[KIMONOED]	k ah m ow n ow d
+2	[KIMONOS]	k ah m ow n ah z
+2	[KIN]	k ih n
+2	[KINA]	k iy n ah
+2	[KINAESTHESES]	k ay n ah s th iy s ih z
+2	[KINAESTHESIA]	k ih n ih s th iy s iy ah s
+2	[KINAESTHESIAS]	k ih n ih s t eh sh ah s ah s
+2	[KINAESTHESIS]	k ay n ah s th iy s ah s
+2	[KINAESTHETIC]	k ih n ah s t eh th ih t ih k
+2	[KINAKINA]	k ih n ah k iy n ah
+2	[KINAKINAS]	k ih n ah k iy n ah s
+2	[KINARA]	k ih n aa r ah
+2	[KINARAS]	k ih n er ah z
+2	[KINAS]	k ay n ah s
+2	[KINASE]	k ay n ey z
+2	[KINASES]	k ay n ah s ah z
+2	[KINCHIN]	k ih n ch ih n
+2	[KINCHINS]	k ih n ch ih n z
+2	[KINCOB]	k ih ng k ah b
+2	[KINCOBS]	k ih ng k aa z
+2	[KIND]	k ay n d
+2	[KINDA]	k ih n d ah
+2	[KINDED]	k ih n d ah d
+2	[KINDER]	k ay n d er
+2	[KINDERGARTEN]	k ih n d er g aa r t ah n
+2	[KINDERGARTENER]	k ih n d er g ey t er n d
+2	[KINDERGARTENERS]	k ih n d er g ae n t er er z
+2	[KINDERGARTENS]	k ih n d er g aa r t ah n z
+2	[KINDERGARTNER]	k ih n d er g aa r t n er
+2	[KINDERGARTNERS]	k ih n d er g aa r t n er z
+2	[KINDERS]	k ih n d er z
+2	[KINDERSPIEL]	k ih n d er s p iy l
+2	[KINDERSPIELS]	k ih n d er s p iy l z
+2	[KINDEST]	k ay n d ah s t
+2	[KINDHEARTED]	k ih n d hh aa r t ah d
+2	[KINDHEARTEDLY]	k ih n d hh aa r t ih d l iy
+2	[KINDHEARTEDNESS]	k ih n d hh eh d r ah t s
+2	[KINDIE]	k ih n d iy
+2	[KINDIES]	k ih n d iy z
+2	[KINDING]	k ay n d ih ng
+2	[KINDLE]	k ih n d ah l
+2	[KINDLED]	k ih n d ah l d
+2	[KINDLER]	k ih n d ah l er
+2	[KINDLERS]	k ih n d l er z
+2	[KINDLES]	k ih n d l z
+2	[KINDLESS]	k ih n d l ah s
+2	[KINDLESSLY]	k ay n d l ah s l iy
+2	[KINDLIER]	k ay n d l ih ah r
+2	[KINDLIEST]	k ay n d l ih ih s t
+2	[KINDLILY]	k ih n d l iy
+2	[KINDLINESS]	k ih n d l ay n z
+2	[KINDLINESSES]	k ih n d ah l ih n s ah z
+2	[KINDLING]	k ih n d l ih ng
+2	[KINDLINGS]	k ih n d l ih ng z
+2	[KINDLY]	k ay n d l iy
+2	[KINDNESS]	k ay n d n ah s
+2	[KINDNESSES]	k ay n d n ah s ih z
+2	[KINDRED]	k ih n d r ih d
+2	[KINDREDNESS]	k ih n d r ih d n ah s
+2	[KINDREDNESSES]	k ih n d r ih d eh n s ih z
+2	[KINDREDS]	k ih n d r ah d z
+2	[KINDREDSHIP]	k ih n d r ah d ih sh ih p
+2	[KINDREDSHIPS]	k ay n d r ah d ih s ih z
+2	[KINDS]	k ay n d z
+2	[KINDY]	k ay n d iy
+2	[KINE]	k ay n
+2	[KINEMA]	k ih n ih m ah
+2	[KINEMAS]	k ih n ah m ah z
+2	[KINEMATIC]	k ih n ih m ae t ih k
+2	[KINEMATICAL]	k ih n ih m ah t eh k ah t ah l
+2	[KINEMATICALLY]	k ih n ih m ae t ih k ah l iy
+2	[KINEMATICS]	k ih n ah m ae t ih k s
+2	[KINEMATOGRAPH]	k ih n ah m ah g aa t er
+2	[KINEMATOGRAPHER]	k ih n ih m aa g t er ih p
+2	[KINEMATOGRAPHIC]	k ih n ih m ah g t aa r ih k ah
+2	[KINEMATOGRAPHS]	k ih n ah m ah g aa t er z
+2	[KINEMATOGRAPHY]	k ih n ih m ah t ao r g ah f iy
+2	[KINES]	k ay n z
+2	[KINESCOPE]	k ih n ih s k ow p
+2	[KINESCOPED]	k ih n ih s k ow p t
+2	[KINESCOPES]	k ih n ih s k ow p s
+2	[KINESCOPING]	k ay n s k ow p ih ng
+2	[KINESES]	k ay n z ih z
+2	[KINESIATRIC]	k ih n iy s eh t r ih k t iy
+2	[KINESIATRICS]	k ih n iy s eh t r ih k s
+2	[KINESIC]	k ih n s iy ih k
+2	[KINESICS]	k ih n iy s ih k s
+2	[KINESIOLOGIES]	k ih n ih s iy aa l ah jh iy z
+2	[KINESIOLOGIST]	k ih n iy s iy aa l ah jh ih s t
+2	[KINESIOLOGISTS]	k ih n iy s iy aa l ih jh ih s t s
+2	[KINESIOLOGY]	k ih n ih s iy aa l ah jh iy
+2	[KINESIPATH]	k ih n ih s p ae th
+2	[KINESIPATHIC]	k ih n ih s ih p ae th ih t
+2	[KINESIPATHIES]	k ih n ih s ah f ey t iy ah s
+2	[KINESIPATHIST]	k ih n ih s eh p ah t ah s t
+2	[KINESIPATHISTS]	k ih n ih s eh p ah t ah s t s
+2	[KINESIPATHS]	k ih n ih s p ey t ah s
+2	[KINESIPATHY]	k ih n ih s ih p ae th ah t iy
+2	[KINESIS]	k ih n iy s ih s
+2	[KINESISES]	k ih n ah s ay z ah z
+2	[KINESITHERAPIES]	k ih n ih s eh f er t iy p s
+2	[KINESITHERAPY]	k ih n ih s eh f t er ih sh
+2	[KINESTHESES]	k ih n ih s th s iy z
+2	[KINESTHESIA]	k ih n ih s th iy zh ah
+2	[KINESTHESIAS]	k ih n ih s th iy zh ah s
+2	[KINESTHESIS]	k ih n ih s th s iy z
+2	[KINESTHETIC]	k ih n ah s th eh t ih k
+2	[KINESTHETICALLY]	k ih n ih s t eh th ih k ah l iy
+2	[KINETHEODOLITE]	k ih n ih th eh d ah t ao l iy
+2	[KINETHEODOLITES]	k ih n ih th eh d ah t ah l z
+2	[KINETIC]	k ah n eh t ih k
+2	[KINETICAL]	k ih n ih t eh k ah l
+2	[KINETICALLY]	k ih n ih t eh k t ah l iy
+2	[KINETICIST]	k ih n ah t ih s ah t s
+2	[KINETICISTS]	k ih n ah t ih s ah t s
+2	[KINETICS]	k ah n eh t ih k s
+2	[KINETIN]	k ih n ih t ah n
+2	[KINETINS]	k ay n ah n t s
+2	[KINETOCHORE]	k ih n iy t ow k ao
+2	[KINETOCHORES]	k ih n ah t ao r ch er z
+2	[KINETOGRAPH]	k ay n ih t p ao r jh
+2	[KINETOGRAPHS]	k ay n ih t p ao r jh ah z
+2	[KINETONUCLEI]	k ih n ih t ah n ch uw ah l iy
+2	[KINETONUCLEUS]	k ih n ih t ah n s ah k ah l z
+2	[KINETONUCLEUSES]	k ih n ih t ah n uw s ah n ow l z
+2	[KINETOPLAST]	k ih n ih t aa p l ah s t
+2	[KINETOPLASTS]	k ih n ih t aa p l ah s t s
+2	[KINETOSCOPE]	k ay n ah t s p ow k
+2	[KINETOSCOPES]	k ih n ih k t ow p ah s ah z
+2	[KINETOSOME]	k ih n ah t ow s t ow m
+2	[KINETOSOMES]	k ih n ah t ow s m ah t s
+2	[KINFOLK]	k ih n f ao l k
+2	[KINFOLKS]	k ih n f ao k s
+2	[KING]	k ih ng
+2	[KINGBIRD]	k ih ng b er d
+2	[KINGBIRDS]	k ih ng b er d z
+2	[KINGBOLT]	k ih ng b l ao t
+2	[KINGBOLTS]	k ih ng b l ao t s
+2	[KINGCRAFT]	k ih ng k r ae f t
+2	[KINGCRAFTS]	k ih ng k r ae f t s
+2	[KINGCUP]	k ih ng k ah p
+2	[KINGCUPS]	k ih ng k ah p s
+2	[KINGDOM]	k ih ng d ah m
+2	[KINGDOMED]	k ih ng d ah m ah d
+2	[KINGDOMLESS]	k ih ng d ah l m ah s
+2	[KINGDOMS]	k ih ng d ah m z
+2	[KINGED]	k ih n jh d
+2	[KINGFISH]	k ih ng f ih sh
+2	[KINGFISHER]	k ih ng f ih sh er
+2	[KINGFISHERS]	k ih ng f ih sh er z
+2	[KINGFISHES]	k ih ng f ih sh ih z
+2	[KINGHOOD]	k ih ng hh uh d
+2	[KINGHOODS]	k ih ng hh aw d z
+2	[KINGING]	k ih ng ih ng
+2	[KINGKLIP]	k ih ng k l ih ng k
+2	[KINGKLIPS]	k ih ng k l ih ng z k
+2	[KINGLE]	k ih ng g ah l
+2	[KINGLES]	k ih ng g ah l z
+2	[KINGLESS]	k ih ng l ah s
+2	[KINGLET]	k ih ng g ah l t
+2	[KINGLETS]	k ih ng g ah l t s
+2	[KINGLIER]	k ih ng g l iy er
+2	[KINGLIEST]	k ih ng l iy ah s t
+2	[KINGLIHOOD]	k ih ng l ih d w aa
+2	[KINGLIHOODS]	k ih ng l ih d w aa m z
+2	[KINGLIKE]	k ih ng l ay k
+2	[KINGLINESS]	k ih ng g l ay n z
+2	[KINGLINESSES]	k ih ng g ah l n ah s
+2	[KINGLING]	k ih ng g ah l ih ng
+2	[KINGLINGS]	k ih ng g ah l ih ng z
+2	[KINGLY]	k ih ng l iy
+2	[KINGMAKER]	k ih ng m ey k er
+2	[KINGMAKERS]	k ih ng m ey k er z
+2	[KINGPIN]	k ih ng p ih n
+2	[KINGPINS]	k ih ng p ih n z
+2	[KINGPOST]	k ih ng p ao p t s
+2	[KINGPOSTS]	k ih ng p ao p t s ih z
+2	[KINGS]	k ih ng z
+2	[KINGSHIP]	k ih ng sh ih p
+2	[KINGSHIPS]	k ih ng sh ih p s
+2	[KINGSIDE]	k ih ng z ih d
+2	[KINGSIDES]	k ih ng z ih d z
+2	[KINGSNAKE]	k ih ng s k ey n k
+2	[KINGSNAKES]	k ih ng s n ah k ae s
+2	[KINGWOOD]	k ih ng w uh d
+2	[KINGWOODS]	k ih ng w uh d z
+2	[KININ]	k ih n ih n
+2	[KININS]	k ih n ih n z
+2	[KINK]	k ih ng k
+2	[KINKAJOU]	k ih ng k ah jh uw
+2	[KINKAJOUS]	k ih ng k y uw ah s
+2	[KINKED]	k ih ng k t
+2	[KINKIER]	k ih ng k ih ah r
+2	[KINKIEST]	k ih ng k ih ih s t
+2	[KINKILY]	k ih ng k ih l iy
+2	[KINKINESS]	k ih ng k n ay n z
+2	[KINKINESSES]	k ih ng k n iy ah s n ah s
+2	[KINKING]	k ih ng k ih ng
+2	[KINKLE]	k ih ng k ah l
+2	[KINKLES]	k ih ng k ah l z
+2	[KINKS]	k ih ng k s
+2	[KINKY]	k ih ng k iy
+2	[KINLESS]	k ih n l ah s
+2	[KINNIKINIC]	k ih n ih k ah n ih k ih n
+2	[KINNIKINICK]	k ih n ih k n ih k ih n
+2	[KINNIKINICKS]	k ih n ih k n ih k ah n s
+2	[KINNIKINICS]	k ih n ih k ah n ih s ih z
+2	[KINNIKINNICK]	k ih n ih k ih n ih k
+2	[KINNIKINNICKS]	k ih n ih k n ih k ah n s ih z
+2	[KINO]	k iy n ow
+2	[KINONE]	k ih n ah n
+2	[KINONES]	k ay n ow n z
+2	[KINOS]	k ih n ow s
+2	[KINRED]	k ih n r d
+2	[KINREDS]	k ih n r d ah s
+2	[KINS]	k ih n z
+2	[KINSFOLK]	k ih n z f ow k
+2	[KINSFOLKS]	k ih n s f ao k s
+2	[KINSHIP]	k ih n sh ih p
+2	[KINSHIPS]	k ih n sh ih p s
+2	[KINSMAN]	k ih n z m ae n
+2	[KINSMEN]	k ih n z m ah n
+2	[KINSWOMAN]	k ih n z w uh m ah n
+2	[KINSWOMEN]	k ih n z w ih m ih n
+2	[KINTLEDGE]	k ih n t ah l d
+2	[KINTLEDGES]	k ih n t ah l d ih jh ah z
+2	[KIORE]	k iy ao r ey
+2	[KIORES]	k ay er z
+2	[KIOSK]	k iy ao s k
+2	[KIOSKS]	k iy ao s k s
+2	[KIP]	k ih p
+2	[KIPE]	k ay p
+2	[KIPES]	k ay p s
+2	[KIPP]	k ih p
+2	[KIPPA]	k ih p ah
+2	[KIPPAGE]	k ih p ih jh
+2	[KIPPAGES]	k ih p ih jh ih z
+2	[KIPPAH]	k ih p ah
+2	[KIPPAHS]	k ih p ah z
+2	[KIPPAS]	k ih p ah z
+2	[KIPPED]	k ih p t
+2	[KIPPEN]	k ih p ah n
+2	[KIPPER]	k ih p er
+2	[KIPPERED]	k ih p er d
+2	[KIPPERER]	k ih p er er
+2	[KIPPERERS]	k ih p er er z
+2	[KIPPERING]	k ih p er ih ng
+2	[KIPPERS]	k ih p er z
+2	[KIPPING]	k ih p ih ng
+2	[KIPPOT]	k ih p ah t
+2	[KIPPS]	k ih p s
+2	[KIPS]	k ih p
+2	[KIPSKIN]	k ih p s k ih n
+2	[KIPSKINS]	k ih p s k ih n z
+2	[KIPUNJI]	k ih p ah n jh ih
+2	[KIPUNJIS]	k ih p ah n jh ih n z
+2	[KIR]	k ih r
+2	[KIRANA]	k ih r aa n ah
+2	[KIRANAS]	k ay r ah n ah s
+2	[KIRBEH]	k er b
+2	[KIRBEHS]	k er b ih sh
+2	[KIRBIGRIP]	k er b ih ng r ih p
+2	[KIRBIGRIPS]	k er b ih ng er z
+2	[KIRBY]	k er b iy
+2	[KIRIGAMI]	k ih r ih g aa m ih
+2	[KIRIGAMIS]	k ih r ih g aa m ih s
+2	[KIRIMON]	k ih r ih m ah n
+2	[KIRIMONS]	k ih r ih m ah n z
+2	[KIRK]	k er k
+2	[KIRKED]	k er k t
+2	[KIRKING]	k er k ih ng
+2	[KIRKINGS]	k er k ih ng z
+2	[KIRKMAN]	k er k m ah n
+2	[KIRKMEN]	k er k m ah n
+2	[KIRKS]	k er k s
+2	[KIRKTON]	k er k t ah n
+2	[KIRKTONS]	k er k t ah n z
+2	[KIRKWARD]	k er k w er d
+2	[KIRKYAIRD]	k er k ay er d
+2	[KIRKYAIRDS]	k er k ay er d z
+2	[KIRKYARD]	k ih r k y ae r d
+2	[KIRKYARDS]	k er k y aa r d z
+2	[KIRMESS]	k er m ah s
+2	[KIRMESSES]	k er m ah s ah z
+2	[KIRN]	k er n
+2	[KIRNED]	k er n d
+2	[KIRNING]	k er n ih ng
+2	[KIRNS]	k er n z
+2	[KIRPAN]	k ih ah p aa n
+2	[KIRPANS]	k er p ah n z
+2	[KIRRI]	k ih r iy
+2	[KIRRIS]	k ih r ah s
+2	[KIRS]	k er z
+2	[KIRSCH]	k er sh
+2	[KIRSCHES]	k er sh ih z
+2	[KIRSCHWASSER]	k er sh w aa s er z
+2	[KIRSCHWASSERS]	k er sh w aa s er z
+2	[KIRTAN]	k ih ah t ah n
+2	[KIRTANS]	k er t ah n z
+2	[KIRTLE]	k ah t l
+2	[KIRTLED]	k ah t l d
+2	[KIRTLES]	k er t l z
+2	[KIS]	k ih s
+2	[KISAN]	k ih z ah n
+2	[KISANS]	k ih z ah n z
+2	[KISH]	k ih sh
+2	[KISHES]	k ih sh ih z
+2	[KISHKA]	k ih sh k ah
+2	[KISHKAS]	k ih sh k ah z
+2	[KISHKE]	k ih sh k ah
+2	[KISHKES]	k ih sh k s
+2	[KISKADEE]	k ih s k ah d iy
+2	[KISKADEES]	k ih s k ey d z
+2	[KISMAT]	k ih s m ah t
+2	[KISMATS]	k ih z m ah t s
+2	[KISMET]	k ih z m ih t
+2	[KISMETIC]	k ih s m eh t ih k
+2	[KISMETS]	k ih z m ih t s
+2	[KISS]	k ih s
+2	[KISSABLE]	k ih s ah b ah l
+2	[KISSABLY]	k ih s ah b l iy
+2	[KISSAGRAM]	k ih s aa g r ey m ah
+2	[KISSAGRAMS]	k ih s ah g r ae m z
+2	[KISSED]	k ih s t
+2	[KISSEL]	k ih s ah l
+2	[KISSELS]	k ih s ah l z
+2	[KISSER]	k ih s er
+2	[KISSERS]	k ih s ah z
+2	[KISSES]	k ih s ah z
+2	[KISSIER]	k ih s iy er
+2	[KISSIEST]	k ih s iy ah s t
+2	[KISSING]	k ih s ih ng
+2	[KISSINGS]	k ih s ih ng z
+2	[KISSOGRAM]	k ih s g aa r m ih jh
+2	[KISSOGRAMS]	k ih s g aa r ah m z
+2	[KISSPEPTIN]	k ih s p eh s t ah n
+2	[KISSPEPTINS]	k ih s p eh s t ah n z
+2	[KISSY]	k ih s iy
+2	[KIST]	k ih s t
+2	[KISTED]	k ih s t ih d
+2	[KISTFUL]	k ih s t f ah l
+2	[KISTFULS]	k ih s t f ah l z
+2	[KISTING]	k ih s t ih ng
+2	[KISTS]	k ih s t s
+2	[KISTVAEN]	k ih s t v ay n
+2	[KISTVAENS]	k ih s t v ih n z
+2	[KIT]	k ih t
+2	[KITBAG]	k ih t b ae g
+2	[KITBAGS]	k ih t b ae g z
+2	[KITCHEN]	k ih ch ah n
+2	[KITCHENALIA]	k ih ch ah n ae l y ah
+2	[KITCHENALIAS]	k ih ch ah n ae l y ah s
+2	[KITCHENDOM]	k ih ch n d ah m
+2	[KITCHENDOMS]	k ih ch ah n d aa m z
+2	[KITCHENED]	k ih ch ah n d
+2	[KITCHENER]	k ih ch ah n er
+2	[KITCHENERS]	k ih ch n eh r z
+2	[KITCHENET]	k ih ch ah n t iy
+2	[KITCHENETS]	k ih ch n iy t s
+2	[KITCHENETTE]	k ih ch ah n eh t
+2	[KITCHENETTES]	k ih ch ih n eh t s
+2	[KITCHENING]	k ih ch ah n ih ng
+2	[KITCHENMAID]	k ih ch m eh n d
+2	[KITCHENMAIDS]	k ih ch m eh n d ih z
+2	[KITCHENS]	k ih ch ah n z
+2	[KITCHENWARE]	k ih ch ah n w eh r
+2	[KITCHENWARES]	k ih ch ah n w eh r z
+2	[KITE]	k ay t
+2	[KITEBOARD]	k ih t b ao r d
+2	[KITEBOARDS]	k ih t b ao r d z
+2	[KITED]	k ay t ih d
+2	[KITELIKE]	k ih t ah l ay k
+2	[KITENGE]	k ih t ih ng
+2	[KITENGES]	k ih t ih ng z
+2	[KITER]	k ay t er
+2	[KITERS]	k ay t er z
+2	[KITES]	k ay t s
+2	[KITESURFER]	k ih t s w er f er
+2	[KITESURFERS]	k ih t s w er f er z
+2	[KITESURFING]	k ay t s w er f ih ng
+2	[KITESURFINGS]	k ay t s w er f ih ng z
+2	[KITH]	k ih th
+2	[KITHARA]	k ih th er ah
+2	[KITHARAS]	k ih th er ah z
+2	[KITHE]	k ay dh
+2	[KITHED]	k ih dh d
+2	[KITHES]	k ih th s
+2	[KITHING]	k ih th ih ng
+2	[KITHS]	k ih th s
+2	[KITING]	k ay t ih ng
+2	[KITINGS]	k ay t ih ng z
+2	[KITLING]	k ih t l ih ng
+2	[KITLINGS]	k ih t l ih ng z
+2	[KITS]	k ih t s
+2	[KITSCH]	k ih ch
+2	[KITSCHES]	k ih ch ih z
+2	[KITSCHIER]	k ih ch iy er
+2	[KITSCHIEST]	k ih ch iy ch ah s t
+2	[KITSCHIFIED]	k ih ch iy f ay d
+2	[KITSCHIFIES]	k ih ch iy f ay z
+2	[KITSCHIFY]	k ih ch ih sh iy
+2	[KITSCHIFYING]	k ih ch iy f ay z ih ng
+2	[KITSCHILY]	k ih ch ah l iy
+2	[KITSCHNESS]	k ih ch n ah s
+2	[KITSCHNESSES]	k ih ch n s iy z
+2	[KITSCHY]	k ih ch iy
+2	[KITSET]	k ih t s t
+2	[KITSETS]	k ih t s t ih s
+2	[KITTED]	k ih t ih d
+2	[KITTEL]	k ih t ah l
+2	[KITTELS]	k ih t ah l z
+2	[KITTEN]	k ih t ah n
+2	[KITTENED]	k ih t n d
+2	[KITTENIER]	k ih t n iy er
+2	[KITTENIEST]	k ih t ah n ah s t
+2	[KITTENING]	k ih t n ih ng
+2	[KITTENISH]	k ih t n ih sh
+2	[KITTENISHLY]	k ih t ih n sh ah l iy
+2	[KITTENISHNESS]	k ih t ih n hh ih n s ih z
+2	[KITTENISHNESSES]	k ih t ih n n ih sh ah n z
+2	[KITTENS]	k ih t ah n z
+2	[KITTENY]	k ih t ah n iy
+2	[KITTIES]	k ih t iy z
+2	[KITTING]	k ih t ih ng
+2	[KITTIWAKE]	k ih t ih w ey k
+2	[KITTIWAKES]	k ih t iy w ey k s
+2	[KITTLE]	k ih t ah l
+2	[KITTLED]	k ih t ah l d
+2	[KITTLER]	k ih t ah l er
+2	[KITTLES]	k ih t ah l z
+2	[KITTLEST]	k ih t ah l ah s t
+2	[KITTLIER]	k ih t l ay er
+2	[KITTLIEST]	k ih t l ay sh ah n t s
+2	[KITTLING]	k ih t ah l ih ng
+2	[KITTLY]	k ih t l iy
+2	[KITTUL]	k ih t ah l
+2	[KITTULS]	k ih t ah l z
+2	[KITTY]	k ih t iy
+2	[KITUL]	k ih t ah l
+2	[KITULS]	k ih t ah l z
+2	[KIVA]	k iy v ah
+2	[KIVAS]	k ih v ah s
+2	[KIWI]	k iy w iy
+2	[KIWIFRUIT]	k iy w iy f r uw t
+2	[KIWIFRUITS]	k iy w iy f r uw t s
+2	[KIWIS]	k iy w iy z
+2	[KIWISPORTS]	k ay v w ao s t er z
+2	[KLANG]	k l ae ng
+2	[KLANGFARBE]	k l ae ng f er ah b
+2	[KLANGFARBES]	k l ae ng f er ah n z
+2	[KLANGS]	k l ae ng z
+2	[KLAP]	k l ae p
+2	[KLAPPED]	k l ae p t
+2	[KLAPPING]	k l ae p ih ng
+2	[KLAPS]	k l ae p s
+2	[KLATCH]	k l ae ch
+2	[KLATCHES]	k l ae ch ah z
+2	[KLATSCH]	k l ae ch
+2	[KLATSCHES]	k l ae ch ih z
+2	[KLAVERN]	k l ey v er n
+2	[KLAVERNS]	k l ey v er n z
+2	[KLAVIER]	k l ey v y er
+2	[KLAVIERS]	k l ey v y er z
+2	[KLAXON]	k l ae k s ah n
+2	[KLAXONED]	k l ae k s ah n d
+2	[KLAXONING]	k l ae k s n ih ng
+2	[KLAXONS]	k l ae k s n z
+2	[KLEAGLE]	k l iy g ah l
+2	[KLEAGLES]	k l iy g ah l z
+2	[KLEBSIELLA]	k l eh b s iy l ah
+2	[KLEBSIELLAS]	k l eh b s ih g ah l z
+2	[KLEENEX]	k l iy n ah k s
+2	[KLEENEXES]	k l iy n eh k s ih z
+2	[KLEFTIKO]	k l eh f t ih k ow
+2	[KLEFTIKOS]	k l eh f t ih k aa z
+2	[KLEINHUISIE]	k l ay n hh ay z w iy z
+2	[KLEINHUISIES]	k l ay n hh ih s w ih s
+2	[KLENDUSIC]	k l eh n d uw s ih k
+2	[KLENDUSITIES]	k l eh n d ah s ih t ih t s iy
+2	[KLENDUSITY]	k l eh n d ah s ih t iy ah t
+2	[KLEPHT]	k l eh f t
+2	[KLEPHTIC]	k l eh f t ih k
+2	[KLEPHTISM]	k l eh f t ih z m
+2	[KLEPHTISMS]	k l eh f t ih z ah m z
+2	[KLEPHTS]	k l eh f t s
+2	[KLEPTO]	k l eh p t ow
+2	[KLEPTOCRACIES]	k l eh p t ah s t r ay z
+2	[KLEPTOCRACY]	k l eh p t ah b ih ch iy
+2	[KLEPTOCRAT]	k l eh p t ah k r ae t
+2	[KLEPTOCRATIC]	k l eh p t ah k r ae t ih k
+2	[KLEPTOCRATS]	k l eh p t ah k aa t s
+2	[KLEPTOMANIA]	k l eh p t ah m ey n iy ah
+2	[KLEPTOMANIAC]	k l eh p t ah m ey n iy ae k
+2	[KLEPTOMANIACS]	k l eh p t ah m ey n ih ae k s
+2	[KLEPTOMANIAS]	k l eh p t ah m ey n iy ah z
+2	[KLEPTOS]	k l eh p t ow z
+2	[KLETT]	k l eh t
+2	[KLETTERSCHUH]	k l eh t er sh uw
+2	[KLETTERSCHUHE]	k l eh t er sh uw
+2	[KLETTS]	k l eh t s
+2	[KLEZMER]	k l eh z m er
+2	[KLEZMERS]	k l eh z m er z
+2	[KLEZMORIM]	k l eh z m er ih t
+2	[KLICK]	k l ih k
+2	[KLICKS]	k l ih k s
+2	[KLIEG]	k l iy g
+2	[KLIEGS]	k l iy g z
+2	[KLIK]	k l ih k
+2	[KLIKS]	k l ih k s
+2	[KLINKER]	k l ih ng k er
+2	[KLINKERS]	k l ih ng k er z
+2	[KLINOSTAT]	k l ih n ow s t ah t
+2	[KLINOSTATS]	k l ih n ow s t ah t s
+2	[KLIPDAS]	k l ih p d ah z
+2	[KLIPDASES]	k l ih p d ah s ih z
+2	[KLIPSPRINGER]	k l ih p s p r ih ng ah
+2	[KLIPSPRINGERS]	k l ih p s t r ih ng er z
+2	[KLISTER]	k l ih s t er
+2	[KLISTERS]	k l ih s t er z
+2	[KLONDIKE]	k l aa n d ay k
+2	[KLONDIKED]	k l aa n d ay k t
+2	[KLONDIKER]	k l aa n d ih k er
+2	[KLONDIKERS]	k l aa n d ih k er z
+2	[KLONDIKES]	k l aa n d ih k s
+2	[KLONDIKING]	k l aa n d ih k ih ng
+2	[KLONDYKE]	k l aa n d ay k
+2	[KLONDYKED]	k l aa n d ay k t
+2	[KLONDYKER]	k l aa n d ay k er
+2	[KLONDYKERS]	k l aa n d ay k er z
+2	[KLONDYKES]	k l aa n d ay k s
+2	[KLONDYKING]	k l aa n d ih k ih ng
+2	[KLONG]	k l ao ng
+2	[KLONGS]	k l ao ng z
+2	[KLOOCH]	k l uw ch
+2	[KLOOCHES]	k l uw ch ih z
+2	[KLOOCHMAN]	k l ah ch m ah n
+2	[KLOOCHMANS]	k l ah ch m ah n z
+2	[KLOOCHMEN]	k l uw ch m ah n
+2	[KLOOF]	k l uw f
+2	[KLOOFS]	k l uw f s
+2	[KLOOTCH]	k l uw ch
+2	[KLOOTCHES]	k l uw ch ah z
+2	[KLOOTCHMAN]	k l ah ch m ah n
+2	[KLOOTCHMANS]	k l ah ch m ah n z
+2	[KLOOTCHMEN]	k l uw t k m ah n
+2	[KLUDGE]	k l ah jh
+2	[KLUDGED]	k l ah jh d
+2	[KLUDGES]	k l ah jh ih z
+2	[KLUDGEY]	k l ah jh d iy
+2	[KLUDGIER]	k l ah jh iy er
+2	[KLUDGIEST]	k l ah jh ih s t
+2	[KLUDGING]	k l ay jh d
+2	[KLUDGY]	k l ah jh iy
+2	[KLUGE]	k l uw jh
+2	[KLUGED]	k l ah jh d
+2	[KLUGES]	k l uw jh ih z
+2	[KLUGING]	k l uw g ih ng
+2	[KLUTZ]	k l ah t s
+2	[KLUTZES]	k l ah t s ih z
+2	[KLUTZIER]	k l ah t s iy er
+2	[KLUTZIEST]	k l ah t s ah s t
+2	[KLUTZINESS]	k l ah t s ah n z
+2	[KLUTZINESSES]	k l ah t s ah n s iy z
+2	[KLUTZY]	k l ah t s iy
+2	[KLYSTRON]	k l ih s t r ah n
+2	[KLYSTRONS]	k l ih s t r ah n z
+2	[KNACK]	n ae k
+2	[KNACKED]	n ae k t
+2	[KNACKER]	n ae k ah
+2	[KNACKERED]	n ae k ah d
+2	[KNACKERIES]	n ae k er iy z
+2	[KNACKERING]	n ae k er ih ng
+2	[KNACKERS]	n ae k ah z
+2	[KNACKERY]	n ae k er iy
+2	[KNACKIER]	n ae k iy er
+2	[KNACKIEST]	n ae k iy ah s t
+2	[KNACKINESS]	n ae k ah n ah s
+2	[KNACKINESSES]	n ae k ah n ah s ah z
+2	[KNACKING]	n ae k ih ng
+2	[KNACKISH]	n ae k ih sh
+2	[KNACKS]	n ae k s
+2	[KNACKWURST]	n ae k w er s t
+2	[KNACKWURSTS]	n ae k w er s t s
+2	[KNACKY]	n ae k iy
+2	[KNAG]	n ae g
+2	[KNAGGIER]	n ae g iy er
+2	[KNAGGIEST]	n ae g ih s t
+2	[KNAGGINESS]	n ae g n iy ah n z ih z
+2	[KNAGGINESSES]	n ae g ah n s iy n z
+2	[KNAGGY]	n ae g iy
+2	[KNAGS]	n ae g z
+2	[KNAIDEL]	k n ey d l
+2	[KNAIDELS]	n ey d ah l z
+2	[KNAIDLACH]	n ey d l ae k
+2	[KNAP]	n ae p
+2	[KNAPPED]	n ae p t
+2	[KNAPPER]	n ae p er
+2	[KNAPPERS]	n ae p er z
+2	[KNAPPING]	n ae p ih ng
+2	[KNAPPLE]	n ae p ah l
+2	[KNAPPLED]	n ae p ah l d
+2	[KNAPPLES]	n ae p ah l z
+2	[KNAPPLING]	n ae p ah l ih ng
+2	[KNAPS]	n ae p s
+2	[KNAPSACK]	n ae p s ae k
+2	[KNAPSACKED]	n ae p s ae k t
+2	[KNAPSACKS]	n ae p s ae k s
+2	[KNAPWEED]	n ae p w iy d
+2	[KNAPWEEDS]	n ae p w eh d z
+2	[KNAR]	n aa
+2	[KNARL]	n aa r l
+2	[KNARLIER]	n aa r l y er
+2	[KNARLIEST]	n aa r l ay ah s t
+2	[KNARLS]	n aa r l z
+2	[KNARLY]	n aa r l iy
+2	[KNARRED]	n aa d
+2	[KNARRIER]	n eh r iy er
+2	[KNARRIEST]	n eh r iy ah s t
+2	[KNARRING]	n eh r ih ng
+2	[KNARRY]	n aa r iy
+2	[KNARS]	n aa r z
+2	[KNAUR]	n ao r
+2	[KNAURS]	n ao r z
+2	[KNAVE]	n ey v
+2	[KNAVERIES]	n ey v ah r ih z
+2	[KNAVERY]	n ey v ah r iy
+2	[KNAVES]	n ey v z
+2	[KNAVESHIP]	n ey v ih sh ih p
+2	[KNAVESHIPS]	n ey v ih sh ih p s
+2	[KNAVISH]	n ey v ih sh
+2	[KNAVISHLY]	n ey v ih sh l ih
+2	[KNAVISHNESS]	n ae v ih sh n ah s
+2	[KNAVISHNESSES]	n ae v ih sh n ah s ah s
+2	[KNAWE]	n ao
+2	[KNAWEL]	n aa w eh l
+2	[KNAWELS]	n ao ah l z
+2	[KNAWES]	n ao z
+2	[KNEAD]	n iy d
+2	[KNEADABLE]	n iy d ah b ah l
+2	[KNEADED]	n iy d ih d
+2	[KNEADER]	n iy d er
+2	[KNEADERS]	n iy d er z
+2	[KNEADING]	n iy d ih ng
+2	[KNEADS]	n iy d z
+2	[KNEE]	n iy
+2	[KNEEBOARD]	n iy b ao r d
+2	[KNEEBOARDED]	n iy b ao r d
+2	[KNEEBOARDING]	n iy b ao r d ih ng
+2	[KNEEBOARDS]	n iy b ao r d z
+2	[KNEECAP]	n iy k ae p
+2	[KNEECAPPED]	n iy k p ae d
+2	[KNEECAPPING]	n iy k p ae ng
+2	[KNEECAPPINGS]	n iy k p ae ng z
+2	[KNEECAPS]	n iy k ae p s
+2	[KNEED]	n iy d
+2	[KNEEHOLE]	n iy hh ow l
+2	[KNEEHOLES]	n iy hh ow l z
+2	[KNEEING]	n iy ih ng
+2	[KNEEJERK]	n ay k er jh
+2	[KNEEL]	n iy l
+2	[KNEELED]	n iy l d
+2	[KNEELER]	n iy l er
+2	[KNEELERS]	n iy l er z
+2	[KNEELIKE]	n iy l ih k
+2	[KNEELING]	n iy l ih ng
+2	[KNEELS]	n iy l z
+2	[KNEEPAD]	n iy p ae d
+2	[KNEEPADS]	n iy p ae d z
+2	[KNEEPAN]	n iy p ah n
+2	[KNEEPANS]	n iy p ae n z
+2	[KNEEPIECE]	n iy p iy s
+2	[KNEEPIECES]	n iy p iy s ah z
+2	[KNEEROOM]	n ih r uw m
+2	[KNEEROOMS]	n ih r uw m z
+2	[KNEES]	n iy z
+2	[KNEESIES]	n iy s iy z
+2	[KNEESOCK]	n iy s k aa
+2	[KNEESOCKS]	n iy s aa k s
+2	[KNEIDEL]	n iy d ah l
+2	[KNEIDELS]	n iy d ah l z
+2	[KNEIDLACH]	n iy d l ae k
+2	[KNELL]	n eh l
+2	[KNELLED]	n eh l d
+2	[KNELLING]	n eh l ih ng
+2	[KNELLS]	n eh l z
+2	[KNELT]	n eh l t
+2	[KNESSET]	n eh s ah t
+2	[KNESSETS]	k n eh s eh t s
+2	[KNEVELL]	n eh v ah l
+2	[KNEVELLED]	n eh v ah l d
+2	[KNEVELLING]	n eh v ah l ih ng
+2	[KNEVELLS]	n eh v ah l z
+2	[KNEW]	n uw
+2	[KNICKER]	n ih k er
+2	[KNICKERBOCKER]	n ih k er b aa k er
+2	[KNICKERBOCKERS]	n ih k er b aa k er z
+2	[KNICKERED]	n ih k er d
+2	[KNICKERS]	n ih k er z
+2	[KNICKKNACK]	n ih k n ae k
+2	[KNICKKNACKS]	n ih k n ae k s
+2	[KNICKPOINT]	n ih k p oy n t
+2	[KNICKPOINTS]	n ih k p oy n t s
+2	[KNICKS]	n ih k s
+2	[KNIFE]	n ay f
+2	[KNIFED]	n ay f t
+2	[KNIFELESS]	n ay f l ah s
+2	[KNIFELIKE]	n ay f l ay k
+2	[KNIFEMAN]	n ay f m ah n
+2	[KNIFEMEN]	n ay f m ah n
+2	[KNIFEPOINT]	n ay f p oy n t
+2	[KNIFEPOINTS]	n ay f p oy n t s
+2	[KNIFER]	n ay f er
+2	[KNIFEREST]	n ay f r ah s t
+2	[KNIFERESTS]	n ay f r ah s t s
+2	[KNIFERS]	n ay f er z
+2	[KNIFES]	n ay f s
+2	[KNIFING]	n ay f ih ng
+2	[KNIFINGS]	n ay f ih ng z
+2	[KNIGHT]	n ay t
+2	[KNIGHTAGE]	n ay t ih jh
+2	[KNIGHTAGES]	n ay t ih jh ih z
+2	[KNIGHTED]	n ay t ih d
+2	[KNIGHTHEAD]	n ay t hh eh d
+2	[KNIGHTHEADS]	n ay t hh eh d z
+2	[KNIGHTHOOD]	n ay t hh uh d
+2	[KNIGHTHOODS]	n ay t hh uh d z
+2	[KNIGHTING]	n ay t ih ng
+2	[KNIGHTLESS]	n ay t l ah s
+2	[KNIGHTLIER]	n ay t l ay er
+2	[KNIGHTLIEST]	n ay t l ay s t
+2	[KNIGHTLINESS]	n ay t l ay n z
+2	[KNIGHTLINESSES]	n ay t l ah s n ah s
+2	[KNIGHTLY]	n ay t l iy
+2	[KNIGHTS]	n ay t s
+2	[KNIPHOFIA]	n ih p ow hh iy ah
+2	[KNIPHOFIAS]	n ih p hh oy f ah z
+2	[KNISH]	k ah n ih sh
+2	[KNISHES]	k ah n ih sh ih z
+2	[KNIT]	n ih t
+2	[KNITBONE]	n ih t b ow n
+2	[KNITBONES]	n ih t b ow n z
+2	[KNITCH]	n ih ch
+2	[KNITCHES]	n ih ch ih z
+2	[KNITS]	n ih t s
+2	[KNITTABLE]	n ih t ah b ah l
+2	[KNITTED]	n ih t ah d
+2	[KNITTER]	n ih t er
+2	[KNITTERS]	n ih t er z
+2	[KNITTING]	n ih t ih ng
+2	[KNITTINGS]	n ih t ih ng z
+2	[KNITTLE]	n ih t ah l
+2	[KNITTLES]	n ih t ah l z
+2	[KNITWEAR]	n ih t w eh r
+2	[KNITWEARS]	n ih t w er s
+2	[KNIVE]	n ay v
+2	[KNIVED]	n ay v d
+2	[KNIVES]	n ay v z
+2	[KNIVING]	n ay v ih ng
+2	[KNOB]	n aa b
+2	[KNOBBED]	n aa b eh d
+2	[KNOBBER]	n aa b er
+2	[KNOBBERS]	n aa b er z
+2	[KNOBBIER]	n aa b iy er
+2	[KNOBBIEST]	n aa b iy ah s t
+2	[KNOBBINESS]	n aa b iy ah n z
+2	[KNOBBINESSES]	n aa b ah n z ah z
+2	[KNOBBING]	n aa b ih ng
+2	[KNOBBLE]	n aa b ah l
+2	[KNOBBLED]	n aa b ah l d
+2	[KNOBBLES]	n ao b l z
+2	[KNOBBLIER]	n ao b l ih ah r
+2	[KNOBBLIEST]	n ao b l ih ih s t
+2	[KNOBBLING]	n aa b ah l ih ng
+2	[KNOBBLY]	n ao b l iy
+2	[KNOBBY]	n aa b iy
+2	[KNOBHEAD]	n aa b hh eh d
+2	[KNOBHEADS]	n aa b hh eh d z
+2	[KNOBKERRIE]	n ao b k eh r ih
+2	[KNOBKERRIES]	n ao b k eh r ih z
+2	[KNOBLIKE]	n ow b l ay k
+2	[KNOBS]	n aa b z
+2	[KNOBSTICK]	n aa b s t ih k
+2	[KNOBSTICKS]	n aa b s t ih k s
+2	[KNOCK]	n aa k
+2	[KNOCKABOUT]	n aa k ah b aw t
+2	[KNOCKABOUTS]	n aa k ah b aw t s
+2	[KNOCKBACK]	n aa k b ae k
+2	[KNOCKBACKS]	n aa k b ae k s
+2	[KNOCKDOWN]	n aa k d aw n
+2	[KNOCKDOWNS]	n aa k d aw n z
+2	[KNOCKED]	n aa k t
+2	[KNOCKER]	n ao k ah r
+2	[KNOCKERS]	n ao k ah z
+2	[KNOCKING]	n aa k ih ng
+2	[KNOCKINGS]	n aa k ih ng z
+2	[KNOCKLESS]	n aa k l ah s
+2	[KNOCKOFF]	n aa k ao f
+2	[KNOCKOFFS]	n aa k ao f s
+2	[KNOCKOUT]	n aa k aw t
+2	[KNOCKOUTS]	n aa k aw t s
+2	[KNOCKS]	n aa k s
+2	[KNOCKWURST]	n aa k w er s t
+2	[KNOCKWURSTS]	n aa k w er s t s
+2	[KNOLL]	n ow l
+2	[KNOLLED]	n ow l d
+2	[KNOLLER]	n aa l er
+2	[KNOLLERS]	n ow l er z
+2	[KNOLLIER]	n aa l iy er
+2	[KNOLLIEST]	n aa l iy ah s t
+2	[KNOLLING]	n ow l ih ng
+2	[KNOLLS]	n ow l z
+2	[KNOLLY]	n ow l iy
+2	[KNOP]	n aa p
+2	[KNOPPED]	n aa p t
+2	[KNOPS]	n aa p s
+2	[KNOSP]	n aa s p
+2	[KNOSPS]	n aa s p s
+2	[KNOT]	n aa t
+2	[KNOTGRASS]	n aa t r ah g ah s
+2	[KNOTGRASSES]	n aa t s g r ae s
+2	[KNOTHEAD]	n aa t hh eh d
+2	[KNOTHEADS]	n aa t hh eh d z
+2	[KNOTHOLE]	n ao t hh ow l
+2	[KNOTHOLES]	n ao t hh ow l z
+2	[KNOTLESS]	n aa t l ah s
+2	[KNOTLIKE]	n ao t l ay k
+2	[KNOTS]	n aa t s
+2	[KNOTTED]	n aa t ih d
+2	[KNOTTER]	n aa t er
+2	[KNOTTERS]	n aa t er z
+2	[KNOTTIER]	n ao t ih ah r
+2	[KNOTTIEST]	n ao t ih ih s t
+2	[KNOTTILY]	n aa t ah l iy
+2	[KNOTTINESS]	n aa t iy n ah s
+2	[KNOTTINESSES]	n aa t ih n s ah n z
+2	[KNOTTING]	n aa t ih ng
+2	[KNOTTINGS]	n aa t ih ng z
+2	[KNOTTY]	n aa t iy
+2	[KNOTWEED]	n aa t w iy d
+2	[KNOTWEEDS]	n aa t w iy d z
+2	[KNOTWORK]	n aa t w er k
+2	[KNOTWORKS]	n aa t w er k s
+2	[KNOUT]	n aw t
+2	[KNOUTED]	n aw t ih d
+2	[KNOUTING]	n aw t ih ng
+2	[KNOUTS]	n aw t s
+2	[KNOW]	n ow
+2	[KNOWABLE]	n ow ah b l
+2	[KNOWABLENESS]	n ow ah b l ah n s ah z
+2	[KNOWABLENESSES]	n ow ah b l ah n s ah z
+2	[KNOWE]	n ow
+2	[KNOWER]	n ow er
+2	[KNOWERS]	n ow er z
+2	[KNOWES]	n ow z
+2	[KNOWHOW]	n ow hh aw
+2	[KNOWHOWS]	n ow w ow z
+2	[KNOWING]	n ow ih ng
+2	[KNOWINGER]	n ow ih ng er
+2	[KNOWINGEST]	n ow ih ng g ih s t s
+2	[KNOWINGLY]	n ow ih ng l iy
+2	[KNOWINGNESS]	n ow ih ng g ah n z
+2	[KNOWINGNESSES]	n ow ih ng g iy n z ih z
+2	[KNOWINGS]	n ow ih ng z
+2	[KNOWLEDGABILITY]	n aa l ah jh ah b ae l ih t iy
+2	[KNOWLEDGABLE]	n aa l ah jh ah b ah l
+2	[KNOWLEDGABLY]	n aa l ah jh ah b l iy
+2	[KNOWLEDGE]	n aa l ah jh
+2	[KNOWLEDGEABLE]	n aa l ah jh ah b ah l
+2	[KNOWLEDGEABLY]	n aa l ih jh ah b l iy
+2	[KNOWLEDGED]	n aa l ih jh d
+2	[KNOWLEDGES]	n aa l ih jh ih z
+2	[KNOWLEDGING]	n aa l ih jh ih ng
+2	[KNOWN]	n ow n
+2	[KNOWNS]	n ow n z
+2	[KNOWS]	n ow z
+2	[KNUB]	n ah b
+2	[KNUBBIER]	n ah b iy er
+2	[KNUBBIEST]	n ah b iy ah s t
+2	[KNUBBLE]	n ah b ah l
+2	[KNUBBLED]	n ah b ah l d
+2	[KNUBBLES]	n ah b ah l z
+2	[KNUBBLIER]	n ah b l iy er
+2	[KNUBBLIEST]	n ah b l ih s t
+2	[KNUBBLING]	n ah b ah l ih ng
+2	[KNUBBLY]	n ah b l iy
+2	[KNUBBY]	n ah b iy
+2	[KNUBS]	n ah b z
+2	[KNUCKLE]	n ah k ah l
+2	[KNUCKLEBALL]	n ah k ah l b ey l
+2	[KNUCKLEBALLER]	n ah k l ah b ey l er
+2	[KNUCKLEBALLERS]	n ah k l ah b ey er z
+2	[KNUCKLEBALLS]	n ah k ah l b ey g z
+2	[KNUCKLEBONE]	n ah k ah l b ow n
+2	[KNUCKLEBONES]	n ah k ah l b ow n z
+2	[KNUCKLED]	n ah k ah l d
+2	[KNUCKLEDUSTER]	n ah k l ah d ah s t er
+2	[KNUCKLEDUSTERS]	n ah k l ah d ah s t er z
+2	[KNUCKLEHEAD]	n ah k l hh eh d
+2	[KNUCKLEHEADED]	n ah k l ah hh eh d ah d
+2	[KNUCKLEHEADS]	n ah k l iy hh eh d z
+2	[KNUCKLER]	n ah k l er
+2	[KNUCKLERS]	n ah k l er z
+2	[KNUCKLES]	n ah k ah l z
+2	[KNUCKLIER]	n ah k l iy er
+2	[KNUCKLIEST]	n ah k l ah s t
+2	[KNUCKLING]	n ah k l ih ng
+2	[KNUCKLY]	n ah k l iy
+2	[KNUR]	n er
+2	[KNURL]	n er l
+2	[KNURLED]	n uh r ah l d
+2	[KNURLIER]	n er l iy er
+2	[KNURLIEST]	n uh r l ay ah s t
+2	[KNURLING]	n er l ih ng
+2	[KNURLINGS]	n er l ih ng z
+2	[KNURLS]	n er l z
+2	[KNURLY]	n er l iy
+2	[KNURR]	n er
+2	[KNURRS]	n er z
+2	[KNURS]	n er z
+2	[KNUT]	k n ah t
+2	[KNUTS]	k n ah t s
+2	[KO]	k ow
+2	[KOA]	k ow ah
+2	[KOALA]	k ow aa l ah
+2	[KOALAS]	k ow aa l ah z
+2	[KOAN]	k ow aa n
+2	[KOANS]	k ow n z
+2	[KOAP]	k ow p
+2	[KOAPS]	k ow p s
+2	[KOAS]	k ow ah s
+2	[KOB]	k aa b
+2	[KOBAN]	k ow b ah n
+2	[KOBANG]	k ow b ae ng
+2	[KOBANGS]	k ow b ae ng z
+2	[KOBANS]	k ow b ah n z
+2	[KOBO]	k ow b ow
+2	[KOBOCHA]	k ow b aa ch ah
+2	[KOBOCHAS]	k ow b ah ch ah z
+2	[KOBOLD]	k ow b ow l d
+2	[KOBOLDS]	k ow b ow l d z
+2	[KOBOS]	k ow b ow z
+2	[KOBS]	k aa b z
+2	[KOCHIA]	k ow ch ah
+2	[KOCHIAS]	k ow ch ah hh ah z
+2	[KOEKOEA]	k ow k ow y ow
+2	[KOEKOEAS]	k ow k ow g iy ah s
+2	[KOEKSISTER]	k ow k s ih s t er
+2	[KOEKSISTERS]	k ow k s ih s t er z
+2	[KOEL]	k ow l
+2	[KOELS]	k ow l z
+2	[KOFF]	k ao f
+2	[KOFFS]	k ao f s
+2	[KOFTA]	k aa f t ah
+2	[KOFTAS]	k ao f t s
+2	[KOFTGAR]	k ao f t g ao r
+2	[KOFTGARI]	k ao f t g aa r iy
+2	[KOFTGARIS]	k ao f t g aa r z
+2	[KOFTGARS]	k ao f t g er z
+2	[KOFTWORK]	k ao f t w er k
+2	[KOFTWORKS]	k ao f t w er k s
+2	[KOGAL]	k ow g ae l
+2	[KOGALS]	k ow g ah l z
+2	[KOHA]	k ow hh ah
+2	[KOHANIM]	k ow hh ae n ih m
+2	[KOHAS]	k ow ah z
+2	[KOHEKOHE]	k ow hh ah k ow
+2	[KOHEKOHES]	k ow hh ih k ow z
+2	[KOHEN]	k ow ah n
+2	[KOHL]	k ow l
+2	[KOHLRABI]	k ao l r aa b iy
+2	[KOHLRABIES]	k ao l r ah b iy z
+2	[KOHLRABIS]	k ow l r aa b ih z
+2	[KOHLS]	k ow l z
+2	[KOHUTUHUTU]	k ow hh ah t uw ch uw
+2	[KOHUTUHUTUS]	k ow hh ah t uw th ah s
+2	[KOI]	k oy
+2	[KOINE]	k oy n ey
+2	[KOINES]	k oy n z
+2	[KOIS]	k oy z
+2	[KOJI]	k ow jh iy
+2	[KOJIS]	k ow jh ih s
+2	[KOKA]	k ow k ah
+2	[KOKAKO]	k ow k aa k ow
+2	[KOKAKOS]	k ow k ow k ow s
+2	[KOKAM]	k ow k ah m
+2	[KOKAMS]	k ow k ah m z
+2	[KOKANEE]	k ow k ah n iy
+2	[KOKANEES]	k ow k ah n iy z
+2	[KOKAS]	k ow k ah z
+2	[KOKER]	k ow k er
+2	[KOKERS]	k ow k er z
+2	[KOKIRI]	k ow k ih r iy
+2	[KOKIRIS]	k ow k ih r ih s
+2	[KOKOBEH]	k ah k ow b iy
+2	[KOKOPU]	k ah k uw p ah
+2	[KOKOPUS]	k ah k uw p ah s
+2	[KOKOWAI]	k ow k ow w aa iy
+2	[KOKOWAIS]	k ow k ow w ey z
+2	[KOKRA]	k ow k r ah
+2	[KOKRAS]	k aa k r aa s
+2	[KOKUM]	k aa k y uw m
+2	[KOKUMS]	k aa k y uw m z
+2	[KOLA]	k ow l ah
+2	[KOLACKIES]	k ah l ae k iy z
+2	[KOLACKY]	k ah l ae k t iy
+2	[KOLAS]	k ow l ah z
+2	[KOLBASI]	k ah l b aa s iy
+2	[KOLBASIS]	k ah l b ae s ih s
+2	[KOLBASSA]	k ah l b aa s ah
+2	[KOLBASSAS]	k ow l b ae s ah z
+2	[KOLBASSI]	k ah l b aa s iy
+2	[KOLBASSIS]	k ah l b ae s ih s
+2	[KOLHOZ]	k ow l hh ow z
+2	[KOLHOZES]	k ow l hh aw z ih z
+2	[KOLHOZY]	k ow l hh ah z iy
+2	[KOLINSKI]	k ah l ih n s k iy
+2	[KOLINSKIES]	k ah l ih n s k iy z
+2	[KOLINSKY]	k ah l ih n s k iy
+2	[KOLKHOS]	k ow l k hh aa s
+2	[KOLKHOSES]	k ow l k hh ow s ih s
+2	[KOLKHOSY]	k ow l k hh ao s iy
+2	[KOLKHOZ]	k ah l k aa z
+2	[KOLKHOZES]	k ow l k hh aw s ih z
+2	[KOLKHOZNIK]	k ow l k aa ng k sh ah s
+2	[KOLKHOZNIKI]	k ow l k aa k sh ah n ih k s
+2	[KOLKHOZNIKS]	k ow l k aa k hh ah s n ih s
+2	[KOLKHOZY]	k ah l k aa z ih
+2	[KOLKOZ]	k ow l k ao z
+2	[KOLKOZES]	k ow l k ow z ih z
+2	[KOLKOZY]	k ow l k ao z iy
+2	[KOLO]	k ow l ow
+2	[KOLOS]	k ow l ow z
+2	[KOMATIK]	k ow m ae t ih k
+2	[KOMATIKS]	k ah m ae t ih k s
+2	[KOMBU]	k aa m b uw
+2	[KOMBUCHA]	k aa m b uw ch ah
+2	[KOMBUCHAS]	k ah m b uw k ah z
+2	[KOMBUS]	k aa m b ah s
+2	[KOMISSAR]	k aa m ah s aa r
+2	[KOMISSARS]	k aa m ah s aa r z
+2	[KOMITAJI]	k aa m iy t aa b iy
+2	[KOMITAJIS]	k aa m y ah t iy jh iy z
+2	[KOMONDOR]	k aa m ah n d ao r
+2	[KOMONDOROCK]	k ah m aa n d r ah k ah
+2	[KOMONDOROK]	k ah m aa n d r ah k
+2	[KOMONDORS]	k aa m ah n d ao r z
+2	[KOMPROMAT]	k aa m p r ah m ae t
+2	[KOMPROMATS]	k aa m p r ah m ae t s
+2	[KON]	k aa n
+2	[KONAKI]	k ow n aa k iy
+2	[KONAKIS]	k aa n ah k ih s
+2	[KONBU]	k aa n b uw
+2	[KONBUS]	k aa n b ah s
+2	[KOND]	k aa n d
+2	[KONDO]	k aa n d ow
+2	[KONDOS]	k aa n d ow z
+2	[KONEKE]	k ow n ih k
+2	[KONEKES]	k ow n ih k s
+2	[KONFYT]	k aa n f ih t
+2	[KONFYTS]	k aa n f ih t s
+2	[KONGONI]	k aa ng g ow n iy
+2	[KONIMETER]	k aa n ih m eh t er
+2	[KONIMETERS]	k aa n ah m eh t er z
+2	[KONINI]	k aa n ah n iy
+2	[KONINIS]	k aa n ah n ah s
+2	[KONIOLOGIES]	k aa n iy ah l aa jh iy z
+2	[KONIOLOGY]	k aa n iy aa l ah jh iy
+2	[KONISCOPE]	k aa n ih k s ow p
+2	[KONISCOPES]	k aa n ah k s ow p s
+2	[KONK]	k aa ng k
+2	[KONKED]	k aa ng k t
+2	[KONKING]	k aa ng k ih ng
+2	[KONKS]	k aa ng k s
+2	[KONNING]	k aa n ih ng
+2	[KONS]	k aa n z
+2	[KOODOO]	k uw d ow
+2	[KOODOOS]	k uw d ow z
+2	[KOOK]	k uw k
+2	[KOOKABURRA]	k uh k ah b ah r ah
+2	[KOOKABURRAS]	k uh k ah b ah r ah z
+2	[KOOKED]	k uh k t
+2	[KOOKIE]	k uh k iy
+2	[KOOKIER]	k uh k iy p er
+2	[KOOKIEST]	k uh k iy ah s t
+2	[KOOKILY]	k uh k ah l iy
+2	[KOOKINESS]	k uh k ih n ih n z
+2	[KOOKINESSES]	k uh k ih n s iy z
+2	[KOOKING]	k uh k ih ng
+2	[KOOKS]	k uw k s
+2	[KOOKUM]	k uh k uw m
+2	[KOOKUMS]	k uh k uw m z
+2	[KOOKY]	k uw k iy
+2	[KOOLAH]	k uw l ah
+2	[KOOLAHS]	k uw l ah hh z
+2	[KOORI]	k uh r iy
+2	[KOORIES]	k uh r iy z
+2	[KOORIS]	k uw r ih z
+2	[KOP]	k aa p
+2	[KOPASETIC]	k ow p ah s eh t ih k
+2	[KOPECK]	k ow p eh k
+2	[KOPECKS]	k ow p eh k s
+2	[KOPEK]	k ow p ah k
+2	[KOPEKS]	k ow p ah k s
+2	[KOPH]	k aa f
+2	[KOPHS]	k aa f s
+2	[KOPIAH]	k aa p iy ah
+2	[KOPIAHS]	k ow p iy ah z
+2	[KOPIYKA]	k ah p iy k ah
+2	[KOPIYKAS]	k ah p ih k ah ah z
+2	[KOPIYKY]	k aa p ah k ah k iy
+2	[KOPIYOK]	k ow p iy ow k ao p
+2	[KOPJE]	k ow p iy
+2	[KOPJES]	k ao p ih z
+2	[KOPPA]	k aa p ah
+2	[KOPPAS]	k aa p ah s
+2	[KOPPIE]	k ao p ih
+2	[KOPPIES]	k ao p ih z
+2	[KOPS]	k aa p s
+2	[KOR]	k ao r
+2	[KORA]	k ao r ah
+2	[KORAI]	k ao r ay
+2	[KORARI]	k er aa r iy
+2	[KORARIS]	k er aa r ih s
+2	[KORAS]	k ao r ah z
+2	[KORAT]	k ao r ah t
+2	[KORATS]	k ao r ah t s
+2	[KORE]	k ao r ey
+2	[KORERO]	k er eh r ow
+2	[KOREROED]	k ao r er ow d
+2	[KOREROING]	k ao r er oy n
+2	[KOREROS]	k er eh r ow z
+2	[KORES]	k ao r z
+2	[KORFBALL]	k ao f b ao l
+2	[KORFBALLS]	k ao r f b ao l z
+2	[KORI]	k ao r iy
+2	[KORIMAKO]	k ao r ih m aa k ow
+2	[KORIMAKOS]	k ao r ih m aa k ow z
+2	[KORIS]	k ao r ih s
+2	[KORKIR]	k ao r k er
+2	[KORKIRS]	k ao r k er z
+2	[KORMA]	k ao m ah
+2	[KORMAS]	k ao r m ah z
+2	[KORO]	k ao r ow
+2	[KOROMIKO]	k er ow m iy k ow
+2	[KOROMIKOS]	k er ow m iy k ow s
+2	[KORORA]	k ao r ao r ah
+2	[KORORAS]	k er ao r ah s
+2	[KOROS]	k ao r ow z
+2	[KOROWAI]	k ao r ah w ow
+2	[KOROWAIS]	k ao r ow w aa
+2	[KORS]	k ao r z
+2	[KORU]	k ao r uw
+2	[KORUN]	k ao r ah n
+2	[KORUNA]	k ao r uw n aa
+2	[KORUNAS]	k ao r ah n ah s
+2	[KORUNY]	k ao r ah n iy
+2	[KORUS]	k ao r ah s
+2	[KOS]	k aa s
+2	[KOSES]	k ow z ah z
+2	[KOSHER]	k ow sh er
+2	[KOSHERED]	k ow sh er d
+2	[KOSHERING]	k ow sh er ih ng
+2	[KOSHERS]	k ow sh er s
+2	[KOSMOS]	k aa z m ow s
+2	[KOSMOSES]	k aa z m ow z ah z
+2	[KOSS]	k ao s
+2	[KOSSES]	k ao s ah z
+2	[KOTAHITANGA]	k ow t ah f iy g ah n t
+2	[KOTAHITANGAS]	k ow t ah hh ih t iy jh ah n z
+2	[KOTARE]	k ow t er
+2	[KOTARES]	k ow t er z
+2	[KOTCH]	k aa ch
+2	[KOTCHED]	k aa ch t
+2	[KOTCHES]	k aa ch ah z
+2	[KOTCHING]	k aa ch ih ng
+2	[KOTO]	k ow t ow
+2	[KOTOS]	k ow t ow z
+2	[KOTOW]	k ow t aw
+2	[KOTOWED]	k aw t aw d
+2	[KOTOWER]	k ow t aw er
+2	[KOTOWERS]	k ow t aw er z
+2	[KOTOWING]	k aw t aw ih ng
+2	[KOTOWS]	k aw t aw z
+2	[KOTTABOS]	k aa t ah b ow z
+2	[KOTTABOSES]	k aa t ah b ow s ih z
+2	[KOTUKU]	k ah t uw k y uw ah k
+2	[KOTUKUS]	k ah t uw k ah ch ih z
+2	[KOTUKUTUKU]	k ow t ah k y uw ch ah w ah k
+2	[KOTUKUTUKUS]	k ow t ow k y uw t y uw ah s
+2	[KOTWAL]	k aa t w ao l
+2	[KOTWALS]	k aa t w ao l z
+2	[KOULAN]	k uw l ah n
+2	[KOULANS]	k uw l ah n z
+2	[KOULIBIACA]	k uw l iy b ey sh ah
+2	[KOULIBIACAS]	k uw l iy b ey k iy ah z
+2	[KOUMIS]	k uw m iy z
+2	[KOUMISES]	k aw m ay z ih z
+2	[KOUMISS]	k uw m ih s
+2	[KOUMISSES]	k uw m ah s ih z
+2	[KOUMYS]	k uw m iy z
+2	[KOUMYSES]	k aw m ay z ih z
+2	[KOUMYSS]	k uw m iy z
+2	[KOUMYSSES]	k uw m z iy z
+2	[KOUPREY]	k uw p r iy
+2	[KOUPREYS]	k uw p r iy z
+2	[KOURA]	k uw r ah
+2	[KOURAS]	k uh r ah z
+2	[KOURBASH]	k aw r b ah sh
+2	[KOURBASHED]	k aw r b aa sh t
+2	[KOURBASHES]	k aw r b ah sh ah z
+2	[KOURBASHING]	k aw r b aa sh ih ng
+2	[KOUROI]	k aw r ow
+2	[KOUROS]	k uw r aa s
+2	[KOUSKOUS]	k aw s k uw z
+2	[KOUSKOUSES]	k aw s k aw s ih z
+2	[KOUSSO]	k uh s ow
+2	[KOUSSOS]	k uw s ow z
+2	[KOW]	k aw
+2	[KOWHAI]	k ow f ay
+2	[KOWHAIS]	k aw hh ay z
+2	[KOWHAIWHAI]	k aw hh ah w aa
+2	[KOWHAIWHAIS]	k aw hh ae w ih hh iy
+2	[KOWS]	k aw z
+2	[KOWTOW]	k aw t aw
+2	[KOWTOWED]	k aw t aw d
+2	[KOWTOWER]	k aw t aw er
+2	[KOWTOWERS]	k aw t w aa r z
+2	[KOWTOWING]	k aw t aw ih ng
+2	[KOWTOWS]	k aw t aw z
+2	[KRAAL]	k r aa l
+2	[KRAALED]	k r ey l d
+2	[KRAALING]	k r ey l ih ng
+2	[KRAALS]	k r aa l z
+2	[KRAB]	k r ae b
+2	[KRABS]	k r ae b z
+2	[KRAFT]	k r ae f t
+2	[KRAFTS]	k r ae f t s
+2	[KRAI]	k r ay
+2	[KRAIS]	k r ey z
+2	[KRAIT]	k r ay t
+2	[KRAITS]	k r ey t s
+2	[KRAKEN]	k r ae k ah n
+2	[KRAKENS]	k r ey k ah n z
+2	[KRAKOWIAK]	k r ah k aw iy ae k
+2	[KRAKOWIAKS]	k r ah k aw iy ae k s
+2	[KRAMERIA]	k r ah m ih r iy ah
+2	[KRAMERIAS]	k r ah m ih r iy ah z
+2	[KRANG]	k r ae ng
+2	[KRANGS]	k r ae ng z
+2	[KRANS]	k r ae n z
+2	[KRANSES]	k r ae n s ah z
+2	[KRANTZ]	k r ae n t s
+2	[KRANTZES]	k r ae n t s iy z
+2	[KRANZ]	k r ae n z
+2	[KRANZES]	k r ae n z ih z
+2	[KRATER]	k r ey t er
+2	[KRATERS]	k r ey t er z
+2	[KRATOM]	k r ey t ah m
+2	[KRATOMS]	k r ae t ah m z
+2	[KRAUT]	k r aw t
+2	[KRAUTROCK]	k r aw t r aa k
+2	[KRAUTROCKS]	k r ao t r aa k s
+2	[KRAUTS]	k r aw t s
+2	[KRAY]	k r ey
+2	[KRAYS]	k r ey z
+2	[KREASOTE]	k r iy s ow t
+2	[KREASOTED]	k r iy s ah t ih d
+2	[KREASOTES]	k r iy s ow t s
+2	[KREASOTING]	k r iy s iy t ih ng
+2	[KREATINE]	k r iy t ay n
+2	[KREATINES]	k r iy t iy n ih s
+2	[KREEP]	k r iy p
+2	[KREEPS]	k r iy p s
+2	[KREESE]	k r iy z
+2	[KREESED]	k r iy s t
+2	[KREESES]	k r iy s ih z
+2	[KREESING]	k r iy s ih ng
+2	[KREMLIN]	k r eh m l ah n
+2	[KREMLINOLOGIES]	k r eh m ah l aa n ah g ow l iy z
+2	[KREMLINOLOGIST]	k r eh m l ih n aa l ah jh ih s t
+2	[KREMLINOLOGISTS]	k r eh m l ih n aa l ah jh ih s t s
+2	[KREMLINOLOGY]	k r eh m ih n l aa jh ah l iy
+2	[KREMLINS]	k r eh m l ih n z
+2	[KRENG]	k r eh ng
+2	[KRENGS]	k r eh ng z
+2	[KREOSOTE]	k r iy ow s eh t
+2	[KREOSOTED]	k r iy ow s ey t ih d
+2	[KREOSOTES]	k r iy ow s eh t s
+2	[KREOSOTING]	k r iy ow s ey t ih ng
+2	[KREPLACH]	k r eh p l aa k
+2	[KREPLACHS]	k r eh p l aa k s
+2	[KREPLECH]	k r eh p l eh k
+2	[KREPLECHS]	k r eh p l eh k s
+2	[KREUTZER]	k r oy t s er
+2	[KREUTZERS]	k r oy t s er z
+2	[KREUZER]	k r uw z er
+2	[KREUZERS]	k r oy z er z
+2	[KREWE]	k r uw
+2	[KREWES]	k r uw z
+2	[KRIEGSPIEL]	k r iy g s p iy l
+2	[KRIEGSPIELS]	k r iy g s p iy l z
+2	[KRIEGSSPIEL]	k r iy g s p iy l
+2	[KRIEGSSPIELS]	k r iy g s p ah l z
+2	[KRILL]	k r ih l
+2	[KRILLS]	k r ih l z
+2	[KRIMMER]	k r ih m er
+2	[KRIMMERS]	k r ih m er z
+2	[KRIS]	k r ih s
+2	[KRISED]	k r ay s t
+2	[KRISES]	k r ay z ih z
+2	[KRISHI]	k r ih sh iy
+2	[KRISHIS]	k r ih sh ih z
+2	[KRISING]	k r ay s ih ng
+2	[KROMESKIES]	k r ah m eh s k iy z
+2	[KROMESKY]	k r ah m eh s k iy
+2	[KRONA]	k r ow n ah
+2	[KRONE]	k r ow n ah
+2	[KRONEN]	k r ow n ah n
+2	[KRONER]	k r ow n er
+2	[KRONOR]	k r ow n er
+2	[KRONUR]	k r aa n er
+2	[KROON]	k r uw n
+2	[KROONI]	k r uw n iy
+2	[KROONS]	k r uw n z
+2	[KRUBI]	k r uw b iy
+2	[KRUBIS]	k r uw b ih s
+2	[KRUBUT]	k r uw b ah t
+2	[KRUBUTS]	k r uw b ah t s
+2	[KRUGERRAND]	k r uw g eh r ae n d
+2	[KRUGERRANDS]	k r ah g er ah n d z
+2	[KRULLER]	k r uw l er
+2	[KRULLERS]	k r ah l er z
+2	[KRUMHORN]	k r ah m hh er n
+2	[KRUMHORNS]	k r ah m hh er n z
+2	[KRUMKAKE]	k r ah m k ey k
+2	[KRUMKAKES]	k r ah m k ey k s
+2	[KRUMMHOLZ]	k r ah m hh ao l z
+2	[KRUMMHORN]	k r ah m hh ao n
+2	[KRUMMHORNS]	k r ah m f er n z
+2	[KRUMPER]	k r ah m p ah
+2	[KRUMPERS]	k r ah m p er z
+2	[KRUMPING]	k r ah m p ih ng
+2	[KRUMPINGS]	k r ah m p ih ng z
+2	[KRUNK]	k r ah ng k
+2	[KRUNKED]	k r ah ng k t
+2	[KRUNKS]	k r ah ng k s
+2	[KRYOLITE]	k r ay ah l ay t
+2	[KRYOLITES]	k r ay ah l ay t s
+2	[KRYOLITH]	k r ay ah l ih th
+2	[KRYOLITHS]	k r ay ah l ih th s
+2	[KRYOMETER]	k r ay ah m eh t er
+2	[KRYOMETERS]	k r ay ah m eh t er z
+2	[KRYPSES]	k r ih p s ih z
+2	[KRYPSIS]	k r ih p s ih s
+2	[KRYPTON]	k r ih p t aa n
+2	[KRYPTONITE]	k r ih p t ah n ay t
+2	[KRYPTONITES]	k r ih p t ah n ey t s
+2	[KRYPTONS]	k r ih p t ah n z
+2	[KRYTRON]	k r ay t r aa n
+2	[KRYTRONS]	k r ay t r ah n z
+2	[KSAR]	k aa s er
+2	[KSARS]	k aa s r ah s
+2	[KUBASA]	k uw b ah s aa
+2	[KUBASAS]	k y uw b ah s ah s
+2	[KUBIE]	k y uw b iy
+2	[KUBIES]	k y uw b iy z
+2	[KUCCHA]	k uw ch ah
+2	[KUCCHAS]	k uw ch ah z
+2	[KUCHCHA]	k uw ch ah
+2	[KUCHEN]	k uw k ah n
+2	[KUCHENS]	k ah ch ah n z
+2	[KUDLIK]	k uw d l ih k
+2	[KUDLIKS]	k ah d l ih k s
+2	[KUDO]	k uw d ow
+2	[KUDOS]	k uw d ow s
+2	[KUDOSES]	k y uw d ow s ah z
+2	[KUDU]	k uw d uw
+2	[KUDUS]	k y uw d ah s
+2	[KUDZU]	k ah d z uw
+2	[KUDZUS]	k ah d z ah
+2	[KUE]	k y uw
+2	[KUEH]	k y uw
+2	[KUES]	k y uw z
+2	[KUFI]	k uw f iy
+2	[KUFIS]	k uw f ih s
+2	[KUFIYAH]	k uw f iy y ah
+2	[KUFIYAHS]	k uw f iy y hh ah s
+2	[KUGEL]	k uw g ah l
+2	[KUGELS]	k ah g ah l z
+2	[KUIA]	k y uw ah
+2	[KUIAS]	k y uw y ah z
+2	[KUKRI]	k uh k r iy
+2	[KUKRIS]	k uw k r ah s
+2	[KUKU]	k uw k uw
+2	[KUKURI]	k uw k uh r iy
+2	[KUKURIS]	k y uw k er ih s
+2	[KUKUS]	k uw k ah s
+2	[KULA]	k uw l ah
+2	[KULAK]	k uw l ae k
+2	[KULAKI]	k y uw l ah k iy
+2	[KULAKS]	k y uw l ah k s
+2	[KULAN]	k uw l ah n
+2	[KULANS]	k uw l ah n z
+2	[KULAS]	k y uw l ah z
+2	[KULBASA]	k ah l b ey s ah
+2	[KULBASAS]	k ah l b ae s ah z
+2	[KULFI]	k ah l f iy
+2	[KULFIS]	k ah l f ih s
+2	[KULTUR]	k uh l t uw r
+2	[KULTURS]	k ah l t er z
+2	[KUMARA]	k uw m ah r ah
+2	[KUMARAHOU]	k uw m er aa w eh
+2	[KUMARAHOUS]	k uw m er ae f uw s
+2	[KUMARAS]	k uw m aa r ah s
+2	[KUMARI]	k uw m aa r iy
+2	[KUMARIS]	k y uw m er ah s
+2	[KUMBALOI]	k ah m b aa l aw
+2	[KUMBAYA]	k uh m b ay y ah
+2	[KUMERA]	k uw m eh r ah
+2	[KUMERAS]	k uw m eh r ah s
+2	[KUMIKUMI]	k uw m ih k uw m iy
+2	[KUMIKUMIS]	k y uw m ih k ah m ih k s
+2	[KUMIS]	k uw m ih s
+2	[KUMISES]	k ah m ay z ah z
+2	[KUMISS]	k uw m ih s
+2	[KUMISSES]	k ah m ih s ih z
+2	[KUMITE]	k ah m ay t
+2	[KUMITES]	k ah m ay t s
+2	[KUMKUM]	k uh m k uh m
+2	[KUMKUMS]	k ah m k ah m z
+2	[KUMMEL]	k uh m ah l
+2	[KUMMELS]	k ah m ah l z
+2	[KUMMERBUND]	k ah m er b ah n d
+2	[KUMMERBUNDS]	k ah m er b ah n d z
+2	[KUMQUAT]	k ah m k w aa t
+2	[KUMQUATS]	k ay m k w aa t s
+2	[KUMYS]	k ah m iy z
+2	[KUMYSES]	k ah m ay s ah z
+2	[KUNA]	k y uw n ah
+2	[KUNDALINI]	k ah n d ah l iy n iy
+2	[KUNDALINIS]	k ah n d ae l ah n ah s
+2	[KUNE]	k y uw n
+2	[KUNEKUNE]	k ah n uw k ah n
+2	[KUNEKUNES]	k ah n ah k y uw n ih s
+2	[KUNJOOS]	k ah n jh w aa
+2	[KUNJOOSES]	k ah n jh uw s ih z
+2	[KUNKAR]	k ah ng k er
+2	[KUNKARS]	k ah ng k er z
+2	[KUNKUR]	k ah ng k b er
+2	[KUNKURS]	k ah ng k er z
+2	[KUNZITE]	k uh n t s ay t
+2	[KUNZITES]	k ah n z ih t s
+2	[KURBASH]	k er b aa sh
+2	[KURBASHED]	k er b ah sh t
+2	[KURBASHES]	k er b sh ah z
+2	[KURBASHING]	k er b sh ih ng
+2	[KURCHATOVIUM]	k uh r ch ah p uw t ih k
+2	[KURCHATOVIUMS]	k er s k ah t uw ah f iy ah m z
+2	[KURDAITCHA]	k ah d ay ch ah
+2	[KURDAITCHAS]	k er d ae ch ah ch ah z
+2	[KURFUFFLE]	k er f ah l f
+2	[KURFUFFLED]	k er f ah l f t
+2	[KURFUFFLES]	k er f ah l f ah s
+2	[KURFUFFLING]	k er f ah l f ih ng
+2	[KURGAN]	k uh ah g aa n
+2	[KURGANS]	k er g ah n z
+2	[KURI]	k uh r iy
+2	[KURIS]	k y uw r ih s
+2	[KURRAJONG]	k er aa zh aa ng
+2	[KURRAJONGS]	k er aa jh ih ng z
+2	[KURRE]	k er
+2	[KURRES]	k er z
+2	[KURSAAL]	k er s aa l
+2	[KURSAALS]	k er s ah l z
+2	[KURTA]	k er t ah
+2	[KURTAS]	k er t ah s
+2	[KURTOSES]	k er t ah s ah z
+2	[KURTOSIS]	k ah t ow s ih s
+2	[KURTOSISES]	k er t ah s ay z ih z
+2	[KURU]	k uw r uw
+2	[KURUS]	k y uh r ah s
+2	[KURUSH]	k y uw r sh ah
+2	[KURUSHES]	k y uh r sh ah z
+2	[KURVEY]	k er v iy
+2	[KURVEYED]	k er v ey d
+2	[KURVEYING]	k er v ey ih ng
+2	[KURVEYOR]	k er v ey er
+2	[KURVEYORS]	k er v ey er z
+2	[KURVEYS]	k er v ey z
+2	[KUSSO]	k ah s ow
+2	[KUSSOS]	k ah s ow z
+2	[KUTA]	k uw t ah
+2	[KUTAS]	k uw t ah z
+2	[KUTCH]	k ah ch
+2	[KUTCHA]	k ah ch ah
+2	[KUTCHES]	k ah ch ih z
+2	[KUTI]	k uw t iy
+2	[KUTIS]	k uw t ih s
+2	[KUTU]	k uw t uw
+2	[KUTUS]	k uw t ah s
+2	[KUVASZ]	k uw v ae s
+2	[KUVASZOK]	k ah v aa s k ow
+2	[KUZU]	k uw z uw
+2	[KUZUS]	k y uw z ah s
+2	[KVAS]	k v aa ch
+2	[KVASES]	k ah v ey s ih z
+2	[KVASS]	k v aa s
+2	[KVASSES]	k ah v aa s ih z
+2	[KVELL]	k v eh l
+2	[KVELLED]	k ah v eh l d
+2	[KVELLING]	k ah v eh l ih ng
+2	[KVELLS]	k ah v eh l z
+2	[KVETCH]	k v eh ch
+2	[KVETCHED]	k ah v eh ch t
+2	[KVETCHER]	k ah v eh ch er
+2	[KVETCHERS]	k ah v eh k ch er z
+2	[KVETCHES]	k ah v eh ch ih z
+2	[KVETCHIER]	k ah v eh k ch er iy
+2	[KVETCHIEST]	k ah v eh k sh ah t ah s
+2	[KVETCHILY]	k ah v eh ch ih k l iy
+2	[KVETCHINESS]	k ah v eh k sh ah n z
+2	[KVETCHINESSES]	k ah v eh k sh ah n z ih z
+2	[KVETCHING]	k ah v eh ch ih ng
+2	[KVETCHINGS]	k ah v eh ch ih ng z
+2	[KVETCHY]	k ah v eh ch iy
+2	[KWACHA]	k w ae ch ah
+2	[KWACHAS]	k w aa ch aa z
+2	[KWAITO]	k w ay t ow
+2	[KWAITOS]	k w ey t ow z
+2	[KWANZA]	k w aa n z ah
+2	[KWANZAS]	k w aa n z ah z
+2	[KWASHIORKOR]	k w aa sh iy ao k ao
+2	[KWASHIORKORS]	k w aa sh iy aa r k ih s
+2	[KWELA]	k w ey l ah
+2	[KWELAS]	k w eh l ah z
+2	[KY]	k ay
+2	[KYACK]	k y ae k
+2	[KYACKS]	k ay ae k s
+2	[KYAK]	k y ae k
+2	[KYAKS]	k y ae k s
+2	[KYANG]	k y ae ng
+2	[KYANGS]	k ay ae ng z
+2	[KYANISATION]	k ay ah n ah s iy ey sh ah n
+2	[KYANISATIONS]	k ay ah n ah s iy ey sh ah n z
+2	[KYANISE]	k ay ah n ay z
+2	[KYANISED]	k ay ah n ay z d
+2	[KYANISES]	k ay ah n ay z ah z
+2	[KYANISING]	k ay ah n ay z ih ng
+2	[KYANITE]	k ay ah n ay t
+2	[KYANITES]	k ay ah n ay t s
+2	[KYANITIC]	k y aa n ah t ih t ih k
+2	[KYANIZATION]	k ay ah n ah z ey sh ah n
+2	[KYANIZATIONS]	k ay ah n ah z ey sh ah n z
+2	[KYANIZE]	k ay ah n ay z
+2	[KYANIZED]	k ay ah n ay z d
+2	[KYANIZES]	k ay ah n ay z ih z
+2	[KYANIZING]	k ay ah n ay z ih ng
+2	[KYAR]	k ay er
+2	[KYARS]	k y aa r z
+2	[KYAT]	k iy aa t
+2	[KYATS]	k ay ae t s
+2	[KYBO]	k iy b ow
+2	[KYBOS]	k ay b ow z
+2	[KYBOSH]	k ay b aa sh
+2	[KYBOSHED]	k ay b aa sh t
+2	[KYBOSHES]	k ay b aa sh ih z
+2	[KYBOSHING]	k ay b aa sh ih ng
+2	[KYDST]	k ih d s t
+2	[KYE]	k ay
+2	[KYES]	k ay z
+2	[KYLE]	k ay l
+2	[KYLES]	k ay l z
+2	[KYLICES]	k ay l ih s iy z
+2	[KYLIE]	k ay l iy
+2	[KYLIES]	k ih l iy z
+2	[KYLIKES]	k ay l ih k iy z
+2	[KYLIN]	k ih l ih n
+2	[KYLINS]	k ih l ih n z
+2	[KYLIX]	k ay l ih k s
+2	[KYLIXES]	k ay l ih k s ah z
+2	[KYLLOSES]	k ih l ow s ah z
+2	[KYLLOSIS]	k ih l ao s ih s
+2	[KYLOE]	k ay l ah
+2	[KYLOES]	k y uw l ow s
+2	[KYMOGRAM]	k ih m g aa r m
+2	[KYMOGRAMS]	k ih m g aa r m ah z
+2	[KYMOGRAPH]	k ih m ah g r ae f
+2	[KYMOGRAPHIC]	k ih m ah g r ae f ih k
+2	[KYMOGRAPHIES]	k ih m aa g r ah f iy z
+2	[KYMOGRAPHS]	k ih m ah g r ae f s
+2	[KYMOGRAPHY]	k ih m aa g r ah f iy
+2	[KYND]	k ih n d
+2	[KYNDE]	k ay n d
+2	[KYNDED]	k ih n d ih d
+2	[KYNDES]	k ay n d z
+2	[KYNDING]	k ay n d ih ng
+2	[KYNDS]	k ih n d z
+2	[KYNE]	k ay n
+2	[KYOGEN]	k y aa g ah n
+2	[KYOGENS]	k y ow g ah n z
+2	[KYPE]	k ay p
+2	[KYPES]	k ay p s
+2	[KYPHOSES]	k ay f ah s ah z
+2	[KYPHOSIS]	k ay f ow s ih s
+2	[KYPHOTIC]	k ih p aa t ih k
+2	[KYRIE]	k ih ah r ih ey
+2	[KYRIELLE]	k ih r iy eh l
+2	[KYRIELLES]	k ih r iy ah l z
+2	[KYRIES]	k ay r iy z
+2	[KYTE]	k ay t
+2	[KYTES]	k ay t s
+2	[KYTHE]	k ay dh
+2	[KYTHED]	k ih dh d
+2	[KYTHES]	k ih th s
+2	[KYTHING]	k ih th ih ng
+2	[KYU]	k y uw
+2	[KYUS]	k y uw s

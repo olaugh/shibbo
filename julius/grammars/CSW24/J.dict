@@ -1,0 +1,2319 @@
+0	[<s>]	sil
+1	[</s>]	sil
+2	[JA]	y aa
+2	[JAAP]	y ae p
+2	[JAAPS]	jh ae p s
+2	[JAB]	jh ae b
+2	[JABBED]	jh ae b d
+2	[JABBER]	jh ae b ah
+2	[JABBERED]	jh ae b ah d
+2	[JABBERER]	jh ae b ah r ah r
+2	[JABBERERS]	jh ae b ah r ah z
+2	[JABBERING]	jh ae b ah r ih ng
+2	[JABBERINGLY]	jh ae b er ih ng l iy
+2	[JABBERINGS]	jh ae b er ih ng z
+2	[JABBERS]	jh ae b ah z
+2	[JABBERWOCK]	jh ae b er w uh k
+2	[JABBERWOCKIES]	jh ae b er w aa k s iy
+2	[JABBERWOCKS]	jh ae b er w aa k s
+2	[JABBERWOCKY]	jh ae b er w ao k iy
+2	[JABBING]	jh ae b ih ng
+2	[JABBINGLY]	jh ae b ih ng l iy
+2	[JABBLE]	jh ae b ah l
+2	[JABBLED]	jh ae b ah l d
+2	[JABBLES]	jh ae b ah l z
+2	[JABBLING]	jh ae b ah l ih ng
+2	[JABERS]	jh ey b er z
+2	[JABIRU]	jh ae b ih r uw
+2	[JABIRUS]	jh ah b ih r ah s
+2	[JABORANDI]	jh ah b ao r n d iy
+2	[JABORANDIS]	jh ae b er aa n d iy z
+2	[JABOT]	zh ae b ow
+2	[JABOTICABA]	jh ae b aa t ih k aa b ah
+2	[JABOTICABAS]	jh ae b ah t iy k ah t ah s
+2	[JABOTS]	zh ae b ow z
+2	[JABS]	jh ae b z
+2	[JACAL]	hh ah k aa l
+2	[JACALES]	jh ah k ey l z
+2	[JACALS]	jh ey k ah l z
+2	[JACAMAR]	jh ae k ah m eh r
+2	[JACAMARS]	jh ae k ah m eh r z
+2	[JACANA]	zh aa s ah n aa
+2	[JACANAS]	jh ah k ae n ah z
+2	[JACARANDA]	jh ae k er ae n d ah
+2	[JACARANDAS]	jh ae k ah r ae n d ah z
+2	[JACARE]	jh ah k aa r iy
+2	[JACARES]	jh ah k aa r eh s
+2	[JACCHUS]	jh ae k ah s
+2	[JACCHUSES]	jh ae k w ih s ih z
+2	[JACENT]	jh ey s ah n t
+2	[JACINTH]	jh ae s ih n th
+2	[JACINTHE]	jh ae s ih n th
+2	[JACINTHES]	jh ae s ah n th ah s
+2	[JACINTHS]	jh ae s ih n th s
+2	[JACK]	jh ae k
+2	[JACKAL]	jh ae k ah l
+2	[JACKALLED]	jh ae k ah l d
+2	[JACKALLING]	jh ae k ah l ih ng
+2	[JACKALOPE]	jh ae k ah l ow p
+2	[JACKALOPES]	jh ae k ah l ow p s
+2	[JACKALS]	jh ae k ao l z
+2	[JACKANAPES]	jh ae k ah n ey p s
+2	[JACKANAPESES]	jh ae k ah n ae f iy z
+2	[JACKAROO]	jh ae k er uw
+2	[JACKAROOED]	jh ae k er ow d
+2	[JACKAROOING]	jh ae k er oy n ih ng
+2	[JACKAROOS]	jh ae k er uw z
+2	[JACKASS]	jh ae k ae s
+2	[JACKASSERIES]	jh ae k ah s iy z
+2	[JACKASSERY]	jh ae k s eh r iy
+2	[JACKASSES]	jh ae k ae s ih z
+2	[JACKBOOT]	jh ae k b uw t
+2	[JACKBOOTED]	jh ae k b uw t ih d
+2	[JACKBOOTING]	jh ae k b uh t ih ng
+2	[JACKBOOTS]	jh ae k b uw t s
+2	[JACKDAW]	jh ae k d ao
+2	[JACKDAWS]	jh ae k d ao z
+2	[JACKED]	jh ae k t
+2	[JACKEEN]	jh ae k iy n
+2	[JACKEENS]	jh ae k iy n z
+2	[JACKER]	jh ae k ah
+2	[JACKEROO]	jh ae k er ow
+2	[JACKEROOED]	jh ae k er oy d
+2	[JACKEROOING]	jh ae k er oy n ih ng
+2	[JACKEROOS]	jh ae k er ow z
+2	[JACKERS]	jh ae k ah z
+2	[JACKET]	jh ae k ah t
+2	[JACKETED]	jh ae k ah t ih d
+2	[JACKETING]	jh ae k ah t ih ng
+2	[JACKETLESS]	jh ae k ah t eh l z
+2	[JACKETS]	jh ae k ih t s
+2	[JACKFISH]	jh ae k f ih sh
+2	[JACKFISHES]	jh ae k ih sh f ih s
+2	[JACKFRUIT]	jh ae k f r ah t
+2	[JACKFRUITS]	jh ae k f r ah t s
+2	[JACKHAMMER]	jh ae k hh ae m er
+2	[JACKHAMMERED]	jh ae k hh ae m er d
+2	[JACKHAMMERING]	jh ae k hh ae m er ih ng
+2	[JACKHAMMERS]	jh ae k hh ae m er z
+2	[JACKIES]	jh ae k iy z
+2	[JACKING]	jh ae k ih ng
+2	[JACKINGS]	jh ae k ih ng z
+2	[JACKKNIFE]	jh ae k n ay f
+2	[JACKKNIFED]	jh ae k n ay f t
+2	[JACKKNIFES]	jh ae k n ah f ay z
+2	[JACKKNIFING]	jh ae k ah n f ay ih ng
+2	[JACKKNIVES]	jh ae k n ih v z
+2	[JACKLEG]	jh ae k ah l
+2	[JACKLEGS]	jh ae k ah l z
+2	[JACKLIGHT]	jh ae k l ay t
+2	[JACKLIGHTED]	jh ae k l ah t w eh d
+2	[JACKLIGHTING]	jh ae k ah l ay t ih ng
+2	[JACKLIGHTS]	jh ae k l ay t s
+2	[JACKLING]	jh ae k l ih ng
+2	[JACKLINGS]	jh ae k l ih ng z
+2	[JACKMAN]	jh ae k m ah n
+2	[JACKMEN]	jh ae k m ah n
+2	[JACKPLANE]	jh ae k p l ey n
+2	[JACKPLANES]	jh ae k p l ey n z
+2	[JACKPOT]	jh ae k p aa t
+2	[JACKPOTS]	jh ae k p aa t s
+2	[JACKPOTTED]	jh ae k p aa t ih d
+2	[JACKPOTTING]	jh ae k p aa t ih ng
+2	[JACKRABBIT]	jh ae k r ae b ah t
+2	[JACKRABBITS]	jh ae k r ae b ih t s
+2	[JACKROLL]	jh ae k r ah l
+2	[JACKROLLED]	jh ae k r ow l d
+2	[JACKROLLING]	jh ae k r ah l ih ng
+2	[JACKROLLS]	jh ae k r ow l z
+2	[JACKS]	jh ae k s
+2	[JACKSCREW]	jh ae k s k r uw
+2	[JACKSCREWS]	jh ae k s k r uw z
+2	[JACKSHAFT]	jh ae k sh ae f t
+2	[JACKSHAFTS]	jh ae k sh ae f t s
+2	[JACKSIE]	jh ae k s iy
+2	[JACKSIES]	jh ae k s iy z
+2	[JACKSMELT]	jh ae k s m ah l t
+2	[JACKSMELTS]	jh ae k s m ah l t s
+2	[JACKSMITH]	jh ae k s m ih th
+2	[JACKSMITHS]	jh ae k s m ih th s
+2	[JACKSNIPE]	jh ae k s n ih p
+2	[JACKSNIPES]	jh ae k s n ih p s
+2	[JACKSTAFF]	jh ae k s t ae f
+2	[JACKSTAFFS]	jh ae k s t ae f s
+2	[JACKSTAVES]	jh ae k s t ae v z
+2	[JACKSTAY]	jh ae k s t ey
+2	[JACKSTAYS]	jh ae k s t ey z
+2	[JACKSTONE]	jh ae k s t ow n
+2	[JACKSTONES]	jh ae k s t ow n z
+2	[JACKSTRAW]	jh ae k s t r ao
+2	[JACKSTRAWS]	jh ae k s t r ao th s
+2	[JACKSY]	jh ae k s iy
+2	[JACKY]	jh ae k iy
+2	[JACOBIN]	jh ae k ah b ah n
+2	[JACOBINS]	jh ae k ah b ih n z
+2	[JACOBUS]	jh ah k ow b ah s
+2	[JACOBUSES]	jh ey k ah b ah s ah z
+2	[JACONET]	jh ae k ah n ih t
+2	[JACONETS]	jh ae k ah n eh t s
+2	[JACQUARD]	zh ah k aa r d
+2	[JACQUARDS]	jh ae k er d z
+2	[JACQUERIE]	zh ae k r iy
+2	[JACQUERIES]	jh ae k er iy z
+2	[JACTATION]	jh ae k t ey sh ah n
+2	[JACTATIONS]	jh ae k t ey sh ah n z
+2	[JACTITATION]	jh ae k t ih t ey sh ah n
+2	[JACTITATIONS]	jh ae k t ah t ey sh ah n z
+2	[JACULATE]	jh ae k y ah l ey t
+2	[JACULATED]	jh ae k y ah l ey t ih d
+2	[JACULATES]	jh ae k y ah l ey t s
+2	[JACULATING]	jh ae k y ah l ey t ih ng
+2	[JACULATION]	jh ae k y ah l ey sh ah n
+2	[JACULATIONS]	jh ae k y ah l ey sh ah n z
+2	[JACULATOR]	jh ae k y ah l ey t er
+2	[JACULATORS]	jh ae k y ah l ey t er z
+2	[JACULATORY]	jh ae k y ah l ah t ao r iy
+2	[JACUZZI]	jh ah k uw z iy
+2	[JACUZZIS]	jh ah k ah z ah z
+2	[JADE]	jh ey d
+2	[JADED]	jh ey d ah d
+2	[JADEDLY]	jh ey d ah d l iy
+2	[JADEDNESS]	jh ey d ah n d ah s
+2	[JADEDNESSES]	y ae d ah d n ah s ah s
+2	[JADEITE]	jh ey d ay t
+2	[JADEITES]	jh ey d ay t s
+2	[JADELIKE]	jh ae d ah l ay k
+2	[JADERIES]	jh ey d r iy z
+2	[JADERY]	jh ey d er iy
+2	[JADES]	jh ey d z
+2	[JADING]	y ey d ih ng
+2	[JADISH]	jh ae d ih sh
+2	[JADISHLY]	jh ae d ah s l iy
+2	[JADISHNESS]	jh ey d ih sh n ah s
+2	[JADISHNESSES]	y ae d ih s n ah s ah n z
+2	[JADITIC]	jh ah d ih t ih k
+2	[JAEGER]	jh eh g er
+2	[JAEGERS]	jh eh g er z
+2	[JAFA]	jh aa f ah
+2	[JAFAS]	jh ae f ah s
+2	[JAFFA]	jh ae f ah
+2	[JAFFAS]	jh ae f ah s
+2	[JAG]	jh ae g
+2	[JAGA]	jh ae g ae
+2	[JAGAED]	jh ey g ae d
+2	[JAGAING]	jh ey g ih ng
+2	[JAGAS]	jh aa g ah z
+2	[JAGDWURST]	jh ae g d w er s t
+2	[JAGDWURSTS]	jh ae g d w er s t s
+2	[JAGER]	jh ey g er
+2	[JAGERS]	jh ey jh er z
+2	[JAGG]	jh ae g
+2	[JAGGARIES]	jh ae g r iy ah s
+2	[JAGGARY]	jh ae g er iy
+2	[JAGGED]	jh ae g ah d
+2	[JAGGEDER]	jh ae g ah d er
+2	[JAGGEDEST]	jh ae g ih d ih s t
+2	[JAGGEDLY]	jh ae jh ah d l iy
+2	[JAGGEDNESS]	jh ae g d iy n z
+2	[JAGGEDNESSES]	jh ae g ah d n ah s
+2	[JAGGER]	jh ae g er
+2	[JAGGERIES]	jh ae g r iy z
+2	[JAGGERS]	jh ae g er z
+2	[JAGGERY]	jh ae g ah r iy
+2	[JAGGHERIES]	jh ae g r iy z
+2	[JAGGHERY]	jh ae g er iy
+2	[JAGGIER]	jh ae g ih ah r
+2	[JAGGIES]	jh ae g iy z
+2	[JAGGIEST]	jh ae g ih ih s t
+2	[JAGGING]	jh ae g ih ng
+2	[JAGGS]	jh ae g z
+2	[JAGGY]	jh ae g iy
+2	[JAGHIR]	jh ae g er
+2	[JAGHIRDAR]	jh ae k er d er
+2	[JAGHIRDARS]	jh ae g r aa r d z
+2	[JAGHIRE]	zh ah g eh r
+2	[JAGHIRES]	jh ah g eh r z
+2	[JAGHIRS]	jh ae g er z
+2	[JAGIR]	jh aa g ih ah
+2	[JAGIRS]	jh ae g ih r z
+2	[JAGLESS]	jh ae g l ah s
+2	[JAGRA]	jh ae g r ah
+2	[JAGRAS]	jh ae g r ah s
+2	[JAGS]	jh ae g z
+2	[JAGUAR]	jh ae g w aa r
+2	[JAGUARONDI]	jh ae g w er aa n d iy
+2	[JAGUARONDIS]	jh ae g w er aa n d iy z
+2	[JAGUARS]	jh ae g w aa r z
+2	[JAGUARUNDI]	y aa g aa r uw n d iy
+2	[JAGUARUNDIS]	jh ae g w ah n aa r d z
+2	[JAI]	jh ay
+2	[JAIL]	jh ey l
+2	[JAILABLE]	jh ey l ah b ah l
+2	[JAILBAIT]	jh ey l b ey t
+2	[JAILBAITS]	jh ey l b ey t s
+2	[JAILBIRD]	jh ey l b r ih d
+2	[JAILBIRDS]	jh ey l b r eh d z
+2	[JAILBREAK]	jh ey l b r ey k
+2	[JAILBREAKER]	jh ey l b r ey k er
+2	[JAILBREAKERS]	jh ey l b r ey k er z
+2	[JAILBREAKING]	jh ey l b r ey k ih ng
+2	[JAILBREAKS]	jh ey l b r ey k s
+2	[JAILBROKE]	jh ey l b r ow k
+2	[JAILBROKEN]	jh ey l b r ow k ah n
+2	[JAILED]	jh ey l d
+2	[JAILER]	jh ey l er
+2	[JAILERESS]	jh ey l r ah s
+2	[JAILERESSES]	jh ey l r ah s ah s
+2	[JAILERS]	jh ey l er z
+2	[JAILHOUSE]	jh ey l hh aw s
+2	[JAILHOUSES]	jh ey l hh aw s ah z
+2	[JAILING]	jh ey l ih ng
+2	[JAILLESS]	jh ey l ah s
+2	[JAILOR]	jh ey l ah r
+2	[JAILORESS]	jh ey l r ah s
+2	[JAILORESSES]	jh ey l r ah s ah s
+2	[JAILORS]	jh ey l ah z
+2	[JAILS]	jh ey l z
+2	[JAK]	jh ae k
+2	[JAKE]	jh ey k
+2	[JAKER]	jh ey k er
+2	[JAKES]	jh ey k s
+2	[JAKESES]	jh ah k ey s ih s
+2	[JAKEST]	jh ey k s t
+2	[JAKEY]	jh ey k iy
+2	[JAKEYS]	jh ey k iy z
+2	[JAKFRUIT]	jh ae k f r uw ih t
+2	[JAKFRUITS]	jh ae k f r uw ih s t
+2	[JAKS]	jh ae k s
+2	[JALABIB]	y aa l aa b ah b
+2	[JALAP]	jh ae l ah p
+2	[JALAPENO]	hh ae l ah p iy n y ow
+2	[JALAPENOS]	hh ae l ah p iy n y ow z
+2	[JALAPIC]	jh ah l ae p ih k
+2	[JALAPIN]	jh aa l ah p ih n
+2	[JALAPINS]	jh ah l aa p ah n z
+2	[JALAPS]	jh aa l ae p s
+2	[JALEBI]	jh ah l ey b iy
+2	[JALEBIS]	jh ah l eh b ih s
+2	[JALFREZI]	hh ae l f r eh z iy
+2	[JALFREZIS]	z aa l f r iy s ih z
+2	[JALLEBI]	jh ah l eh b iy
+2	[JALLEBIS]	jh ae l ah b iy z
+2	[JALOALLOFANE]	jh ae l ow ih l f ow n ah
+2	[JALOALLOFANES]	jh ae l ow ah l aa f ah n s
+2	[JALOP]	jh ae l ah p
+2	[JALOPIES]	jh ah l ao p ih z
+2	[JALOPPIES]	jh ae l ah p ay z
+2	[JALOPPY]	jh ae l ah p iy
+2	[JALOPS]	jh ae l ah p s
+2	[JALOPY]	jh ah l aa p iy
+2	[JALOUSE]	jh ah l uw z
+2	[JALOUSED]	jh ah l aw s t
+2	[JALOUSES]	jh ah l aw s ih z
+2	[JALOUSIE]	zh ae l uh z iy
+2	[JALOUSIED]	jh ae l ah s ay d
+2	[JALOUSIES]	jh ae l ah s iy z
+2	[JALOUSING]	jh ae l ah s ih ng
+2	[JAM]	jh ae m
+2	[JAMAAT]	jh ah m aa t
+2	[JAMAATS]	jh ae m ah t s
+2	[JAMADAR]	jh ah m aa d er
+2	[JAMADARS]	jh ah m aa d er z
+2	[JAMAHIRIYA]	jh ae m ah th r iy zh ah
+2	[JAMAHIRIYAS]	jh ae m ah th ih r iy ah z
+2	[JAMB]	jh ae m
+2	[JAMBALAYA]	jh ah m b ah l ay ah
+2	[JAMBALAYAS]	jh ae m b ah l ay ah z
+2	[JAMBART]	jh ae m b aa r t
+2	[JAMBARTS]	jh ae m b aa r t s
+2	[JAMBE]	jh ae m
+2	[JAMBEAU]	jh ae m b ow
+2	[JAMBEAUS]	jh ae m b ow z
+2	[JAMBEAUX]	m ah b ow
+2	[JAMBED]	jh ae m b eh d
+2	[JAMBEE]	jh ae m b iy
+2	[JAMBEES]	jh ae m b iy z
+2	[JAMBER]	jh ae m b er
+2	[JAMBERS]	jh ae m b er z
+2	[JAMBES]	jh ae m b iy z
+2	[JAMBEUX]	jh ae m b uh k
+2	[JAMBIER]	jh ae m b ay er
+2	[JAMBIERS]	jh ae m b ay er z
+2	[JAMBING]	jh ae m ih ng
+2	[JAMBIYA]	jh ae m b iy ah
+2	[JAMBIYAH]	jh ah m b ay y ah
+2	[JAMBIYAHS]	jh ah m b ay ah f ah s
+2	[JAMBIYAS]	jh ah m b ay y ah z
+2	[JAMBO]	jh ae m b ow
+2	[JAMBOK]	jh ae m b uh k
+2	[JAMBOKKED]	jh ae m b uh k d
+2	[JAMBOKKING]	jh ae m b ao k ih ng
+2	[JAMBOKS]	jh ae m b uh k s
+2	[JAMBOLAN]	jh ae m b ow l ah n
+2	[JAMBOLANA]	jh ae m b ow l aa n ah
+2	[JAMBOLANAS]	jh ae m b ow l aa n ah z
+2	[JAMBOLANS]	jh ae m b ow l ah n z
+2	[JAMBONE]	jh ae m b ow n
+2	[JAMBONES]	jh ae m b ow n z
+2	[JAMBOOL]	jh ae m b uh l
+2	[JAMBOOLS]	jh ae m b uh l z
+2	[JAMBOREE]	jh ae m b ah r iy
+2	[JAMBOREES]	jh ae m b er iy z
+2	[JAMBS]	jh ae m z
+2	[JAMBU]	jh ah m b uh
+2	[JAMBUL]	jh ae m b ah l
+2	[JAMBULS]	jh ae m b ah l z
+2	[JAMBUS]	jh ae m b ah s
+2	[JAMBUSTER]	jh ae m b ah s t er
+2	[JAMBUSTERS]	jh ae m b ah s t er z
+2	[JAMDANI]	jh aa m d aa n iy
+2	[JAMDANIS]	jh ae m d ah n ih z ah m
+2	[JAMES]	jh ey m z
+2	[JAMESES]	jh ah m iy s ih z
+2	[JAMJAR]	jh ae m jh aa r
+2	[JAMJARS]	jh ae m jh aa z
+2	[JAMLIKE]	jh ae m l ay k
+2	[JAMMABLE]	jh ae m ah b ah l
+2	[JAMMED]	jh ae m d
+2	[JAMMER]	jh ae m er
+2	[JAMMERS]	jh ae m er z
+2	[JAMMIER]	jh ae m ay er
+2	[JAMMIES]	jh ae m iy z
+2	[JAMMIEST]	jh ae m ih s t
+2	[JAMMING]	jh ae m ih ng
+2	[JAMMINGS]	jh ae m ih ng z
+2	[JAMMY]	jh ae m iy
+2	[JAMOKE]	jh ah m ow k
+2	[JAMOKES]	jh ae m ow k ah s
+2	[JAMON]	jh ae m ah n
+2	[JAMPACKED]	jh ae m p ae k t
+2	[JAMPAN]	jh ae m p ae n
+2	[JAMPANEE]	jh ae m p ah n iy
+2	[JAMPANEES]	jh ae m p ah n iy z
+2	[JAMPANI]	jh ae m p aa n iy
+2	[JAMPANIS]	jh ae m p ah n ih s
+2	[JAMPANS]	jh ae m p ah n z
+2	[JAMPOT]	jh ae m p ao t
+2	[JAMPOTS]	jh ae m p ao t s
+2	[JAMS]	jh ae m z
+2	[JANATA]	jh ah n aa t ah
+2	[JANATAS]	jh ah n aa t ah z
+2	[JANE]	jh ey n
+2	[JANES]	jh ey n z
+2	[JANGLE]	jh ae ng g ah l
+2	[JANGLED]	jh ae ng g ah l d
+2	[JANGLER]	jh ae ng g ah l er
+2	[JANGLERS]	jh ae ng g ah l er z
+2	[JANGLES]	jh ae ng g l z
+2	[JANGLIER]	jh ae ng l iy er
+2	[JANGLIEST]	jh ae ng l iy ah s t
+2	[JANGLING]	jh ae ng g l ih ng
+2	[JANGLINGS]	jh ae ng g ah l ih ng z
+2	[JANGLY]	jh ae ng g l iy
+2	[JANIFORM]	jh ae n ih f ao r m
+2	[JANISARIES]	jh ae n ah s eh r iy z
+2	[JANISARY]	jh ae n ah s eh r iy
+2	[JANISSARIES]	jh ae n ah s eh r iy z
+2	[JANISSARY]	jh ae n ih z ah r iy
+2	[JANITOR]	jh ae n ah t er
+2	[JANITORIAL]	jh ae n ih t ao r iy ah l
+2	[JANITORS]	jh ae n ah t er z
+2	[JANITORSHIP]	jh ae n ih t er s th
+2	[JANITORSHIPS]	jh ae n ih t er s th s
+2	[JANITRESS]	jh ae n ah t r ah s
+2	[JANITRESSES]	jh ae n ah t r eh s ah z
+2	[JANITRIX]	jh ae n ih t r ih k s
+2	[JANITRIXES]	jh ae n ah t r ay k s ih z
+2	[JANIZAR]	jh ae n ah z aa r
+2	[JANIZARIAN]	y ae n ah z ah w iy r iy ah n
+2	[JANIZARIES]	jh ae n ah z ey r iy z
+2	[JANIZARS]	jh ae n ah z aa r z
+2	[JANIZARY]	jh ae n ah z eh r iy
+2	[JANKER]	jh ae ng k er
+2	[JANKERS]	jh ae ng k er z
+2	[JANKIER]	jh ae ng k iy er
+2	[JANKIEST]	jh ae ng k iy ah s t
+2	[JANKY]	jh ae ng k iy
+2	[JANN]	jh ae n
+2	[JANNEY]	jh ae n iy
+2	[JANNEYED]	jh ae n iy d
+2	[JANNEYING]	jh ae n iy ih ng
+2	[JANNEYINGS]	jh ae n iy ih ng z
+2	[JANNEYS]	jh ae n iy z
+2	[JANNIED]	jh ae n iy d
+2	[JANNIES]	jh ae n iy z
+2	[JANNOCK]	jh ae n ah k
+2	[JANNOCKS]	jh ae n ah k s
+2	[JANNS]	jh ae n z
+2	[JANNY]	jh ae n iy
+2	[JANNYING]	jh ae n iy ih ng
+2	[JANNYINGS]	jh ae n iy ih ng z
+2	[JANSKY]	y ae n s k iy
+2	[JANSKYS]	jh ae n s k iy z
+2	[JANTEE]	jh ae n t iy
+2	[JANTIER]	jh ae n t iy er
+2	[JANTIES]	jh ae n t iy z
+2	[JANTIEST]	jh ae n t iy ah s t
+2	[JANTY]	jh ae n t iy
+2	[JAP]	jh ae p
+2	[JAPAN]	jh ah p ae n
+2	[JAPANISE]	jh ae p ah n ay z
+2	[JAPANISED]	jh ae p ah n ay z d
+2	[JAPANISES]	jh ae p ah n ay z ih z
+2	[JAPANISING]	jh ah p ae n ah s ih ng
+2	[JAPANIZE]	jh ae p ah n ay z
+2	[JAPANIZED]	jh ae p ah n ay z d
+2	[JAPANIZES]	jh ae p ah n ay z ih z
+2	[JAPANIZING]	jh ae p ah n ay z ih ng
+2	[JAPANNED]	jh ah p ae n d
+2	[JAPANNER]	jh ah p ae n er
+2	[JAPANNERS]	jh ah p ae n er z
+2	[JAPANNING]	jh ah p ae n ih ng
+2	[JAPANS]	jh ah p ae n z
+2	[JAPE]	jh ey p
+2	[JAPED]	jh ey p t
+2	[JAPER]	jh ey p er
+2	[JAPERIES]	jh ey p er iy z
+2	[JAPERS]	jh ey p er z
+2	[JAPERY]	jh ey p er iy
+2	[JAPES]	jh ey p s
+2	[JAPING]	jh ey p ih ng
+2	[JAPINGLY]	jh ae p ih ng l iy
+2	[JAPINGS]	jh ey p ih ng z
+2	[JAPONAISERIE]	jh ah p aa n ah s ay er
+2	[JAPONAISERIES]	jh ah p aa n ah s iy er
+2	[JAPONICA]	jh ah p aa n ah k ah
+2	[JAPONICAS]	jh ah p aa n ah k ah s
+2	[JAPPED]	jh ae p t
+2	[JAPPING]	jh ae p ih ng
+2	[JAPS]	jh ae p s
+2	[JAR]	jh aa r
+2	[JARARACA]	jh aa r ah r aa k ah
+2	[JARARACAS]	jh er aa r ah k ah z
+2	[JARARAKA]	jh er aa r ah k ah
+2	[JARARAKAS]	jh er aa r ah k ah s
+2	[JARDINIERE]	jh aa r d iy n iy n iy
+2	[JARDINIERES]	jh er ih n d iy er z
+2	[JARFUL]	jh aa f uh l
+2	[JARFULS]	jh aa f uh l z
+2	[JARGON]	jh aa r g ah n
+2	[JARGONED]	jh aa r g ah n d
+2	[JARGONEER]	jh aa r g ah n ih r
+2	[JARGONEERS]	jh aa r g ah n iy n z
+2	[JARGONEL]	jh aa r g ah n ah l
+2	[JARGONELLE]	jh aa g ah n eh l
+2	[JARGONELLES]	jh aa r g ah n ah l z
+2	[JARGONELS]	jh aa r g ah n ah l z
+2	[JARGONIER]	jh aa r g ah n ay r
+2	[JARGONIEST]	jh aa r g ah n ah s t
+2	[JARGONING]	jh aa r g ah n ih ng
+2	[JARGONISATION]	jh aa r ah g n ah s ay ah n ey
+2	[JARGONISATIONS]	jh aa r ah g n ah s ay ah n s iy z
+2	[JARGONISE]	jh aa r g ah n ay z
+2	[JARGONISED]	jh aa r g ah n ay z d
+2	[JARGONISES]	jh aa r g ah n ay z ih z
+2	[JARGONISH]	jh aa r g ah n ih sh
+2	[JARGONISING]	jh aa r g ah n ay z ih ng
+2	[JARGONIST]	jh aa r g ah n ih s t
+2	[JARGONISTIC]	jh aa r ah g n ih s t ih k
+2	[JARGONISTS]	jh aa r g ah n ih s t s
+2	[JARGONIZATION]	jh aa r g ah n ah z ey sh ah n
+2	[JARGONIZATIONS]	jh aa r g ah n ah z ey sh ah n z
+2	[JARGONIZE]	jh aa r g ah n ay z
+2	[JARGONIZED]	jh aa r g ah n ay z d
+2	[JARGONIZES]	jh aa r g ah n ay z ih z
+2	[JARGONIZING]	jh aa r g ah n ay z ih ng
+2	[JARGONS]	jh aa r g ah n z
+2	[JARGONY]	jh aa r g ah n iy
+2	[JARGOON]	jh aa r g uw n
+2	[JARGOONS]	jh aa r g w ah n z
+2	[JARHEAD]	jh aa r hh eh d
+2	[JARHEADS]	jh aa r hh eh d z
+2	[JARINA]	jh aa r iy n ah
+2	[JARINAS]	jh er iy n ah z
+2	[JARK]	jh aa r k
+2	[JARKMAN]	jh aa r k m ah n
+2	[JARKMEN]	jh aa r k m ah n
+2	[JARKS]	jh aa r k s
+2	[JARL]	y aa r l
+2	[JARLDOM]	jh aa r l ah m
+2	[JARLDOMS]	jh aa r l d ah m z
+2	[JARLS]	jh aa r l z
+2	[JARLSBERG]	jh aa r l z b er g
+2	[JARLSBERGS]	jh aa r l z b er g z
+2	[JAROOL]	jh ah r uw l
+2	[JAROOLS]	jh ah r uw l z
+2	[JAROSITE]	jh ae r ah s ay t
+2	[JAROSITES]	jh eh r ah s ay t s
+2	[JAROVISE]	jh ae r ah v ay z
+2	[JAROVISED]	jh ae r ah v ay z d
+2	[JAROVISES]	jh ae r ah v ih s ih z
+2	[JAROVISING]	jh ae r ah v ay z ih ng
+2	[JAROVIZE]	jh ae r ah v ay z
+2	[JAROVIZED]	jh ae r ah v ay z d
+2	[JAROVIZES]	jh ae r ah v ay z ih z
+2	[JAROVIZING]	jh ae r ah v ay z ih ng
+2	[JARP]	jh aa p
+2	[JARPED]	jh aa r p t
+2	[JARPING]	jh aa p ih ng
+2	[JARPS]	jh aa r p s
+2	[JARRAH]	jh ae r ah
+2	[JARRAHS]	jh aa r ah z
+2	[JARRED]	jh aa r d
+2	[JARRING]	jh aa r ih ng
+2	[JARRINGLY]	jh aa r ih ng l ih
+2	[JARRINGS]	jh ae r ih ng z
+2	[JARS]	jh aa r z
+2	[JARSFUL]	jh aa r s f ah l
+2	[JARTA]	jh aa r t ah
+2	[JARTAS]	jh aa r t ah z
+2	[JARUL]	jh ah r uw l
+2	[JARULS]	jh aa r ah l z
+2	[JARVEY]	jh aa r v iy
+2	[JARVEYS]	jh aa r v iy z
+2	[JARVIE]	jh aa r v iy
+2	[JARVIES]	jh aa r v iy z
+2	[JASEY]	jh ey s iy
+2	[JASEYS]	jh ey s iy z
+2	[JASIES]	jh ey s iy z
+2	[JASMIN]	jh ae z m ih n
+2	[JASMINE]	jh ae z m ah n
+2	[JASMINES]	jh ae z m ah n z
+2	[JASMINS]	jh ae z m ih n z
+2	[JASMONATE]	jh ae s m ah n ah t
+2	[JASMONATES]	jh ae z m ah n ey t s
+2	[JASP]	jh ae s p
+2	[JASPE]	jh ae s p iy
+2	[JASPER]	jh ae s p er
+2	[JASPERIER]	jh ae s p ay er
+2	[JASPERIEST]	jh ae s p er ah s t
+2	[JASPERISE]	jh ae s p ay s er
+2	[JASPERISED]	jh ae s p er ay z d
+2	[JASPERISES]	jh ae s p er ay z ih z
+2	[JASPERISING]	jh ae s p er ay z ih ng
+2	[JASPERIZE]	jh ae s p er ay z
+2	[JASPERIZED]	jh ae s p er ay z d
+2	[JASPERIZES]	jh ae s p er ay z ih z
+2	[JASPERIZING]	jh ae s p er ay z ih ng
+2	[JASPEROUS]	jh ae s p er ah s
+2	[JASPERS]	jh ae s p er z
+2	[JASPERWARE]	jh ae s p er w eh r
+2	[JASPERWARES]	jh ae s p er w er z
+2	[JASPERY]	jh ae s p er iy
+2	[JASPES]	jh ae s ah p s
+2	[JASPIDEAN]	jh ae s t ih p aa d ah n
+2	[JASPIDEOUS]	jh ae s p ih d ah s
+2	[JASPILITE]	jh ae s p ah l t
+2	[JASPILITES]	jh ae s p ah l ey t s
+2	[JASPIS]	jh ae s p ah s
+2	[JASPISES]	jh ae s p ay s ih z
+2	[JASPS]	jh ae s p ae s
+2	[JASS]	jh ae s
+2	[JASSES]	jh ae s ah z
+2	[JASSID]	jh ae s ah d
+2	[JASSIDS]	jh ae s ah d z
+2	[JASY]	y ae s ih
+2	[JATAKA]	jh aa t ah k ah
+2	[JATAKAS]	jh ah t aa k ah g ah s
+2	[JATO]	jh ey t ow
+2	[JATOS]	jh ey t ow s
+2	[JATROPHA]	jh ae t r ah f ah
+2	[JATROPHAS]	jh ah t r aa f ah z
+2	[JAUK]	jh ao k
+2	[JAUKED]	jh ao k t
+2	[JAUKING]	jh aw k ih ng
+2	[JAUKS]	jh ao k s
+2	[JAUNCE]	jh ao n s
+2	[JAUNCED]	jh ao n s t
+2	[JAUNCES]	jh ao n s ih z
+2	[JAUNCING]	jh ao n s ih ng
+2	[JAUNDICE]	jh ao n d ah s
+2	[JAUNDICED]	jh ao n d ih s t
+2	[JAUNDICES]	jh ao n d ih s ih z
+2	[JAUNDICING]	jh ao n d ih s ih ng
+2	[JAUNSE]	jh ao n s
+2	[JAUNSED]	jh ao n s t
+2	[JAUNSES]	jh ao n s ah z
+2	[JAUNSING]	jh ao n s ih ng
+2	[JAUNT]	jh ao n t
+2	[JAUNTED]	jh ao n t ih d
+2	[JAUNTEE]	jh ao n t iy
+2	[JAUNTIE]	jh ao n t iy
+2	[JAUNTIER]	jh ao n t ih ah r
+2	[JAUNTIES]	jh ao n t iy z
+2	[JAUNTIEST]	jh ao n t ih ih s t
+2	[JAUNTILY]	jh ao n t ah l iy
+2	[JAUNTINESS]	jh ao n t ih n ah s
+2	[JAUNTINESSES]	jh ao n t ah n s ah n z
+2	[JAUNTING]	jh ao n t ih ng
+2	[JAUNTINGLY]	jh ao n t ih ng l iy
+2	[JAUNTS]	jh ao n t s
+2	[JAUNTY]	jh ao n t iy
+2	[JAUP]	jh ao p
+2	[JAUPED]	jh aw p t
+2	[JAUPING]	jh aw ih ng
+2	[JAUPS]	jh aa p s
+2	[JAVA]	jh aa v ah
+2	[JAVAS]	jh aa v ah s
+2	[JAVEL]	jh ae v ah l
+2	[JAVELIN]	jh ae v ah l ah n
+2	[JAVELINA]	hh ae v ah l iy n ah
+2	[JAVELINAS]	jh ah v eh l ih n ah s
+2	[JAVELINED]	jh ae v ah l ay n d
+2	[JAVELINING]	jh ey v ah l ay n ih ng
+2	[JAVELINS]	jh ae v l ih n z
+2	[JAVELLE]	y ah v eh l
+2	[JAVELS]	jh ah v eh l z
+2	[JAW]	jh ao
+2	[JAWAN]	jh ah w aa n
+2	[JAWANS]	jh ao ah n z
+2	[JAWARI]	jh ow w aa r iy
+2	[JAWARIS]	jh aa w er ih s
+2	[JAWBATION]	jh aa b y ey sh ah n
+2	[JAWBATIONS]	jh aa b y ey sh ah n z
+2	[JAWBONE]	jh ao b ow n
+2	[JAWBONED]	jh ao b ah n d
+2	[JAWBONER]	jh ao b w aa n er
+2	[JAWBONERS]	jh ao b w aa n er z
+2	[JAWBONES]	jh ao b ow n z
+2	[JAWBONING]	jh ao b ow n ih ng
+2	[JAWBONINGS]	jh ao b ah n ih ng z
+2	[JAWBOX]	jh ao b aa k s
+2	[JAWBOXES]	jh ao b ah k s ih z
+2	[JAWBREAKER]	jh ao b r ey k ah r
+2	[JAWBREAKERS]	jh ao b r ey k ah z
+2	[JAWBREAKING]	jh ao b r ih k ey ih ng
+2	[JAWBREAKINGLY]	jh ao b r ih v ih l ih k iy
+2	[JAWCRUSHER]	jh aa k r uw sh er
+2	[JAWCRUSHERS]	jh aa k r uw sh er z
+2	[JAWED]	jh ao d
+2	[JAWFALL]	jh ao f ao l
+2	[JAWFALLS]	jh ao f ao l z
+2	[JAWHOLE]	jh ao hh ow l
+2	[JAWHOLES]	jh aa hh ow l z
+2	[JAWING]	jh oy ng
+2	[JAWINGS]	jh ao ih ng z
+2	[JAWLESS]	jh ao l ah s
+2	[JAWLIKE]	jh ao l ay k
+2	[JAWLINE]	jh ao l ay n
+2	[JAWLINES]	jh ao l ay n z
+2	[JAWS]	jh ao z
+2	[JAXIE]	jh ae k s iy
+2	[JAXIES]	jh ae k s iy z
+2	[JAXY]	jh ae k s iy
+2	[JAY]	jh ey
+2	[JAYBIRD]	jh ey b er d
+2	[JAYBIRDS]	jh ey b er d z
+2	[JAYCEE]	jh ey s iy
+2	[JAYCEES]	jh ey s iy z
+2	[JAYGEE]	jh ey g iy
+2	[JAYGEES]	jh ey g iy z
+2	[JAYHAWKER]	jh ey hh ao k er
+2	[JAYHAWKERS]	jh ey hh ao k er z
+2	[JAYS]	jh ey z
+2	[JAYVEE]	jh ey v iy
+2	[JAYVEES]	jh ey v iy z
+2	[JAYWALK]	jh ey w ao k
+2	[JAYWALKED]	jh ey w ao k t
+2	[JAYWALKER]	jh ey w ao k er
+2	[JAYWALKERS]	jh ey w ao k ah z
+2	[JAYWALKING]	jh ey w ao k ih ng
+2	[JAYWALKINGS]	jh ey w ao k ih ng z
+2	[JAYWALKS]	jh ey w ao k s
+2	[JAZERANT]	jh ae z ah r ah n t
+2	[JAZERANTS]	jh ae z er ah n t s
+2	[JAZIES]	jh ey z iy z
+2	[JAZY]	jh ey z iy
+2	[JAZZ]	jh ae z
+2	[JAZZBO]	jh ae z b ow
+2	[JAZZBOS]	jh ae z b ow z
+2	[JAZZED]	jh ae z d
+2	[JAZZER]	jh ae z er
+2	[JAZZERS]	jh ae z er z
+2	[JAZZES]	jh ae z ih z
+2	[JAZZIER]	jh ae z ih ah r
+2	[JAZZIEST]	jh ae z ih ih s t
+2	[JAZZILY]	jh ae z ah l iy
+2	[JAZZINESS]	jh ae z ah n z
+2	[JAZZINESSES]	jh ae z ah n z iy n z
+2	[JAZZING]	jh ae z ih ng
+2	[JAZZLIKE]	jh ae z l ay k
+2	[JAZZMAN]	jh ae z m ae n
+2	[JAZZMEN]	jh ae z m ah n
+2	[JAZZY]	jh ae z iy
+2	[JEALOUS]	jh eh l ah s
+2	[JEALOUSE]	jh eh l ah s
+2	[JEALOUSED]	jh eh l ah s t
+2	[JEALOUSER]	jh eh l ah s er
+2	[JEALOUSES]	jh eh l ah s ih z
+2	[JEALOUSEST]	jh eh l ah s ah s t
+2	[JEALOUSHOOD]	jh eh l ah sh aw d
+2	[JEALOUSHOODS]	jh eh l ah sh ao d z
+2	[JEALOUSIES]	jh eh l ah s iy z
+2	[JEALOUSING]	jh eh l ah s ih ng
+2	[JEALOUSLY]	jh eh l ah s l iy
+2	[JEALOUSNESS]	jh eh l ah s n ih s
+2	[JEALOUSNESSES]	jh eh l ah s n ah s
+2	[JEALOUSY]	jh eh l ah s iy
+2	[JEAN]	jh iy n
+2	[JEANED]	jh iy n d
+2	[JEANETTE]	jh ah n eh t
+2	[JEANETTES]	jh iy n eh t ah s
+2	[JEANS]	jh iy n z
+2	[JEANSWEAR]	v iy n s w eh r
+2	[JEANSWEARS]	jh iy n s w aa r z
+2	[JEAT]	jh eh t
+2	[JEATS]	jh iy t s
+2	[JEBEL]	jh eh b ah l
+2	[JEBELS]	jh eh b ah l z
+2	[JEDI]	jh eh d iy
+2	[JEDIS]	jh eh d ih s
+2	[JEE]	jh iy
+2	[JEED]	jh iy d
+2	[JEEING]	jh iy ih ng
+2	[JEEL]	jh iy l
+2	[JEELED]	jh iy l d
+2	[JEELIE]	jh iy l iy
+2	[JEELIED]	jh iy l ay d
+2	[JEELIEING]	jh iy l iy ih ng
+2	[JEELIES]	jh iy l iy z
+2	[JEELING]	jh iy l ih ng
+2	[JEELS]	jh iy l z
+2	[JEELY]	jh iy l iy
+2	[JEELYING]	jh iy l iy ih ng
+2	[JEEP]	jh iy p
+2	[JEEPED]	jh iy p t
+2	[JEEPERS]	jh iy p er z
+2	[JEEPING]	jh iy p ih ng
+2	[JEEPNEY]	jh iy p n iy
+2	[JEEPNEYS]	jh iy p n iy z
+2	[JEEPS]	jh iy p s
+2	[JEER]	jh ih r
+2	[JEERED]	jh ih r d
+2	[JEERER]	jh ih ah r ah
+2	[JEERERS]	jh iy r er z
+2	[JEERING]	jh iy r ih ng
+2	[JEERINGLY]	jh ih ah r ih ng l ih
+2	[JEERINGS]	jh iy r ih ng z
+2	[JEERS]	jh iy r z
+2	[JEES]	jh iy z
+2	[JEESLY]	jh iy s l iy
+2	[JEEZ]	jh iy z
+2	[JEEZE]	jh iy z
+2	[JEEZELY]	jh iy z ah l iy
+2	[JEEZLY]	jh iy z l iy
+2	[JEFE]	jh eh f iy
+2	[JEFES]	jh eh f s
+2	[JEFF]	jh eh f
+2	[JEFFED]	jh eh f t
+2	[JEFFING]	jh eh f ih ng
+2	[JEFFS]	jh eh f s
+2	[JEGGING]	jh eh g ih ng
+2	[JEGGINGS]	jh eh g ih ng z
+2	[JEHAD]	jh eh hh ah d
+2	[JEHADEEN]	jh eh hh ah d iy n
+2	[JEHADI]	jh eh hh ae d iy
+2	[JEHADIS]	jh eh hh ah d ih s
+2	[JEHADISM]	jh eh hh ah d ih z ah m
+2	[JEHADISMS]	jh eh hh ah d ih z ah m z
+2	[JEHADIST]	jh eh hh ah d ih s t
+2	[JEHADISTS]	jh eh hh ah d ih s t s
+2	[JEHADS]	jh eh hh ae d z
+2	[JEHU]	jh iy hh y uw
+2	[JEHUS]	jh eh hh ah s
+2	[JEISTIECOR]	jh iy s t ih k ao r iy
+2	[JEISTIECORS]	jh iy s t ih k er ih s
+2	[JEJUNA]	jh ah y uw n ah
+2	[JEJUNAL]	jh eh jh ah n ah l
+2	[JEJUNE]	jh eh jh uw n
+2	[JEJUNELY]	jh ih jh uw n l ih
+2	[JEJUNENESS]	jh ih jh uw n n ah s
+2	[JEJUNENESSES]	jh eh jh ah n ah n s ah z
+2	[JEJUNITIES]	jh ah jh uw n ah t iy z
+2	[JEJUNITY]	jh ah jh uw n ah t iy
+2	[JEJUNOSTOMIES]	jh eh jh ah n s t ey z ah m iy z
+2	[JEJUNOSTOMY]	jh eh jh ah n s ey t iy ah m iy
+2	[JEJUNUM]	jh ih jh uw n ah m
+2	[JEJUNUMS]	jh ah jh uw n m ah s
+2	[JELAB]	jh eh l ah b
+2	[JELABS]	jh eh l ah b s
+2	[JELL]	jh eh l
+2	[JELLABA]	jh eh l ah b ah
+2	[JELLABAH]	jh ah l aa b ah
+2	[JELLABAHS]	jh eh l ah b ah s
+2	[JELLABAS]	jh eh l ah b ah z
+2	[JELLED]	jh eh l d
+2	[JELLIED]	jh eh l iy d
+2	[JELLIES]	jh eh l iy z
+2	[JELLIFICATION]	jh eh l ah f ah k ey sh ah n
+2	[JELLIFICATIONS]	jh eh l ah f ah k ey sh ah n z
+2	[JELLIFIED]	jh eh l ah f ay d
+2	[JELLIFIES]	jh eh l ah f ay z
+2	[JELLIFY]	jh eh l ah f ay
+2	[JELLIFYING]	jh eh l ah f ay ih ng
+2	[JELLING]	jh eh l ih ng
+2	[JELLO]	jh eh l ow
+2	[JELLOS]	jh eh l ow z
+2	[JELLS]	jh eh l z
+2	[JELLY]	jh eh l iy
+2	[JELLYBEAN]	jh eh l ih b ey n
+2	[JELLYBEANS]	jh eh l ah b iy n z
+2	[JELLYFISH]	jh eh l iy f ih sh
+2	[JELLYFISHES]	jh eh l ih f ih sh ih z
+2	[JELLYGRAPH]	jh eh l ih r ah g ah n
+2	[JELLYGRAPHED]	jh eh l ah g r ae f t
+2	[JELLYGRAPHING]	jh eh l ah g r ey f ih ng
+2	[JELLYGRAPHS]	jh eh l ah g r ae f s
+2	[JELLYING]	jh eh l ih ih ng
+2	[JELLYLIKE]	jh eh l ah k ah l
+2	[JELLYROLL]	jh eh l y er ah l
+2	[JELLYROLLS]	jh eh l r iy ah l z
+2	[JELUTONG]	jh eh l y uw t
+2	[JELUTONGS]	jh eh l ah t ih ng z
+2	[JEMADAR]	jh eh m ah d aa r
+2	[JEMADARS]	jh eh m ah d aa r z
+2	[JEMBE]	jh eh m b iy
+2	[JEMBES]	jh eh m b z
+2	[JEMIDAR]	jh eh m ah d aa r
+2	[JEMIDARS]	jh eh m ah d aa r z
+2	[JEMIMA]	jh eh m iy m ah
+2	[JEMIMAS]	jh eh m ah m ah s
+2	[JEMMIED]	jh eh m iy d
+2	[JEMMIER]	jh eh m iy er
+2	[JEMMIES]	jh eh m ih z
+2	[JEMMIEST]	jh eh m iy ah s t
+2	[JEMMINESS]	jh eh m ah n ah s
+2	[JEMMINESSES]	jh eh m ah n ah s ah z
+2	[JEMMY]	jh eh m ih
+2	[JEMMYING]	jh eh m iy ih ng
+2	[JENNET]	jh eh n ih t
+2	[JENNETING]	jh eh n ah t ih ng
+2	[JENNETINGS]	jh eh n ah t ih ng z
+2	[JENNETS]	jh eh n ah t s
+2	[JENNIES]	jh eh n iy
+2	[JENNY]	jh eh n iy
+2	[JEOFAIL]	jh eh f ey l
+2	[JEOFAILS]	jh eh f ah l z
+2	[JEON]	jh ow ah n
+2	[JEONS]	jh iy ah n z
+2	[JEOPARD]	jh eh p ah d
+2	[JEOPARDED]	jh ah p aa r d ah d
+2	[JEOPARDER]	jh iy ah p aa r d er
+2	[JEOPARDERS]	jh ah p aa r d er z
+2	[JEOPARDIED]	jh ah p aa r d iy d
+2	[JEOPARDIES]	jh eh p er d iy z
+2	[JEOPARDING]	jh eh p er d ih ng
+2	[JEOPARDISE]	jh iy ah p r ey d ah s
+2	[JEOPARDISED]	jh iy ah p r ey d ah s
+2	[JEOPARDISES]	jh iy ah p r ey d ah s ah z
+2	[JEOPARDISING]	jh iy ah p r ey d ih s ih z
+2	[JEOPARDIZE]	jh eh p er d ay z
+2	[JEOPARDIZED]	jh eh p er d ay z d
+2	[JEOPARDIZES]	jh eh p er d ay z ih z
+2	[JEOPARDIZING]	jh eh p er d ay z ih ng
+2	[JEOPARDOUS]	jh ah p aa r d ah s
+2	[JEOPARDOUSLY]	jh eh p aa r d ah s l iy
+2	[JEOPARDS]	jh iy aa p er d z
+2	[JEOPARDY]	jh eh p er d iy
+2	[JEOPARDYING]	jh iy ah p r ey d ih ng
+2	[JEQUERITIES]	jh eh k y er ah t iy z
+2	[JEQUERITY]	jh ih k y uh r ah t iy
+2	[JEQUIRITIES]	jh ah k w ih r ah t iy z
+2	[JEQUIRITY]	jh ah k w ih r ah t iy
+2	[JERBIL]	jh er b ah l
+2	[JERBILS]	jh er b ah l z
+2	[JERBOA]	jh er b ow ah
+2	[JERBOAS]	jh er b ow ah z
+2	[JEREED]	jh er iy d
+2	[JEREEDS]	jh er iy d z
+2	[JEREMIAD]	jh eh r ah m ay ah d
+2	[JEREMIADS]	jh eh r ih m ay ae d z
+2	[JEREPIGO]	jh er ah p iy g ow
+2	[JEREPIGOS]	jh er eh p ah g ow s
+2	[JERFALCON]	jh er f ah k l aa n
+2	[JERFALCONS]	jh er f ah k l aa n z
+2	[JERID]	jh eh r ah d
+2	[JERIDS]	jh eh r ah d z
+2	[JERK]	jh er k
+2	[JERKED]	jh er k t
+2	[JERKER]	jh er k er
+2	[JERKERS]	jh er k er z
+2	[JERKIER]	jh er k ih ah r
+2	[JERKIES]	jh er k iy z
+2	[JERKIEST]	jh er k ih ih s t
+2	[JERKILY]	jh er k ih l iy
+2	[JERKIN]	jh er k ih n
+2	[JERKINESS]	jh er k ih n ah s
+2	[JERKINESSES]	jh er k ah n ah s ah s
+2	[JERKING]	jh er k ih ng
+2	[JERKINGLY]	jh er k ih ng g l iy
+2	[JERKINGS]	jh er k ih ng z
+2	[JERKINHEAD]	jh er k ih n hh ae d
+2	[JERKINHEADS]	jh er k ih n hh ah d z
+2	[JERKINS]	jh er k ih n z
+2	[JERKS]	jh er k s
+2	[JERKWATER]	jh er k w ao t er
+2	[JERKWATERS]	jh er k w ao t er z
+2	[JERKY]	jh er k iy
+2	[JEROBOAM]	jh eh r ah b ow ah m
+2	[JEROBOAMS]	jh er ow b ah m z
+2	[JERQUE]	jh er k w iy
+2	[JERQUED]	jh er k t
+2	[JERQUER]	jh er k er
+2	[JERQUERS]	jh er k er z
+2	[JERQUES]	jh er k w ah s
+2	[JERQUING]	jh er k w ih ng
+2	[JERQUINGS]	jh er k w ih ng z
+2	[JERREED]	jh er iy d
+2	[JERREEDS]	jh er iy d z
+2	[JERRICAN]	jh eh r ih k ah n
+2	[JERRICANS]	jh eh r ih k ah n z
+2	[JERRID]	jh eh r ah d
+2	[JERRIDS]	jh eh r ah d z
+2	[JERRIES]	jh eh r ih z
+2	[JERRY]	jh eh r iy
+2	[JERRYCAN]	jh eh r iy k ae n
+2	[JERRYCANS]	jh eh r ih k ah n z
+2	[JERRYMANDER]	jh eh r iy ae m n d er
+2	[JERRYMANDERED]	y eh r iy m ae n d er d
+2	[JERRYMANDERING]	jh eh r iy m ae n d er ih ng
+2	[JERRYMANDERS]	jh eh r iy ae m n d er z
+2	[JERSEY]	jh er z iy
+2	[JERSEYED]	jh er z d
+2	[JERSEYS]	jh er z iy z
+2	[JESS]	jh eh s
+2	[JESSAMIES]	jh eh s ah m iy z
+2	[JESSAMINE]	jh eh s ah m ih n
+2	[JESSAMINES]	jh eh s ah m iy n z
+2	[JESSAMY]	jh eh s ah m iy
+2	[JESSANT]	jh eh s ah n t
+2	[JESSE]	jh eh s iy
+2	[JESSED]	jh eh s t
+2	[JESSERANT]	jh eh s er ah n t
+2	[JESSERANTS]	jh eh s er t ah n z
+2	[JESSES]	jh eh s ih z
+2	[JESSIE]	jh eh s iy
+2	[JESSIES]	jh eh s iy z
+2	[JESSING]	jh eh s ih ng
+2	[JEST]	jh eh s t
+2	[JESTBOOK]	jh eh s t b uh k
+2	[JESTBOOKS]	jh eh s t b uh k s
+2	[JESTED]	jh eh s t ih d
+2	[JESTEE]	jh eh s t iy
+2	[JESTEES]	jh eh s t iy z
+2	[JESTER]	jh eh s t er
+2	[JESTERS]	jh eh s t er z
+2	[JESTFUL]	jh eh s t f ah l
+2	[JESTING]	jh eh s t ih ng
+2	[JESTINGLY]	jh eh s t ih ng l ih
+2	[JESTINGS]	jh eh s t ih ng z
+2	[JESTS]	jh eh s t s
+2	[JESUS]	jh iy z ah s
+2	[JET]	jh eh t
+2	[JETBEAD]	jh eh t b iy d
+2	[JETBEADS]	jh eh t b iy d z
+2	[JETE]	zh eh t ey
+2	[JETES]	jh iy t s
+2	[JETFOIL]	jh eh t f ow l
+2	[JETFOILS]	jh eh t f ow l z
+2	[JETLAG]	jh eh t l ae g
+2	[JETLAGS]	jh eh t l ae g z
+2	[JETLIKE]	jh eh t l ay k
+2	[JETLINER]	jh eh t l ay n er
+2	[JETLINERS]	jh eh t l ay n er z
+2	[JETON]	jh eh t ah n
+2	[JETONS]	jh eh t ah n z
+2	[JETPACK]	jh eh t p ae k
+2	[JETPACKS]	jh eh t p ae k s
+2	[JETPORT]	jh eh p t ao r t
+2	[JETPORTS]	jh eh p t ao r t s
+2	[JETS]	jh eh t s
+2	[JETSAM]	jh eh t s ah m
+2	[JETSAMS]	jh eh t s ae m z
+2	[JETSOM]	jh eh t s ah m
+2	[JETSOMS]	jh eh t s ah m z
+2	[JETSON]	jh eh t s ah n
+2	[JETSONS]	jh eh t s ah n z
+2	[JETSTREAM]	jh eh t s t r iy m
+2	[JETSTREAMS]	jh eh t s t r iy m z
+2	[JETTATURA]	jh ah t ey ch er ah
+2	[JETTATURAS]	jh ah t ey ch er ah
+2	[JETTED]	jh eh t ih d
+2	[JETTIED]	jh eh t iy d
+2	[JETTIER]	jh eh t iy er
+2	[JETTIES]	jh eh t ih z
+2	[JETTIEST]	jh eh t iy ah s t
+2	[JETTINESS]	jh eh t iy n ah s
+2	[JETTINESSES]	jh eh t ih n s iy n z
+2	[JETTING]	jh eh t ih ng
+2	[JETTISON]	jh eh t ih s ah n
+2	[JETTISONABLE]	jh eh t ah s ah n ah b ah l
+2	[JETTISONED]	jh eh t ih s ah n d
+2	[JETTISONING]	jh eh t ah s ah n ih ng
+2	[JETTISONS]	jh eh t ih s n z
+2	[JETTON]	jh eh t ah n
+2	[JETTONS]	jh eh t ah n z
+2	[JETTY]	jh eh t iy
+2	[JETTYING]	jh eh t iy ih ng
+2	[JETWAY]	jh eh t w ey
+2	[JETWAYS]	jh eh t w ey z
+2	[JEU]	jh uw
+2	[JEUNE]	jh uw n
+2	[JEUX]	jh uw
+2	[JEWEL]	jh uw ah l
+2	[JEWELED]	jh uw ah l d
+2	[JEWELER]	jh uw ah l er
+2	[JEWELERS]	jh uw ah l er z
+2	[JEWELFISH]	jh uw ah l f ih sh
+2	[JEWELFISHES]	jh uw ah l f ay z ih ng
+2	[JEWELING]	jh uw ah l ih ng
+2	[JEWELLED]	jh uw ah l d
+2	[JEWELLER]	jh uw ah l ah
+2	[JEWELLERIES]	jh uw ah l r iy z
+2	[JEWELLERS]	jh uw ah l er z
+2	[JEWELLERY]	jh uw l r iy
+2	[JEWELLIKE]	jh uw ah l ay k
+2	[JEWELLING]	jh uw ah l ih ng
+2	[JEWELRIES]	jh uw ah l r iy z
+2	[JEWELRY]	jh uw ah l r iy
+2	[JEWELS]	jh uw ah l z
+2	[JEWELWEED]	jh uw l iy w eh l d
+2	[JEWELWEEDS]	jh uw l iy d w eh z
+2	[JEWFISH]	jh uw f ih sh
+2	[JEWFISHES]	jh uw f ih sh ih z
+2	[JEWIE]	jh uw iy
+2	[JEWIES]	jh uw iy z
+2	[JEZAIL]	jh ah z ay l
+2	[JEZAILS]	jh eh z ah l z
+2	[JEZEBEL]	jh eh z ah b eh l
+2	[JEZEBELS]	jh eh z ah b l z
+2	[JHALA]	hh aa l ah
+2	[JHALAS]	hh aa l ah z
+2	[JHATKA]	jh ae t k ah
+2	[JHATKAS]	jh ae t k ah z
+2	[JIAO]	jh y aw
+2	[JIAOS]	jh ay ow s
+2	[JIB]	jh ih b
+2	[JIBB]	jh ih b
+2	[JIBBA]	jh ih b ah
+2	[JIBBAH]	jh ih b ah
+2	[JIBBAHS]	jh ih b ah sh
+2	[JIBBAS]	jh ih b ah z
+2	[JIBBED]	jh ih b d
+2	[JIBBER]	jh ih b ah
+2	[JIBBERED]	jh ih b er d
+2	[JIBBERING]	jh ih b er ih ng
+2	[JIBBERS]	jh ih b er z
+2	[JIBBING]	jh ih b ih ng
+2	[JIBBINGS]	jh ih b ih ng z
+2	[JIBBONS]	jh ih b ah n z
+2	[JIBBOOM]	jh ih b m ah
+2	[JIBBOOMS]	jh ih b m ah s
+2	[JIBBS]	jh ih b z
+2	[JIBE]	jh ay b
+2	[JIBED]	jh ay b d
+2	[JIBER]	jh ay b er
+2	[JIBERS]	jh ay b er z
+2	[JIBES]	jh ay b z
+2	[JIBING]	jh ay b ih ng
+2	[JIBINGLY]	jh ih b ih ng l iy
+2	[JIBS]	jh ih b z
+2	[JICAMA]	hh ih k ah m ah
+2	[JICAMAS]	jh ih k ah m ah s
+2	[JICKAJOG]	jh ih k ah jh ey
+2	[JICKAJOGGED]	jh ih k ah jh ey g d
+2	[JICKAJOGGING]	jh ih k ah jh ow g ih ng
+2	[JICKAJOGGINGS]	jh ih k ah jh ow jh ih ng z
+2	[JICKAJOGS]	jh ih k ah jh aa g z
+2	[JIFF]	jh ih f
+2	[JIFFIES]	jh ih f ih z
+2	[JIFFS]	jh ih f s
+2	[JIFFY]	jh ih f iy
+2	[JIG]	jh ih g
+2	[JIGAJIG]	jh ih g ah jh ih g
+2	[JIGAJIGGED]	jh ih g ah jh ih jh
+2	[JIGAJIGGING]	jh ay g ae jh ih ng
+2	[JIGAJIGS]	jh ih g ah jh ih z
+2	[JIGAJOG]	jh ih g ah jh
+2	[JIGAJOGGED]	jh ih g ah jh ow jh
+2	[JIGAJOGGING]	jh iy g aa jh ih g ih ng
+2	[JIGAJOGS]	jh ih g ah jh ih z
+2	[JIGAMAREE]	jh iy ah g m eh r iy
+2	[JIGAMAREES]	jh iy ah g ae m ah s er
+2	[JIGGED]	jh ih g d
+2	[JIGGER]	jh ih g er
+2	[JIGGERED]	jh ih g ah d
+2	[JIGGERING]	jh ih g er ih ng
+2	[JIGGERMAST]	jh ih g er m ah s t
+2	[JIGGERMASTS]	jh ih g er m ae s t s
+2	[JIGGERS]	jh ih g ah z
+2	[JIGGIER]	jh ih g iy er
+2	[JIGGIEST]	jh ih g iy ah s t
+2	[JIGGING]	jh ih g ih ng
+2	[JIGGINGS]	jh ih g ih ng z
+2	[JIGGISH]	jh ih g ih sh
+2	[JIGGLE]	jh ih g ah l
+2	[JIGGLED]	jh ih g l d
+2	[JIGGLES]	jh ih g l z
+2	[JIGGLIER]	jh ih g l iy er
+2	[JIGGLIEST]	jh ih g l iy ah s t
+2	[JIGGLING]	jh ih g ah l ih ng
+2	[JIGGLY]	jh ih g ah l iy
+2	[JIGGUMBOB]	jh ih g m ah b
+2	[JIGGUMBOBS]	jh ih g m ah b z
+2	[JIGGY]	jh ih g iy
+2	[JIGJIG]	jh ih g jh ih p
+2	[JIGJIGS]	jh ih g jh ih s
+2	[JIGLIKE]	jh ih g l ih k
+2	[JIGOT]	jh ih g ah t
+2	[JIGOTS]	jh ih g ah t s
+2	[JIGS]	jh ih g z
+2	[JIGSAW]	jh ih g s ao
+2	[JIGSAWED]	jh ih g z w ae d
+2	[JIGSAWING]	jh ih g ah s w aa zh
+2	[JIGSAWN]	jh ih g z ah n
+2	[JIGSAWS]	jh ih g s ao z
+2	[JIHAD]	jh iy hh ae d
+2	[JIHADEEN]	jh iy hh ey d iy ah n
+2	[JIHADI]	jh iy hh aa d iy
+2	[JIHADIS]	jh hh y aa d ah s
+2	[JIHADISM]	jh ih hh ae d ih z ah m
+2	[JIHADISMS]	jh iy hh ah d ih z ah m z
+2	[JIHADIST]	jh iy hh aa d ih s t
+2	[JIHADISTS]	jh iy hh aa d ih s t s
+2	[JIHADS]	jh ih hh aa d z
+2	[JILBAB]	jh ih l b ae b
+2	[JILBABS]	jh ih l b ae s
+2	[JILEBI]	jh iy l iy b iy
+2	[JILEBIS]	jh iy l iy b ih s
+2	[JILGIE]	jh ih l jh iy
+2	[JILGIES]	jh ih l jh iy z
+2	[JILL]	jh ih l
+2	[JILLAROO]	jh ih l er uw
+2	[JILLAROOS]	jh ih l aa r uw z
+2	[JILLET]	jh ih l ih t
+2	[JILLETS]	jh ih l ah t s
+2	[JILLFLIRT]	jh ih l f r ih t
+2	[JILLFLIRTS]	jh ih l f l er t s
+2	[JILLION]	jh ih l y ah n
+2	[JILLIONS]	jh ih l y ah n z
+2	[JILLIONTH]	jh ih l y ah n th
+2	[JILLS]	jh ih l z
+2	[JILT]	jh ih l t
+2	[JILTED]	jh ih l t ih d
+2	[JILTER]	jh ih l t er
+2	[JILTERS]	jh ih l t er z
+2	[JILTING]	jh ih l t ih ng
+2	[JILTS]	jh ih l t s
+2	[JIMCRACK]	jh ih m k aa r k
+2	[JIMCRACKS]	jh ih m k ae k s
+2	[JIMINY]	jh ih m ah n iy
+2	[JIMJAM]	jh ih m jh ah m
+2	[JIMJAMS]	jh ih m jh ah z
+2	[JIMMIE]	jh ih m iy
+2	[JIMMIED]	jh ih m iy d
+2	[JIMMIES]	jh ih m ih z
+2	[JIMMINY]	jh ih m ih n iy
+2	[JIMMY]	jh ih m iy
+2	[JIMMYING]	jh ih m iy ih ng
+2	[JIMP]	jh ih m p
+2	[JIMPER]	jh ih p m er
+2	[JIMPEST]	jh ih m p ih s t
+2	[JIMPIER]	jh ih m p iy er
+2	[JIMPIEST]	jh ih m p iy ah s t
+2	[JIMPLY]	jh ih m p l iy
+2	[JIMPNESS]	jh ih m p n ah s
+2	[JIMPNESSES]	jh ih m p n ah s ah z
+2	[JIMPSON]	jh ih m p s ah n
+2	[JIMPY]	jh ih m p iy
+2	[JIMSON]	jh ih m s ah n
+2	[JIMSONS]	jh ih m s ah n
+2	[JIMSONWEED]	jh ih m z w ah n d
+2	[JIMSONWEEDS]	jh ih m ah s n oy d z
+2	[JIN]	jh ih n
+2	[JINGAL]	jh ih n g ao l
+2	[JINGALL]	jh ih ng g ah l
+2	[JINGALLS]	jh ih ng g ah l z
+2	[JINGALS]	jh ih ng ah l z
+2	[JINGBANG]	jh ih ng b ae ng
+2	[JINGBANGS]	jh ih ng b ae ng z
+2	[JINGKO]	jh ih ng k ow
+2	[JINGKOES]	jh ih ng k ow jh
+2	[JINGLE]	jh ih ng g ah l
+2	[JINGLED]	jh ih ng g l d
+2	[JINGLER]	jh ih ng g ah l er
+2	[JINGLERS]	jh ih ng g ah l er z
+2	[JINGLES]	jh ih ng g ah l z
+2	[JINGLET]	jh ih ng g l ih t
+2	[JINGLETS]	jh ih ng g ah l t s
+2	[JINGLIER]	jh ih ng g l iy er
+2	[JINGLIEST]	jh ih ng g l iy ah s t
+2	[JINGLING]	jh ih ng g l ih ng
+2	[JINGLY]	jh ih ng g l iy
+2	[JINGO]	jh ih ng g ow
+2	[JINGOES]	jh ih ng g ow z
+2	[JINGOISH]	jh ih ng g ow ih sh
+2	[JINGOISM]	jh ih ng g ow ih z ah m
+2	[JINGOISMS]	jh ih ng g w ih z ah m z
+2	[JINGOIST]	jh ih ng g ow ih s t
+2	[JINGOISTIC]	jh ih ng g ow ih s t ih k
+2	[JINGOISTICALLY]	jh ih ng g ow ih s t ih k l iy
+2	[JINGOISTS]	jh ih ng g ow ih s t s
+2	[JINJILI]	jh ih n jh iy l iy
+2	[JINJILIS]	jh ih n jh ah l ah s
+2	[JINK]	jh ih ng k
+2	[JINKED]	jh ih ng k t
+2	[JINKER]	jh ih ng k ah
+2	[JINKERED]	jh ih ng k er d
+2	[JINKERING]	jh ih ng k er ih ng
+2	[JINKERS]	jh ih ng k er z
+2	[JINKING]	jh ih ng k ih ng
+2	[JINKS]	jh ih ng k s
+2	[JINN]	jh ih n
+2	[JINNE]	jh ih n
+2	[JINNEE]	jh ih n iy
+2	[JINNI]	jh ih n iy
+2	[JINNIS]	jh ih n ih s
+2	[JINNS]	jh ih n z
+2	[JINRICKSHA]	jh ih n r ih k sh ah
+2	[JINRICKSHAS]	jh ih n r ih k s ah z
+2	[JINRICKSHAW]	jh ih n r ih k sh ao
+2	[JINRICKSHAWS]	jh ih n r ih k sh ao r z
+2	[JINRIKISHA]	jh ih n r ih k iy zh ah n
+2	[JINRIKISHAS]	jh ih n r ih k iy g ah n s
+2	[JINRIKSHA]	jh ih n r ih k sh ah
+2	[JINRIKSHAS]	jh ih n r ih k ah s
+2	[JINS]	jh ih n z
+2	[JINX]	jh ih ng k s
+2	[JINXED]	jh ih ng k s t
+2	[JINXES]	jh ih ng k s ih z
+2	[JINXING]	jh ih ng k ih s
+2	[JIPIJAPA]	hh iy p iy hh aa p ah
+2	[JIPIJAPAS]	jh iy p iy d iy p ah z
+2	[JIPYAPA]	jh iy p iy aa p ah
+2	[JIPYAPAS]	jh iy p ay ah p ah s
+2	[JIRBLE]	y er b ah l
+2	[JIRBLED]	jh er b ah l d
+2	[JIRBLES]	jh er b ah l z
+2	[JIRBLING]	jh er b ah l ih ng
+2	[JIRD]	jh er d
+2	[JIRDS]	jh er d z
+2	[JIRGA]	jh er g ah
+2	[JIRGAS]	jh er g ah s
+2	[JIRKINET]	jh er k ah n iy t
+2	[JIRKINETS]	jh er k ah n iy t s
+2	[JIRRE]	zh ao r
+2	[JISM]	jh ih z ah m
+2	[JISMS]	jh ih z ah m z
+2	[JISSOM]	jh ih s ah m
+2	[JISSOMS]	jh ih s ah m z
+2	[JITNEY]	jh ih t n iy
+2	[JITNEYS]	jh ih t n ih z
+2	[JITTER]	jh ih t ah
+2	[JITTERBUG]	jh ih t er b ah g
+2	[JITTERBUGGED]	jh ih t er b ah g d
+2	[JITTERBUGGING]	jh ih t er b ah g ih ng
+2	[JITTERBUGS]	jh ih t ah b ah g z
+2	[JITTERED]	jh ih t ah d
+2	[JITTERIER]	jh ih t er iy er
+2	[JITTERIEST]	jh ih t er iy ah s t
+2	[JITTERINESS]	jh ih t er ay n z
+2	[JITTERINESSES]	jh ih t er ah n s ah n z
+2	[JITTERING]	jh ih t ah ih ng
+2	[JITTERS]	jh ih t er z
+2	[JITTERY]	jh ih t er iy
+2	[JIUJITSU]	jh uw jh ih t s uw ah
+2	[JIUJITSUS]	jh uw jh ih t s ah t s
+2	[JIUJUTSU]	jh uw jh uw t s uw
+2	[JIUJUTSUS]	jh uw jh uw t s ah s
+2	[JIVE]	jh ay v
+2	[JIVEASS]	jh iy v iy ah s
+2	[JIVEASSES]	jh iy v ey s iy z
+2	[JIVED]	jh ay v d
+2	[JIVER]	jh ay v er
+2	[JIVERS]	jh ay v er z
+2	[JIVES]	jh ay v z
+2	[JIVEST]	jh ay v ah s t
+2	[JIVEY]	jh uw v iy
+2	[JIVIER]	jh y uw v iy er
+2	[JIVIEST]	jh ih v iy ah s t
+2	[JIVING]	jh ay v ih ng
+2	[JIVY]	jh uw v iy
+2	[JIZ]	jh ih z
+2	[JIZZ]	jh ih z
+2	[JIZZES]	jh ih z ih z
+2	[JNANA]	jh ah n aa n ah
+2	[JNANAS]	n ae n ah z
+2	[JO]	jh ow
+2	[JOANNA]	jh ow ae n ah
+2	[JOANNAS]	jh ow ae n ah z
+2	[JOANNES]	jh ow n aa n z
+2	[JOANNESES]	jh ow ah n s iy z
+2	[JOB]	jh aa b
+2	[JOBATION]	jh ow b ey sh ah n
+2	[JOBATIONS]	jh ow b ey sh ah n z
+2	[JOBBED]	jh ao b d
+2	[JOBBER]	jh aa b er
+2	[JOBBERIES]	jh aa b r iy er z
+2	[JOBBERS]	jh aa b er z
+2	[JOBBERY]	jh ao b ah r ih
+2	[JOBBIE]	jh ao b iy
+2	[JOBBIES]	jh aa b iy z
+2	[JOBBING]	jh aa b ih ng
+2	[JOBBINGS]	jh aa b ih ng z
+2	[JOBCENTRE]	jh aa sh n eh t r ah
+2	[JOBCENTRES]	jh aa b s eh n t r ah s
+2	[JOBE]	jh ow b
+2	[JOBED]	jh ow b d
+2	[JOBERNOWL]	jh aa b er n ow l
+2	[JOBERNOWLS]	jh aa b er n ow l z
+2	[JOBES]	jh ow b z
+2	[JOBHOLDER]	jh ow b hh ow l d er
+2	[JOBHOLDERS]	jh ow b hh ow l d er z
+2	[JOBING]	jh ow b ih ng
+2	[JOBLESS]	jh aa b l ah s
+2	[JOBLESSNESS]	jh aa b l ah s n ah s
+2	[JOBLESSNESSES]	jh aa b l ah s n ah s
+2	[JOBNAME]	jh aa b n ey m
+2	[JOBNAMES]	jh aa b n ey m z
+2	[JOBS]	jh aa b z
+2	[JOBSEEKER]	jh aa b s iy k eh r
+2	[JOBSEEKERS]	jh aa b s iy k er z
+2	[JOBSHARE]	jh aa b sh aa r
+2	[JOBSHARES]	jh aa b sh aa r z
+2	[JOBSWORTH]	jh aa b z w er th
+2	[JOBSWORTHS]	jh aa b w er s t ao r f
+2	[JOCK]	jh aa k
+2	[JOCKDOM]	jh aa k d ah m
+2	[JOCKDOMS]	jh aa k d ah m z
+2	[JOCKETTE]	hh ah k eh t
+2	[JOCKETTES]	jh aa k ih t s
+2	[JOCKEY]	jh aa k iy
+2	[JOCKEYED]	jh ao k ih d
+2	[JOCKEYING]	jh aa k iy ih ng
+2	[JOCKEYISH]	jh aa k iy ih sh
+2	[JOCKEYISM]	jh aa k iy ah z ih z ah m
+2	[JOCKEYISMS]	jh aa k iy z ih z ah m
+2	[JOCKEYS]	jh aa k iy z
+2	[JOCKEYSHIP]	jh aa k iy sh ih p
+2	[JOCKEYSHIPS]	jh aa k iy sh ih p s
+2	[JOCKIER]	jh aa k y er
+2	[JOCKIEST]	jh aa k iy ah s t
+2	[JOCKISH]	jh aa k ih sh
+2	[JOCKNEY]	jh aa k n iy
+2	[JOCKNEYS]	jh aa k n iy z
+2	[JOCKO]	jh aa k ow
+2	[JOCKOS]	jh aa k ow z
+2	[JOCKS]	jh aa k s
+2	[JOCKSTRAP]	jh aa k s t r ae p
+2	[JOCKSTRAPS]	jh aa k s t r ae p s
+2	[JOCKTELEG]	jh aa k t ah l
+2	[JOCKTELEGS]	jh aa k t ah l z
+2	[JOCKY]	jh aa k iy
+2	[JOCO]	jh ow k ow
+2	[JOCOS]	jh ow k ow s
+2	[JOCOSE]	jh ao k ow z
+2	[JOCOSELY]	jh ow k ow s l ih
+2	[JOCOSENESS]	jh ow k ow s n ah s
+2	[JOCOSENESSES]	jh ow k ah s iy n ah s ah z
+2	[JOCOSER]	jh ow k ao s er
+2	[JOCOSERIOUS]	jh ow k ow s ih ah r iy ah s
+2	[JOCOSEST]	jh ow k ah s eh s t
+2	[JOCOSITIES]	jh ow k ah s ih t iy ah s
+2	[JOCOSITY]	jh ow k ao s ih t ih
+2	[JOCULAR]	jh aa k y ah l er
+2	[JOCULARITIES]	jh ao k y uh l ae r ih t ih z
+2	[JOCULARITY]	jh aa k y ah l eh r ih t iy
+2	[JOCULARLY]	jh aa k y uh l ah l iy
+2	[JOCULATOR]	jh aa k y ah l ey t er
+2	[JOCULATORS]	jh aa k y ah l ey t er z
+2	[JOCUND]	jh aa k ah n d
+2	[JOCUNDER]	jh aa k ah n d er
+2	[JOCUNDEST]	jh aa k ah n d ah s t
+2	[JOCUNDITIES]	jh ow k ah n d ih t ih z
+2	[JOCUNDITY]	jh ow k ah n d ih t ih
+2	[JOCUNDLY]	jh aa k ah n d l iy
+2	[JOCUNDNESS]	jh ah k eh n d ah n s ih z
+2	[JOCUNDNESSES]	jh aa k ah n d ah n s ah s
+2	[JODEL]	jh ow d eh l
+2	[JODELLED]	jh ow d eh l d
+2	[JODELLING]	jh ow d eh l ih ng
+2	[JODELS]	jh ow d ah l z
+2	[JODHPUR]	jh ao d p er
+2	[JODHPURS]	jh aa d p ah z
+2	[JOE]	jh ow
+2	[JOES]	jh ow z
+2	[JOEY]	jh ow iy
+2	[JOEYS]	jh oy
+2	[JOG]	jh aa g
+2	[JOGGED]	jh aa g d
+2	[JOGGER]	jh aa g er
+2	[JOGGERS]	jh aa g er z
+2	[JOGGIES]	jh aa g iy z
+2	[JOGGING]	jh aa g ih ng
+2	[JOGGINGS]	jh aa g ih ng z
+2	[JOGGLE]	jh aa g ah l
+2	[JOGGLED]	jh ao g l d
+2	[JOGGLER]	jh aa g l er
+2	[JOGGLERS]	jh aa g l er z
+2	[JOGGLES]	jh ao g l z
+2	[JOGGLING]	jh ao g l ih ng
+2	[JOGPANTS]	jh aa g p ah n t s
+2	[JOGS]	jh aa g z
+2	[JOGTROT]	jh aa g r t aa t
+2	[JOGTROTS]	jh aa g r t aa t s
+2	[JOGTROTTED]	jh aa g r t ah t ah d
+2	[JOGTROTTING]	jh aa g r t ey t ih ng
+2	[JOHANNES]	jh ow hh ae n ah s
+2	[JOHANNESES]	jh ow hh ae n iy ah s ah z
+2	[JOHN]	jh aa n
+2	[JOHNBOAT]	jh aa n b ow t
+2	[JOHNBOATS]	jh aa n b ow t s
+2	[JOHNNIE]	jh aa n iy
+2	[JOHNNIES]	jh aa n iy z
+2	[JOHNNY]	jh aa n iy
+2	[JOHNNYCAKE]	jh aa n iy k ey k
+2	[JOHNNYCAKES]	jh aa n sh ah k ah s
+2	[JOHNS]	jh aa n z
+2	[JOHNSON]	jh aa n s ah n
+2	[JOHNSONGRASS]	jh aa n s ah g r aa n s ih z
+2	[JOHNSONGRASSES]	jh aa n s ah g r ae n s ih z
+2	[JOHNSONS]	jh aa n s ah n z
+2	[JOIN]	jh oy n
+2	[JOINABLE]	jh oy n ah b ah l
+2	[JOINDER]	jh oy n d ah
+2	[JOINDERS]	jh oy n d er z
+2	[JOINED]	jh oy n d
+2	[JOINER]	jh oy n er
+2	[JOINERIES]	jh oy n r iy z
+2	[JOINERS]	jh oy n ah z
+2	[JOINERY]	jh oy n er iy
+2	[JOINING]	jh oy n ih ng
+2	[JOININGS]	jh oy n ih ng z
+2	[JOINS]	jh oy n z
+2	[JOINT]	jh oy n t
+2	[JOINTED]	jh oy n t ah d
+2	[JOINTEDLY]	jh oy n t ih d l iy
+2	[JOINTEDNESS]	jh oy n t ih d n ah s
+2	[JOINTEDNESSES]	jh oy n t ih d n ah s t s
+2	[JOINTER]	jh oy n t er
+2	[JOINTERS]	jh oy n t er z
+2	[JOINTING]	jh oy n t ih ng
+2	[JOINTINGS]	jh oy n t ih ng z
+2	[JOINTLESS]	jh oy n t l ah s
+2	[JOINTLY]	jh oy n t l iy
+2	[JOINTNESS]	jh oy n t n ah s
+2	[JOINTNESSES]	jh oy n t n ah s n ah s
+2	[JOINTRESS]	jh oy n t r ih s
+2	[JOINTRESSES]	jh oy n t r ah s ah z
+2	[JOINTS]	jh oy n t s
+2	[JOINTURE]	jh oy n ch ah
+2	[JOINTURED]	jh oy n t r uh d
+2	[JOINTURES]	jh oy n ch ah z
+2	[JOINTURESS]	jh oy n t er sh ih z
+2	[JOINTURESSES]	jh oy n t r ah s ih z
+2	[JOINTURING]	jh oy n t r ay ih ng
+2	[JOINTWEED]	jh oy n t w eh d
+2	[JOINTWEEDS]	jh oy n t w eh d z
+2	[JOINTWORM]	w oy n t w er m
+2	[JOINTWORMS]	jh oy n t w er m z
+2	[JOIST]	jh oy s t
+2	[JOISTED]	jh oy s t ah d
+2	[JOISTING]	jh oy s t ih ng
+2	[JOISTS]	jh oy s t s
+2	[JOJOBA]	hh ow hh ow b ah
+2	[JOJOBAS]	jh ow hh ow b ah
+2	[JOKE]	jh ow k
+2	[JOKED]	jh ow k t
+2	[JOKER]	jh ow k er
+2	[JOKERS]	jh ow k er z
+2	[JOKES]	jh ow k s
+2	[JOKESMITH]	jh ow k ih s m ih th
+2	[JOKESMITHS]	jh ow k ih s m ih th s
+2	[JOKESOME]	jh ow k s ah m
+2	[JOKESTER]	jh ow k s t er
+2	[JOKESTERS]	jh ow k s t er z
+2	[JOKEY]	jh ow k iy
+2	[JOKIER]	jh ow k iy er
+2	[JOKIEST]	jh ow k iy ah s t
+2	[JOKILY]	jh ow k ih l iy
+2	[JOKINESS]	jh aa k ah n ih s
+2	[JOKINESSES]	jh ow k ih n s iy z
+2	[JOKING]	jh ow k ih ng
+2	[JOKINGLY]	jh ow k ih ng l iy
+2	[JOKINGS]	jh ow k ih ng z
+2	[JOKOL]	jh ow k ah l
+2	[JOKY]	jh ow k iy
+2	[JOL]	jh ow l
+2	[JOLE]	jh ow l
+2	[JOLED]	jh ow l d
+2	[JOLES]	jh ow l z
+2	[JOLING]	jh ow l ih ng
+2	[JOLIOTIUM]	jh ow l iy ah t iy m iy
+2	[JOLIOTIUMS]	jh ow l iy ah t iy ah m z
+2	[JOLL]	jh ow l
+2	[JOLLED]	jh aa l d
+2	[JOLLER]	jh aa l er
+2	[JOLLERS]	jh aa l er z
+2	[JOLLEY]	jh aa l iy
+2	[JOLLEYER]	jh aa l iy er
+2	[JOLLEYERS]	jh aa r iy l z
+2	[JOLLEYING]	jh aa r iy ih ng
+2	[JOLLEYINGS]	jh aa r ih jh ih z
+2	[JOLLEYS]	jh aa l iy z
+2	[JOLLIED]	jh ao l ih d
+2	[JOLLIER]	jh aa l iy er
+2	[JOLLIERS]	jh aa l y er z
+2	[JOLLIES]	jh aa l iy z
+2	[JOLLIEST]	jh aa l iy ah s t
+2	[JOLLIFICATION]	jh ao l ih f ih k ey sh n
+2	[JOLLIFICATIONS]	jh ao l ih f ih k ey sh n z
+2	[JOLLIFIED]	jh aa l ah f ay d
+2	[JOLLIFIES]	jh aa l ah f ay z
+2	[JOLLIFY]	jh aa l ah f ay
+2	[JOLLIFYING]	jh aa l ah f ay ih ng
+2	[JOLLILY]	jh aa l iy l iy
+2	[JOLLIMENT]	jh aa l ih m ah n t
+2	[JOLLIMENTS]	jh aa l ah m ah n t s
+2	[JOLLINESS]	jh aa l ih n ah n z
+2	[JOLLINESSES]	jh aa l ih n ah s ah z
+2	[JOLLING]	jh aa l ih ng
+2	[JOLLITIES]	jh ao l ih t ih z
+2	[JOLLITY]	jh aa l ih t iy
+2	[JOLLOF]	jh aa l ow f
+2	[JOLLOFS]	jh aa l ao f s
+2	[JOLLOP]	jh aa l ah p
+2	[JOLLOPS]	jh aa l ah p s
+2	[JOLLS]	jh aa l z
+2	[JOLLY]	jh aa l iy
+2	[JOLLYBOAT]	jh ao l ih b ow t
+2	[JOLLYBOATS]	jh ao l ih b ow t s
+2	[JOLLYER]	jh aa l y er
+2	[JOLLYERS]	jh aa l y er z
+2	[JOLLYHEAD]	jh aa l iy hh eh d
+2	[JOLLYHEADS]	jh aa l iy hh eh d z
+2	[JOLLYING]	jh aa l iy ih ng
+2	[JOLLYINGS]	jh aa l iy ih ng z
+2	[JOLS]	jh ow l z
+2	[JOLT]	jh ow l t
+2	[JOLTED]	jh ow l t ih d
+2	[JOLTER]	jh aa l t ah
+2	[JOLTERHEAD]	jh ow l t er hh eh d
+2	[JOLTERHEADS]	jh ow l t er hh eh d z
+2	[JOLTERS]	jh ow l t er z
+2	[JOLTHEAD]	jh ow l t hh eh d
+2	[JOLTHEADS]	jh ow l t hh eh d z
+2	[JOLTIER]	jh ow l t ih ah r
+2	[JOLTIEST]	jh ow l t ih ih s t
+2	[JOLTILY]	jh ow l t ah l iy
+2	[JOLTING]	jh ow l t ih ng
+2	[JOLTINGLY]	jh ow l t ih ng l iy
+2	[JOLTINGS]	jh ow l t ih ng z
+2	[JOLTS]	jh ow l t s
+2	[JOLTY]	jh aa l t iy
+2	[JOMO]	jh ow m ow
+2	[JOMON]	jh ow m ah n
+2	[JOMONS]	jh ow m ah n z
+2	[JOMOS]	jh ow m ow z
+2	[JONCANOE]	jh aa n k ah n ow
+2	[JONCANOES]	jh aa n k ah n ow z
+2	[JONES]	jh ow n z
+2	[JONESED]	jh aa n ah s t
+2	[JONESES]	jh ow n z ih z
+2	[JONESING]	jh ow n z ih ng
+2	[JONG]	jh ao ng
+2	[JONGLEUR]	jh aa ng g l er
+2	[JONGLEURS]	jh aa ng g l er z
+2	[JONGS]	jh aa ng z
+2	[JONNOCK]	jh aa n ah k
+2	[JONNYCAKE]	jh aa n ih k ey k
+2	[JONNYCAKES]	jh aa n ih k ah s
+2	[JONQUIL]	jh aa ng k w ah l
+2	[JONQUILS]	jh aa ng k w ah l z
+2	[JONTIES]	jh aa n t iy z
+2	[JONTY]	jh aa n t iy
+2	[JOOK]	jh uw k
+2	[JOOKED]	jh uw k eh d
+2	[JOOKERIES]	jh uh k er iy z
+2	[JOOKERY]	jh uw k er iy
+2	[JOOKING]	jh uw k ih ng
+2	[JOOKS]	jh uh k s
+2	[JOR]	jh ao r
+2	[JORAM]	jh ao r ah m
+2	[JORAMS]	jh ao r ah m z
+2	[JORDAN]	jh ao r d ah n
+2	[JORDANS]	jh ao r d ah n z
+2	[JORDELOO]	jh ao r d l ow
+2	[JORDELOOS]	jh ao r d l ow
+2	[JORS]	jh ao r z
+2	[JORUM]	jh ao r ah m
+2	[JORUMS]	jh ao r ah m z
+2	[JOSEPH]	jh ow s ah f
+2	[JOSEPHINITE]	jh ow s ah f ih n ih t iy
+2	[JOSEPHINITES]	jh ow s ah f ih n ih t s
+2	[JOSEPHS]	jh ow s ih f s
+2	[JOSH]	jh aa sh
+2	[JOSHED]	jh aa sh ih t
+2	[JOSHER]	hh aa sh er
+2	[JOSHERS]	jh aa sh er z
+2	[JOSHES]	jh aa sh ih z
+2	[JOSHING]	jh aa sh ih ng
+2	[JOSHINGLY]	jh aa sh ih ng l iy
+2	[JOSHINGS]	jh aa sh ih ng z
+2	[JOSKIN]	jh aa s k ih n
+2	[JOSKINS]	jh aa s k ih n z
+2	[JOSS]	jh ao s
+2	[JOSSER]	jh aa s ah
+2	[JOSSERS]	jh ow s er z
+2	[JOSSES]	jh ao s ih z
+2	[JOSTLE]	jh aa s ah l
+2	[JOSTLED]	jh aa s ah l d
+2	[JOSTLEMENT]	jh aa s ah l m ah n t
+2	[JOSTLEMENTS]	jh aa s ah l m ah n t s
+2	[JOSTLER]	jh aa s ah l er
+2	[JOSTLERS]	jh aa s ah l er z
+2	[JOSTLES]	jh ao s l z
+2	[JOSTLING]	jh aa s ah l ih ng
+2	[JOSTLINGS]	jh aa s ah l ih ng z
+2	[JOT]	jh aa t
+2	[JOTA]	hh ow t ah
+2	[JOTAS]	hh ow t ah z
+2	[JOTS]	jh ao t s
+2	[JOTTED]	jh aa t ih d
+2	[JOTTER]	jh ao t ah r
+2	[JOTTERS]	jh ao t ah z
+2	[JOTTIER]	jh aa t iy er
+2	[JOTTIEST]	jh aa t iy ah s t
+2	[JOTTING]	jh ao t ih ng
+2	[JOTTINGS]	jh ao t ih ng s
+2	[JOTTY]	jh aa t iy
+2	[JOTUN]	y ow t uh n
+2	[JOTUNN]	jh ah t ah n
+2	[JOTUNNS]	jh ah t ah n z
+2	[JOTUNS]	jh aa t ah n z
+2	[JOUAL]	zh uw ae l
+2	[JOUALS]	jh uw ah l z
+2	[JOUGS]	jh uw g z
+2	[JOUISANCE]	jh uw s ah n s
+2	[JOUISANCES]	jh uw z ah n s ah z
+2	[JOUK]	jh aw k
+2	[JOUKED]	jh uw k t
+2	[JOUKERIES]	jh uw k er iy z
+2	[JOUKERY]	jh uw k er iy
+2	[JOUKING]	jh uw k ih ng
+2	[JOUKS]	jh aw k s
+2	[JOULE]	jh uw l
+2	[JOULED]	jh uw l d
+2	[JOULES]	jh uw l z
+2	[JOULING]	jh uw l ih ng
+2	[JOUNCE]	jh aw n s
+2	[JOUNCED]	jh aw n s t
+2	[JOUNCES]	jh aw n s ih z
+2	[JOUNCIER]	jh aw n s iy er
+2	[JOUNCIEST]	jh aw n s iy ah s t
+2	[JOUNCING]	jh aw n s ih ng
+2	[JOUNCINGS]	jh aw n s ih ng z
+2	[JOUNCY]	jh aw n s iy
+2	[JOUR]	jh uw r
+2	[JOURNAL]	jh er n ah l
+2	[JOURNALED]	jh er n ah l d
+2	[JOURNALESE]	jh er n ah l iy z
+2	[JOURNALESES]	jh er n ah l ah s ah z
+2	[JOURNALING]	jh er n ah l ih ng
+2	[JOURNALINGS]	jh er n ah l ih ng z
+2	[JOURNALISATION]	jh er n ah l ah s ey sh ah n
+2	[JOURNALISATIONS]	jh er n ah l ah s ay ah n s iy z
+2	[JOURNALISE]	jh er n ah l ay z
+2	[JOURNALISED]	jh er n ah l ah s t
+2	[JOURNALISER]	jh er n ah l ah s
+2	[JOURNALISERS]	jh er n ah l ah s n er z
+2	[JOURNALISES]	jh er n ah l ah s ih z
+2	[JOURNALISING]	jh er n ah l ay z ih ng
+2	[JOURNALISM]	jh er n ah l ih z ah m
+2	[JOURNALISMS]	jh er n ah l ih z ah m z
+2	[JOURNALIST]	jh er n ah l ah s t
+2	[JOURNALISTIC]	jh er n ah l ih s t ih k
+2	[JOURNALISTS]	jh er n ah l ah s t s
+2	[JOURNALIZATION]	jh er n ah l ah z ey sh ah n
+2	[JOURNALIZATIONS]	jh er n ah l ey sh ah n z
+2	[JOURNALIZE]	jh er n l ay z
+2	[JOURNALIZED]	jh er n ah l ay z d
+2	[JOURNALIZER]	jh er n ah l ay z er
+2	[JOURNALIZERS]	jh er n ah l ay z er z
+2	[JOURNALIZES]	jh er n ah l ay z ih z
+2	[JOURNALIZING]	jh er n ah l ay z ih ng
+2	[JOURNALLED]	jh er n ah l d
+2	[JOURNALLING]	jh er n ah l ih ng
+2	[JOURNALLINGS]	jh er n ah l ih ng z
+2	[JOURNALS]	jh er n ah l z
+2	[JOURNEY]	jh er n iy
+2	[JOURNEYED]	jh er n iy d
+2	[JOURNEYER]	jh er n iy er
+2	[JOURNEYERS]	jh er n iy er z
+2	[JOURNEYING]	jh er n iy ih ng
+2	[JOURNEYMAN]	jh er n iy m ae n
+2	[JOURNEYMEN]	jh er n ih m ah n
+2	[JOURNEYS]	jh er n iy z
+2	[JOURNEYWORK]	jh er n iy w er k
+2	[JOURNEYWORKS]	jh er n w er k iy z
+2	[JOURNO]	jh er n ow
+2	[JOURNOS]	jh er n ow z
+2	[JOURS]	jh er z
+2	[JOUSEI]	jh aw s iy
+2	[JOUSEIS]	jh uw s iy z
+2	[JOUST]	jh aw s t
+2	[JOUSTED]	jh aw s t ih d
+2	[JOUSTER]	jh aw s t er
+2	[JOUSTERS]	jh aw s t er z
+2	[JOUSTING]	jh aw s t ih ng
+2	[JOUSTINGS]	jh aw s t ih ng z
+2	[JOUSTS]	jh aw s t s
+2	[JOUYSAUNCE]	jh uw s ah s ah n
+2	[JOUYSAUNCES]	jh oy z ah n s ah z
+2	[JOVIAL]	jh ow v iy ah l
+2	[JOVIALITIES]	jh ow v ih ae l ih t ih z
+2	[JOVIALITY]	jh ow v iy ae l ih t iy
+2	[JOVIALLY]	jh ow v ih ah l iy
+2	[JOVIALNESS]	jh ow v iy ah l ah n s
+2	[JOVIALNESSES]	jh ow v iy ah l uw n s ah s
+2	[JOVIALTIES]	jh uw v iy ah t l iy z
+2	[JOVIALTY]	jh ow v iy ah l t iy
+2	[JOVYSAUNCE]	jh ow v ah s w aa n s
+2	[JOVYSAUNCES]	jh ow v ah s w aa n s ih z
+2	[JOW]	jh ow
+2	[JOWAR]	jh ow er
+2	[JOWARI]	jh ow w eh r iy
+2	[JOWARIS]	jh ow w eh r ih s
+2	[JOWARS]	jh ow er z
+2	[JOWED]	jh aw d
+2	[JOWING]	jh aw ih ng
+2	[JOWL]	jh aw l
+2	[JOWLED]	jh aw l d
+2	[JOWLER]	jh ow l er
+2	[JOWLERS]	jh ow l er z
+2	[JOWLIER]	jh aw l ih ah r
+2	[JOWLIEST]	jh aw l ih ih s t
+2	[JOWLINESS]	jh aw l ay n z
+2	[JOWLINESSES]	jh ow l iy n s ah n z
+2	[JOWLING]	jh aw l ih ng
+2	[JOWLS]	jh aw l z
+2	[JOWLY]	jh aw l iy
+2	[JOWS]	jh aw z
+2	[JOY]	jh oy
+2	[JOYANCE]	jh oy ah n s
+2	[JOYANCES]	jh oy ah n s ah z
+2	[JOYED]	jh oy d
+2	[JOYFUL]	jh oy f ah l
+2	[JOYFULLER]	jh oy f ah l er
+2	[JOYFULLEST]	jh oy f ah l ah s t
+2	[JOYFULLY]	jh oy f ah l iy
+2	[JOYFULNESS]	jh oy f ah l n ah s
+2	[JOYFULNESSES]	jh oy f ah l n s ah z
+2	[JOYING]	jh oy ih ng
+2	[JOYLESS]	jh oy l ah s
+2	[JOYLESSLY]	jh oy l ah s l ih
+2	[JOYLESSNESS]	jh oy l ah s n ah s
+2	[JOYLESSNESSES]	jh oy l s ah n s ah z
+2	[JOYOUS]	jh oy ah s
+2	[JOYOUSLY]	jh oy ah s l ih
+2	[JOYOUSNESS]	jh oy ah s n ah s
+2	[JOYOUSNESSES]	jh oy s ah n s ih z
+2	[JOYPAD]	jh oy p ae d
+2	[JOYPADS]	jh oy p ae d z
+2	[JOYPOP]	jh oy p aa p
+2	[JOYPOPPED]	jh oy p ae p t
+2	[JOYPOPPER]	jh oy p ae p er
+2	[JOYPOPPERS]	jh oy p ao r p s
+2	[JOYPOPPING]	jh oy p ae p ih ng
+2	[JOYPOPS]	jh oy p ae p s
+2	[JOYRIDDEN]	jh oy r ih d ah n
+2	[JOYRIDE]	jh oy r ay d
+2	[JOYRIDER]	jh oy r ay d er
+2	[JOYRIDERS]	jh oy r ay d er z
+2	[JOYRIDES]	jh oy r ay d z
+2	[JOYRIDING]	jh oy r ay d ih ng
+2	[JOYRIDINGS]	jh oy r ay d ih ng z
+2	[JOYRODE]	jh oy r ah d
+2	[JOYS]	jh oy z
+2	[JOYSTICK]	jh oy s t ih k
+2	[JOYSTICKS]	jh oy s t ih k s ih z
+2	[JUBA]	jh uw b ah
+2	[JUBAS]	jh uw b ah s
+2	[JUBATE]	jh uw b ey t
+2	[JUBBA]	jh ah b ah
+2	[JUBBAH]	jh ah b ah
+2	[JUBBAHS]	jh ah b ah s
+2	[JUBBAS]	jh ah b ah z
+2	[JUBE]	jh uw b
+2	[JUBES]	jh uw b iy z
+2	[JUBHAH]	jh uw b ah
+2	[JUBHAHS]	jh uw b hh ah z
+2	[JUBILANCE]	jh uw b ah l ah n s
+2	[JUBILANCES]	jh uw b ah l ah n s ih z
+2	[JUBILANCIES]	jh uw b ah l ah n s iy z
+2	[JUBILANCY]	jh uw b ah l ah n s iy
+2	[JUBILANT]	jh uw b ah l ah n t
+2	[JUBILANTLY]	jh uw b ih l ah n t l iy
+2	[JUBILARIAN]	jh uw b ih l eh ah r iy ah n
+2	[JUBILARIANS]	jh uw b ah l eh r iy ah n z
+2	[JUBILATE]	jh uw b ih l ey t
+2	[JUBILATED]	jh uw b ah l ey t ih d
+2	[JUBILATES]	jh uw b ah l ey t s
+2	[JUBILATING]	jh uw b ah l ey t ih ng
+2	[JUBILATION]	jh uw b ah l ey sh ah n
+2	[JUBILATIONS]	jh uw b ih l ey sh n z
+2	[JUBILE]	jh uw b ih l iy
+2	[JUBILEE]	jh uw b ah l iy
+2	[JUBILEES]	jh uw b ih l iy z
+2	[JUBILES]	jh uw b ah l z
+2	[JUCO]	jh uw k ow
+2	[JUCOS]	y uw k ow s
+2	[JUD]	jh ah d
+2	[JUDAS]	jh uw d ah s
+2	[JUDASES]	jh uw d ah s ih z
+2	[JUDDER]	jh ah d ah
+2	[JUDDERED]	jh ah d ah d
+2	[JUDDERIER]	jh ah d er iy er
+2	[JUDDERIEST]	jh ah d iy r iy s t
+2	[JUDDERING]	jh ah d ah r ih ng
+2	[JUDDERS]	jh ah d ah z
+2	[JUDDERY]	jh ah d er iy
+2	[JUDGE]	jh ah jh
+2	[JUDGEABLE]	jh ah jh ah b ah l
+2	[JUDGED]	jh ah jh d
+2	[JUDGELESS]	jh ah jh ah l ah s
+2	[JUDGELIKE]	jh ah jh ah l ay k
+2	[JUDGEMENT]	jh ah jh m ah n t
+2	[JUDGEMENTAL]	jh ah jh m eh n t ah l
+2	[JUDGEMENTALLY]	jh ah jh ah n t m ah l iy
+2	[JUDGEMENTS]	jh ah jh m ah n t s
+2	[JUDGER]	jh ah jh er
+2	[JUDGERS]	jh ah jh er z
+2	[JUDGES]	jh ah jh ih z
+2	[JUDGESHIP]	jh ah jh sh ih p
+2	[JUDGESHIPS]	jh ah jh sh ih p s
+2	[JUDGEY]	jh ah jh iy
+2	[JUDGIER]	jh ah jh iy er
+2	[JUDGIEST]	jh ah jh ih s t
+2	[JUDGING]	jh ah jh ih ng
+2	[JUDGINGLY]	jh ah jh ih ng l iy
+2	[JUDGINGS]	jh ah jh ih ng z
+2	[JUDGMATIC]	jh ah jh m ey t ih k
+2	[JUDGMATICAL]	jh ah d m ah t eh k ih k ah l
+2	[JUDGMATICALLY]	jh ah jh m ae t ih k l iy
+2	[JUDGMENT]	jh ah jh m ah n t
+2	[JUDGMENTAL]	jh ah jh m eh n t ah l
+2	[JUDGMENTALLY]	jh ah jh m ah n t l iy
+2	[JUDGMENTS]	jh ah jh m ah n t s
+2	[JUDGY]	jh ah jh iy
+2	[JUDICABLE]	jh uw d ih k ah b ah l
+2	[JUDICARE]	jh uw d ih k eh ah
+2	[JUDICARES]	jh uw d ih k ey er z
+2	[JUDICATION]	jh uw d ah k ey sh ah n
+2	[JUDICATIONS]	jh uw d ah k ey sh ah n z
+2	[JUDICATIVE]	jh uw d ah k ah t ih k ih d
+2	[JUDICATOR]	jh uw d ah k ey k t er
+2	[JUDICATORIAL]	jh uw d ah k ah t eh r ih k ah l
+2	[JUDICATORIES]	jh uw d ah k ah t eh r ih k iy z
+2	[JUDICATORS]	jh uw d ah k ey k t er z
+2	[JUDICATORY]	jh uw d ih k ah t ah r iy
+2	[JUDICATURE]	jh uw d ih k ah ch ah
+2	[JUDICATURES]	jh uw d ih k ah ch ah z
+2	[JUDICIAL]	jh uw d ih sh ah l
+2	[JUDICIALLY]	jh uw d ih sh ah l iy
+2	[JUDICIARIES]	jh uw d ih sh ah r ih z
+2	[JUDICIARILY]	jh uw d ah s ih v r ah l iy
+2	[JUDICIARY]	jh uw d ih sh iy eh r iy
+2	[JUDICIOUS]	jh uw d ih sh ah s
+2	[JUDICIOUSLY]	jh uw d ih sh ih s l iy
+2	[JUDICIOUSNESS]	jh uw d ih sh ah s n ih s
+2	[JUDICIOUSNESSES]	jh uw d ih sh ah s n ih s ih z
+2	[JUDIES]	jh uw d iy z
+2	[JUDO]	jh uw d ow
+2	[JUDOGI]	jh uw d aa g iy
+2	[JUDOGIS]	jh uw d aa g iy z
+2	[JUDOIST]	jh uw d ow ah s t
+2	[JUDOISTS]	jh uw d oy s t s
+2	[JUDOKA]	jh uw d ow k ah
+2	[JUDOKAS]	jh uw d ow k ah z
+2	[JUDOS]	jh uw d ow z
+2	[JUDS]	jh ah d z
+2	[JUDY]	jh uw d iy
+2	[JUG]	jh ah g
+2	[JUGA]	jh uw g ah
+2	[JUGAAD]	jh uh g aa d
+2	[JUGAADS]	jh uw g ae d z
+2	[JUGAL]	jh uw g ah l
+2	[JUGALS]	jh uw g ah l z
+2	[JUGATE]	jh uw g ey t
+2	[JUGFUL]	jh ah g f uh l
+2	[JUGFULS]	jh ah g f uh l z
+2	[JUGGED]	jh ah g d
+2	[JUGGERNAUT]	jh ah g er n ao t
+2	[JUGGERNAUTS]	jh ah g ah n ao t s
+2	[JUGGING]	jh ah g ih ng
+2	[JUGGINGS]	jh ah g ih ng z
+2	[JUGGINS]	jh ah g ih n z
+2	[JUGGINSES]	jh ah g ih n s ah z
+2	[JUGGLE]	jh ah g ah l
+2	[JUGGLED]	jh ah g ah l d
+2	[JUGGLER]	jh ah g ah l er
+2	[JUGGLERIES]	jh ah g l iy er z
+2	[JUGGLERS]	jh ah g ah l er z
+2	[JUGGLERY]	jh ah g l iy er
+2	[JUGGLES]	jh ah g ah l z
+2	[JUGGLING]	jh ah g ah l ih ng
+2	[JUGGLINGLY]	jh ah g l ih ng l iy
+2	[JUGGLINGS]	jh ah g ah l ih ng z
+2	[JUGHEAD]	jh uw hh eh d
+2	[JUGHEADS]	jh ah jh eh d z
+2	[JUGLANDACEOUS]	jh ah g l ah n d ah s l iy z
+2	[JUGLET]	jh ah g l ah t
+2	[JUGLETS]	jh ah g l ah t s
+2	[JUGS]	jh ah g z
+2	[JUGSFUL]	jh ah f s ah l
+2	[JUGULA]	jh uw g ah l ah
+2	[JUGULAR]	jh uw g y ah l er
+2	[JUGULARS]	jh uw g y ah l er z
+2	[JUGULATE]	jh uw g ah l ey t
+2	[JUGULATED]	jh uw g ah l ey t ah d
+2	[JUGULATES]	jh uw g ah l ey t s
+2	[JUGULATING]	jh uw g ah l ey t ih ng
+2	[JUGULATION]	jh uw g ah l ey sh ah n
+2	[JUGULATIONS]	jh uw jh ah l ey sh ah n z
+2	[JUGULUM]	jh ah g y ah l ah m
+2	[JUGUM]	jh uw g ah m
+2	[JUGUMS]	jh uw g ah m z
+2	[JUICE]	jh uw s
+2	[JUICED]	jh uw s t
+2	[JUICEHEAD]	jh uw s hh eh d
+2	[JUICEHEADS]	jh uw s hh eh d z
+2	[JUICELESS]	jh uw s ah l ah s
+2	[JUICER]	jh uw s er
+2	[JUICERIES]	jh uw s er iy z
+2	[JUICERS]	jh uw s ah z
+2	[JUICERY]	jh uw s er iy
+2	[JUICES]	jh uw s ah z
+2	[JUICIER]	jh uw ih s y er
+2	[JUICIEST]	jh uw s iy ah s t
+2	[JUICILY]	jh uw s ah l iy
+2	[JUICINESS]	jh uw s ih n ah s
+2	[JUICINESSES]	jh uw s ah n ah s ah z
+2	[JUICING]	jh uw s ih ng
+2	[JUICY]	jh uw s iy
+2	[JUJITSU]	jh uw jh ih t s uw
+2	[JUJITSUS]	jh uw jh ih t s ah s
+2	[JUJU]	jh uw jh uw
+2	[JUJUBE]	jh uw jh uw b
+2	[JUJUBES]	jh uw jh uw b z
+2	[JUJUISM]	jh uw jh iy ah m z
+2	[JUJUISMS]	jh uw jh ah m z ah n z
+2	[JUJUIST]	jh uw jh ah s t
+2	[JUJUISTS]	jh uw jh ah s t s
+2	[JUJUS]	jh uw jh uw z
+2	[JUJUTSU]	jh uw jh uh t s uw
+2	[JUJUTSUS]	jh uw jh ah t s ah s
+2	[JUKE]	jh uw k
+2	[JUKEBOX]	jh uw k b aa k s
+2	[JUKEBOXES]	jh uw k b aa k s ih z
+2	[JUKED]	jh uw k d
+2	[JUKES]	jh uw k s
+2	[JUKING]	jh uw k ih ng
+2	[JUKSKEI]	y ah k s k ey
+2	[JUKSKEIS]	jh k ah s k iy z
+2	[JUKU]	jh uw k uw
+2	[JUKUS]	jh uw k ah s
+2	[JULEP]	jh uw l ah p
+2	[JULEPS]	jh uw l ah p s
+2	[JULIENNE]	jh uw l iy eh n
+2	[JULIENNED]	jh uw l iy n d
+2	[JULIENNES]	jh uw l iy n ah s
+2	[JULIENNING]	jh uw l iy n ih ng
+2	[JULIET]	jh uw l iy eh t
+2	[JULIETS]	jh uw l iy t s
+2	[JUMAR]	jh uw m aa r
+2	[JUMARED]	jh uw m aa r d
+2	[JUMARING]	jh uw m aa r ih ng
+2	[JUMARRED]	jh uw m aa r d
+2	[JUMARRING]	jh uw m aa r ih ng
+2	[JUMARS]	jh uw m aa r z
+2	[JUMART]	jh uw m aa r t
+2	[JUMARTS]	jh uw m aa r t s
+2	[JUMBAL]	jh ah m b ah l
+2	[JUMBALS]	jh ah m b ah l z
+2	[JUMBIE]	jh ah m b iy
+2	[JUMBIES]	jh ah m b iy z
+2	[JUMBLE]	jh ah m b ah l
+2	[JUMBLED]	jh ah m b ah l d
+2	[JUMBLER]	jh ah m b l er
+2	[JUMBLERS]	jh ah m b l er z
+2	[JUMBLES]	jh ah m b l z
+2	[JUMBLIER]	jh ah m b l er
+2	[JUMBLIEST]	jh ah m b l ah s t
+2	[JUMBLING]	jh ah m b l ih ng
+2	[JUMBLINGLY]	jh ah m b l ih ng l iy
+2	[JUMBLY]	jh ah m b l iy
+2	[JUMBO]	jh ah m b ow
+2	[JUMBOISE]	jh ah m b ow z
+2	[JUMBOISED]	jh ah m b ow z d
+2	[JUMBOISES]	jh ah m b ow z
+2	[JUMBOISING]	jh ah m b ow z ih ng
+2	[JUMBOIZE]	jh ah m b ow z
+2	[JUMBOIZED]	jh ah m b ow z d
+2	[JUMBOIZES]	jh ah m b ow z ih z
+2	[JUMBOIZING]	jh ah m b ow z ih ng
+2	[JUMBOS]	jh ah m b ow z
+2	[JUMBUCK]	jh ah m b ah k
+2	[JUMBUCKS]	jh ah m b ah k s
+2	[JUMBY]	jh ah m b iy
+2	[JUMELLE]	jh uw m eh l
+2	[JUMELLES]	jh uw m eh l ah s
+2	[JUMHOURIYA]	jh uw m hh ih r iy ah
+2	[JUMHOURIYAS]	jh uw m hh ih r iy ah b ah s
+2	[JUMP]	jh ah m p
+2	[JUMPABLE]	jh ah m p ah b ah l
+2	[JUMPED]	jh ah m p t
+2	[JUMPER]	jh ah m p er
+2	[JUMPERS]	jh ah m p er z
+2	[JUMPIER]	jh ay m p iy ah
+2	[JUMPIEST]	jh ay m p iy s t
+2	[JUMPILY]	jh ah m p ih l iy
+2	[JUMPINESS]	jh ah m p ih n ah s
+2	[JUMPINESSES]	jh ah m p ah n s ah n z
+2	[JUMPING]	jh ah m p ih ng
+2	[JUMPINGLY]	jh ah m p ih ng l iy
+2	[JUMPINGS]	jh ah m p ih ng z
+2	[JUMPOFF]	jh ah m p ao f
+2	[JUMPOFFS]	jh ah m p ao f s
+2	[JUMPROPE]	jh ah m p r ah p
+2	[JUMPROPES]	jh ah m p r ah p ay z
+2	[JUMPS]	jh ah m p s
+2	[JUMPSCARE]	jh ah m s p eh k
+2	[JUMPSCARES]	jh ah m s p eh k s
+2	[JUMPSHOT]	jh ah m p sh aa t
+2	[JUMPSHOTS]	jh ah m p sh aa t s
+2	[JUMPSIES]	jh ah m p s iy z
+2	[JUMPSUIT]	jh ah m p s uw t
+2	[JUMPSUITS]	jh ah m p s uw t s
+2	[JUMPY]	jh ah m p iy
+2	[JUN]	jh ah n
+2	[JUNCACEOUS]	jh ah n k ah s iy z
+2	[JUNCATE]	jh ah ng k ih t
+2	[JUNCATES]	jh ah ng k ey t s
+2	[JUNCO]	jh ah ng k ow
+2	[JUNCOES]	jh ah ng k ow z
+2	[JUNCOS]	jh ah ng k ow z
+2	[JUNCTION]	jh ah ng k sh ah n
+2	[JUNCTIONAL]	jh ah ng k sh ah n ah l
+2	[JUNCTIONS]	jh ah ng k sh ah n z
+2	[JUNCTURAL]	jh ah ng k y uw m er ah l
+2	[JUNCTURE]	jh ah ng k ch er
+2	[JUNCTURES]	jh ah ng k ch er z
+2	[JUNCUS]	jh ah ng k ah s
+2	[JUNCUSES]	jh ah ng k ah s ah z
+2	[JUNEATING]	jh uw n iy ey t ih ng
+2	[JUNEATINGS]	jh uw n iy ey t ih ng z
+2	[JUNGLE]	jh ah ng g ah l
+2	[JUNGLED]	jh ah ng g ah l d
+2	[JUNGLEGYM]	jh ah ng g l ah m ih jh
+2	[JUNGLEGYMS]	jh ah ng g l ah m ih s
+2	[JUNGLELIKE]	jh ah ng g l ah k ay
+2	[JUNGLES]	jh ah ng g ah l z
+2	[JUNGLI]	jh ah ng g l iy
+2	[JUNGLIER]	jh ah ng g l ih ah r
+2	[JUNGLIEST]	jh ah ng g l ih ih s t
+2	[JUNGLIS]	jh ah ng g l ah s
+2	[JUNGLIST]	jh ah ng g l ih s t
+2	[JUNGLISTS]	jh ah ng g l ih s t s
+2	[JUNGLY]	jh ah ng g l ih
+2	[JUNIOR]	jh uw n y er
+2	[JUNIORATE]	jh uw n y er ey t
+2	[JUNIORATES]	jh uw n y er ey t s
+2	[JUNIORED]	jh uw n y er d
+2	[JUNIORING]	jh uw n y er ih ng
+2	[JUNIORITIES]	jh uw n y er ah t iy z
+2	[JUNIORITY]	jh uw n y aa r ih t iy
+2	[JUNIORS]	jh uw n y er z
+2	[JUNIPER]	jh uw n ah p er
+2	[JUNIPERS]	jh uw n ih p er z
+2	[JUNK]	jh ah ng k
+2	[JUNKANOO]	jh ah ng k ah n ow
+2	[JUNKANOOS]	jh ah ng k ah n ow z
+2	[JUNKED]	jh ah ng k t
+2	[JUNKER]	jh ah ng k er
+2	[JUNKERDOM]	jh ah ng k er d ah m
+2	[JUNKERDOMS]	jh ah ng k er d ah m z
+2	[JUNKERS]	jh ah ng k er z
+2	[JUNKET]	jh ah ng k ih t
+2	[JUNKETED]	jh ay ng k ih t ih d
+2	[JUNKETEER]	jh ah ng k ih t eh r
+2	[JUNKETEERED]	jh ah ng k ih t eh r d
+2	[JUNKETEERING]	jh ah ng k ah t er ih ng
+2	[JUNKETEERS]	jh ah ng k ah t eh r z
+2	[JUNKETER]	jh ah ng k ih t er
+2	[JUNKETERS]	jh ah ng k ah t er z
+2	[JUNKETING]	jh ay ng k ih t ih ng
+2	[JUNKETINGS]	jh ah ng k ih t ih ng z
+2	[JUNKETS]	jh ah ng k ih t s
+2	[JUNKETTED]	jh ah ng k ih t ih d
+2	[JUNKETTER]	jh ah ng k ih t er
+2	[JUNKETTERS]	jh ah ng k ah t er z
+2	[JUNKETTING]	jh ah ng k ih t ih ng
+2	[JUNKIE]	jh ah ng k iy
+2	[JUNKIER]	jh ah ng k iy er
+2	[JUNKIES]	jh ah ng k iy z
+2	[JUNKIEST]	jh ah ng k iy ah s t
+2	[JUNKINESS]	jh ah ng k iy n ah s
+2	[JUNKINESSES]	jh ah ng k ah n ah s n ah s
+2	[JUNKING]	jh ah ng k ih ng
+2	[JUNKMAN]	jh ah ng k m ah n
+2	[JUNKMEN]	jh ah ng k ah n
+2	[JUNKS]	jh ah ng k s
+2	[JUNKY]	jh ah ng k iy
+2	[JUNKYARD]	jh ah ng k y aa r d
+2	[JUNKYARDS]	jh ah ng k y aa r d z
+2	[JUNTA]	hh uh n t ah
+2	[JUNTAS]	jh ay n t ah z
+2	[JUNTO]	jh ah n t ow
+2	[JUNTOS]	jh ah n t ow z
+2	[JUPATI]	jh uw p aa t iy
+2	[JUPATIS]	jh uw p ah t ih s
+2	[JUPE]	zh uw p
+2	[JUPES]	jh uw p s
+2	[JUPON]	jh uw p aa n
+2	[JUPONS]	jh uw p ow n z
+2	[JURA]	jh uh r ah
+2	[JURAL]	jh uh r ah l
+2	[JURALLY]	jh uh r ah l iy
+2	[JURANT]	jh uh r ah n t
+2	[JURANTS]	jh uh r ah n t s
+2	[JURASSIC]	jh uh r ae s ih k
+2	[JURAT]	jh uh ah r ae t
+2	[JURATORY]	jh uh r ah t ao r iy
+2	[JURATS]	jh uh r ah t s
+2	[JURE]	jh uh r
+2	[JUREL]	jh uh r ah l
+2	[JURELS]	jh uh r ah l z
+2	[JURES]	jh uh r z
+2	[JURIDIC]	jh uh r ih d ih k
+2	[JURIDICAL]	jh uh r ih d ih k ah l
+2	[JURIDICALLY]	jh uh r ih d ih k l iy
+2	[JURIED]	jh uh r iy d
+2	[JURIES]	jh uh r iy z
+2	[JURISCONSULT]	jh uh ah r ih s k ah n s ah l t
+2	[JURISCONSULTS]	jh uh r ah s k ow n s ah n t s
+2	[JURISDICTION]	jh uh r ah s d ih k sh ah n
+2	[JURISDICTIONAL]	jh uh r ah s d ih k sh ah n ah l
+2	[JURISDICTIONS]	jh uh r ih s d ih k sh ah n z
+2	[JURISDICTIVE]	jh uh r ah s d ih k t ih v ih t
+2	[JURISPRUDENCE]	jh uh r ah s p r uw d ah n s
+2	[JURISPRUDENCES]	jh uh r ih s p er d ah n s ih z
+2	[JURISPRUDENT]	jh uh r ah s p er d ah n t
+2	[JURISPRUDENTIAL]	jh uh r ah s p r uw d eh n sh ah l
+2	[JURISPRUDENTS]	jh uh r ih s p r ah d ah n t s
+2	[JURIST]	jh uh r ah s t
+2	[JURISTIC]	jh uh r ih s t ih k
+2	[JURISTICAL]	jh uh r ah s t ih k ah l
+2	[JURISTICALLY]	jh uh r ah s t ih k l ah iy
+2	[JURISTS]	jh uh r ih s t s
+2	[JUROR]	jh uh r er
+2	[JURORS]	jh uh r er z
+2	[JURY]	jh uh r iy
+2	[JURYING]	jh uh r iy ih ng
+2	[JURYLESS]	jh uh r ah l z
+2	[JURYMAN]	jh uh ah r ih m ah n
+2	[JURYMAST]	jh uh r iy m ae s t
+2	[JURYMASTS]	jh uh r iy m ae s t s
+2	[JURYMEN]	jh uh ah r ih m ah n
+2	[JURYWOMAN]	jh uh r iy w ae m ah n
+2	[JURYWOMEN]	jh uh r iy w eh m n
+2	[JUS]	jh uw
+2	[JUSSIVE]	jh ah s ih v
+2	[JUSSIVES]	jh ah s ih v z
+2	[JUST]	jh ah s t
+2	[JUSTED]	jh ah s t ah d
+2	[JUSTER]	jh ah s t er
+2	[JUSTERS]	jh ah s t er z
+2	[JUSTEST]	jh ah s t eh s t
+2	[JUSTICE]	jh ah s t ah s
+2	[JUSTICER]	jh ah s t ah s er
+2	[JUSTICERS]	jh ah s t ah s er z
+2	[JUSTICES]	jh ah s t ah s ah z
+2	[JUSTICESHIP]	jh ah s t ah s f ih s
+2	[JUSTICESHIPS]	jh ah s t ah s f ih s ih z
+2	[JUSTICIABILITY]	jh ah s t ah b ih s ah t ah b l iy
+2	[JUSTICIABLE]	jh ah s t ah b ih s ah
+2	[JUSTICIALISM]	jh ah s t ih s ih l ih z ah
+2	[JUSTICIALISMS]	jh ah s t ih s ih jh ah l ah s
+2	[JUSTICIAR]	jh ah s t ih s iy aa
+2	[JUSTICIARIES]	jh ah s t ih sh ah r ih z
+2	[JUSTICIARS]	jh uw s t iy sh ih r ah s
+2	[JUSTICIARSHIP]	jh ah s t ah sh ah p er sh
+2	[JUSTICIARSHIPS]	jh ah s t ah sh ah p er z
+2	[JUSTICIARY]	jh ah s t ih sh ah r ih
+2	[JUSTIFIABILITY]	jh ah s t ih f ay ah b ih l ih t ih
+2	[JUSTIFIABLE]	jh ah s t ah f ay ah b ah l
+2	[JUSTIFIABLENESS]	jh ah s t ah f ah b ih sh ah n z
+2	[JUSTIFIABLY]	jh ah s t ah f ay ah b l iy
+2	[JUSTIFICATION]	jh ah s t ah f ah k ey sh ah n
+2	[JUSTIFICATIONS]	jh ah s t ih f ih k ey sh ah n z
+2	[JUSTIFICATIVE]	jh ah s t ah f ih k ae t ih k
+2	[JUSTIFICATOR]	jh ah s t ah f ah k ae t ih k
+2	[JUSTIFICATORS]	jh ah s t ah f ih k ah t ih v z
+2	[JUSTIFICATORY]	jh ah s t ih f ah k ey t r iy
+2	[JUSTIFIED]	jh ah s t ah f ay d
+2	[JUSTIFIER]	jh ah s t ah f ay er
+2	[JUSTIFIERS]	jh ah s t ah f ay er z
+2	[JUSTIFIES]	jh ah s t ah f ay z
+2	[JUSTIFY]	jh ah s t ah f ay
+2	[JUSTIFYING]	jh ah s t ah f ay ih ng
+2	[JUSTING]	jh ah s t ih ng
+2	[JUSTLE]	jh ah s ah l
+2	[JUSTLED]	jh ah s t ah l d
+2	[JUSTLES]	jh ah s ah l z
+2	[JUSTLING]	jh ah s t ah l ih ng
+2	[JUSTLY]	jh ah s t l iy
+2	[JUSTNESS]	jh ah s t n ah s
+2	[JUSTNESSES]	jh ah s t n s ah s
+2	[JUSTS]	jh ah s t s
+2	[JUT]	jh ah t
+2	[JUTE]	jh uw t
+2	[JUTELIKE]	jh uw t l ay k
+2	[JUTES]	jh uw t s
+2	[JUTS]	jh ah t s
+2	[JUTTED]	jh ah t ih d
+2	[JUTTIED]	jh ah t iy d
+2	[JUTTIER]	jh ah t iy er
+2	[JUTTIES]	jh ah t iy z
+2	[JUTTIEST]	jh ah t iy ah s t
+2	[JUTTING]	jh ah t ih ng
+2	[JUTTINGLY]	jh ah t ih ng l iy
+2	[JUTTY]	jh ah t iy
+2	[JUTTYING]	jh ah t iy ih ng
+2	[JUVE]	jh uw v
+2	[JUVENAL]	jh uw v ah n ah l
+2	[JUVENALS]	jh uw v ah n ah l z
+2	[JUVENESCENCE]	jh uw v ah n s ah n s
+2	[JUVENESCENCES]	jh uw v ah n s ah n s ah z
+2	[JUVENESCENT]	jh uw v ah n eh s ah n t
+2	[JUVENILE]	jh uw v ah n ah l
+2	[JUVENILELY]	jh uw v ah n ay l l iy
+2	[JUVENILENESS]	jh uw v ah n ah l ah n z
+2	[JUVENILENESSES]	jh uw v ah n ah l ah n s ah z
+2	[JUVENILES]	jh uw v ah n ah l z
+2	[JUVENILIA]	jh uw v ih n iy l y ah
+2	[JUVENILITIES]	jh uw v ah n ih l ah t iy z
+2	[JUVENILITY]	jh uw v ah n ih l ih t iy
+2	[JUVES]	jh uw v z
+2	[JUVIE]	jh uw v iy
+2	[JUVIES]	jh uw v iy z
+2	[JUXTAPOSE]	jh ah k s t ah p ow z
+2	[JUXTAPOSED]	jh ah k s t ah p ow z d
+2	[JUXTAPOSES]	jh ah k s t ah p ow z ih z
+2	[JUXTAPOSING]	jh ah k s t ah p ow z ih ng
+2	[JUXTAPOSITION]	jh ah k s t ah p ah z ih sh ah n
+2	[JUXTAPOSITIONAL]	jh ah k s t ah p ah z ah t ey sh ah n
+2	[JUXTAPOSITIONS]	jh ah k s t ah p ah z ih sh ah n z
+2	[JYMOLD]	jh ih m ah l d
+2	[JYNX]	jh ih ng k s
+2	[JYNXES]	jh ih ng k s ih z

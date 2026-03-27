@@ -5,21 +5,35 @@ Run eval audio files through multiple ASR engines and score accuracy.
 Engines supported:
   whisper   — whisper-cli (must be on PATH), requires --whisper-model
   vosk      — vosk Python library, requires --vosk-model dir
+  julius    — julius binary (must be on PATH), requires --julius-jconf
 
 Usage:
   .venv/bin/python3 scripts/eval_asr.py --engine whisper --whisper-model models/ggml-base.en.bin
   .venv/bin/python3 scripts/eval_asr.py --engine vosk    --vosk-model   models/vosk-small-en
+  .venv/bin/python3 scripts/eval_asr.py --engine julius  --julius-jconf julius/scrabble.jconf
   .venv/bin/python3 scripts/eval_asr.py --engine all     --whisper-model models/ggml-base.en.bin \
-                                                          --vosk-model   models/vosk-small-en
+                                                          --vosk-model   models/vosk-small-en \
+                                                          --julius-jconf julius/scrabble.jconf
 
 Output: eval/results_{engine}.tsv  (WORD\tHYPOTHESIS\tCORRECT)
         prints accuracy summary to stdout
 """
 
-import argparse, json, os, re, shutil, subprocess, sys, tempfile
+import argparse, json, os, random, re, shutil, subprocess, sys, tempfile
 
-AUDIO_IDX = os.path.join(os.path.dirname(__file__), "../eval/audio_index.tsv")
+AUDIO_IDX   = os.path.join(os.path.dirname(__file__), "../eval/audio_index.tsv")
 RESULTS_DIR = os.path.join(os.path.dirname(__file__), "../eval")
+JULIUS_DIR  = os.path.join(os.path.dirname(__file__), "../julius")
+
+# Pronunciation sources in priority order (same as build_julius_grammar.py)
+_PRON_SOURCES = [
+    os.path.join(os.path.dirname(__file__), "../data/wiktionary_arpabet.tsv"),
+    os.path.join(os.path.dirname(__file__), "../data/danielswolf_arpabet.tsv"),
+    os.path.join(os.path.dirname(__file__), "../data/oald_arpabet.tsv"),
+    os.path.join(os.path.dirname(__file__), "../data/mw_arpabet.tsv"),
+    os.path.join(os.path.dirname(__file__), "../data/cmudict/cmudict.dict"),
+    os.path.join(os.path.dirname(__file__), "../data/g2p_arpabet.tsv"),
+]
 
 
 def load_audio_index() -> dict[str, str]:
@@ -96,6 +110,171 @@ def run_vosk(audio_path: str, model_dir: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+# Julius engine  (batch mode: one invocation for all eval words)
+# ---------------------------------------------------------------------------
+
+def _load_pron_for_words(words: set[str]) -> dict[str, list[str]]:
+    """Return {WORD: [phone, ...]} for the given words from priority-ordered sources."""
+    import re as _re
+    pron: dict[str, list[str]] = {}
+    for path in _PRON_SOURCES:
+        if not os.path.exists(path):
+            continue
+        is_cmudict = 'cmudict' in path
+        with open(path) as f:
+            for line in f:
+                line = line.strip()
+                if not line or line.startswith(';'):
+                    continue
+                parts = line.split()
+                if len(parts) < 2:
+                    continue
+                word = parts[0].upper()
+                if is_cmudict and word.endswith(')') and '(' in word:
+                    word = word[:word.index('(')]
+                if word in words and word not in pron:
+                    pron[word] = [_re.sub(r'\d$', '', p).lower() for p in parts[1:]]
+    return pron
+
+
+def _build_eval_grammar(words: set[str], tmpdir: str) -> str | None:
+    """Compile a small Julius DFA grammar for the given words in tmpdir.
+    Returns the grammar prefix (pass to julius -gram), or None on failure.
+    """
+    pron = _load_pron_for_words(words)
+    covered = {w for w in words if w in pron}
+    if not covered:
+        return None
+
+    prefix = os.path.join(tmpdir, "eval")
+    voca = prefix + ".voca"
+    grammar = prefix + ".grammar"
+
+    with open(voca, 'w') as f:
+        f.write('% NS_B\n<s>\tsil\n\n')
+        f.write('% NS_E\n</s>\tsil\n\n')
+        f.write('% WORD\n')
+        for word in sorted(covered):
+            f.write(f'{word}\t{" ".join(pron[word])}\n')
+
+    with open(grammar, 'w') as f:
+        f.write('S: NS_B WORD NS_E\n')
+
+    # Compile with mkdfa.pl
+    result = subprocess.run(
+        ['mkdfa.pl', 'eval'], cwd=tmpdir, capture_output=True, text=True
+    )
+    if result.returncode != 0:
+        print(f"mkdfa.pl failed: {result.stderr}", file=sys.stderr)
+        return None
+
+    # mkdfa.pl on macOS leaves .dfatmp due to cygpath issue; fix manually
+    dfatmp = prefix + ".dfatmp"
+    dfa    = prefix + ".dfa"
+    if not os.path.exists(dfa) and os.path.exists(dfatmp):
+        subprocess.run(['dfa_minimize', dfatmp, '-o', dfa], capture_output=True)
+    # Remove forward DFA — wrong content on macOS, causes Julius to reject all words.
+    dfafwd = dfa + ".forward"
+    if os.path.exists(dfafwd):
+        os.remove(dfafwd)
+
+    if not os.path.exists(dfa):
+        print("Failed to build eval.dfa", file=sys.stderr)
+        return None
+
+    return prefix  # Julius -gram argument
+
+
+def score_julius(audio_index: dict[str, str], jconf: str) -> dict[str, str]:
+    """Run Julius in batch mode. Returns {WORD: hypothesis}."""
+    words = set(audio_index.keys())
+
+    with tempfile.TemporaryDirectory() as tmpdir:
+        # Build small eval grammar
+        print("  Building eval grammar for Julius...", flush=True)
+        gram_prefix = _build_eval_grammar(words, tmpdir)
+        if gram_prefix is None:
+            return {w: "" for w in words}
+
+        # Convert all audio to 16kHz WAV
+        wav_dir = os.path.join(tmpdir, "wav")
+        os.makedirs(wav_dir)
+        word_order = []
+        filelist = os.path.join(tmpdir, "files.txt")
+        with open(filelist, 'w') as fl:
+            for word, path in sorted(audio_index.items()):
+                wav = os.path.join(wav_dir, f"{word}.wav")
+                subprocess.run(
+                    ["ffmpeg", "-y", "-i", path, "-ar", "16000", "-ac", "1",
+                     "-f", "wav", wav],
+                    capture_output=True,
+                )
+                fl.write(wav + '\n')
+                word_order.append(word)
+
+        # Build jconf for this run (override -gram with eval grammar)
+        # Paths in original jconf are relative to jconf's directory; make them
+        # absolute so run.jconf (placed in tmpdir) can be found from anywhere.
+        jconf_abs = os.path.abspath(jconf)
+        jconf_dir = os.path.dirname(jconf_abs)
+        run_jconf = os.path.join(tmpdir, "run.jconf")
+        _path_flags = ('-h ', '-hlist ', '-htkconf ', '-dictlist ',
+                       '-ngram ', '-lm ', '-v ')
+        with open(run_jconf, 'w') as f:
+            with open(jconf_abs) as orig:
+                for line in orig:
+                    stripped = line.strip()
+                    if stripped.startswith(('-gram ', '-input', '-filelist', '-spmodel')):
+                        continue
+                    # Resolve relative paths to absolute
+                    for flag in _path_flags:
+                        if stripped.startswith(flag):
+                            rel = stripped[len(flag):]
+                            if not os.path.isabs(rel):
+                                abs_path = os.path.normpath(
+                                    os.path.join(jconf_dir, rel))
+                                line = flag + abs_path + '\n'
+                            break
+                    f.write(line)
+            f.write(f'-gram {gram_prefix}\n')
+            f.write(f'-input file\n')
+            f.write(f'-filelist {filelist}\n')
+
+        print(f"  Running Julius on {len(word_order)} files...", flush=True)
+        result = subprocess.run(
+            ["julius", "-C", run_jconf],
+            capture_output=True, text=True, cwd=tmpdir,
+        )
+
+    # Parse output: one result block per file, in filelist order.
+    # Track file boundaries explicitly so a search-failure (no sentence1:)
+    # inserts a blank rather than shifting all subsequent hypotheses.
+    hyps: list[str] = []
+    cur_hyp: str | None = None   # None = no sentence1 seen for current file yet
+
+    for line in result.stdout.splitlines():
+        if line.startswith("Stat: adin_sndfile: input speechfile:"):
+            # New file starting — commit whatever we have for the previous file
+            if cur_hyp is not None:
+                hyps.append(cur_hyp)
+            cur_hyp = ""   # reset; will stay "" if search fails
+        elif line.startswith("sentence1:"):
+            hyp = line.split(":", 1)[1].strip()
+            hyp = hyp.replace("<s>", "").replace("</s>", "").strip()
+            cur_hyp = hyp
+
+    # Commit the last file
+    if cur_hyp is not None:
+        hyps.append(cur_hyp)
+
+    # Pad/trim to match word_order length
+    while len(hyps) < len(word_order):
+        hyps.append("")
+
+    return dict(zip(word_order, hyps))
+
+
+# ---------------------------------------------------------------------------
 # Scoring
 # ---------------------------------------------------------------------------
 
@@ -104,11 +283,18 @@ def score_engine(engine: str, audio_index: dict[str, str], args) -> dict:
     correct = total = 0
     rows = []
 
+    if engine == "julius":
+        julius_hyps = score_julius(audio_index, args.julius_jconf)
+    else:
+        julius_hyps = {}
+
     for word, path in sorted(audio_index.items()):
         if engine == "whisper":
             hyp = run_whisper(path, args.whisper_model)
         elif engine == "vosk":
             hyp = run_vosk(path, args.vosk_model)
+        elif engine == "julius":
+            hyp = julius_hyps.get(word, "")
         else:
             raise ValueError(f"Unknown engine: {engine}")
 
@@ -140,15 +326,24 @@ def score_engine(engine: str, audio_index: dict[str, str], args) -> dict:
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--engine", default="whisper",
-                        choices=["whisper", "vosk", "all"])
+                        choices=["whisper", "vosk", "julius", "all"])
     parser.add_argument("--whisper-model", default="models/ggml-base.en.bin")
     parser.add_argument("--vosk-model",    default="models/vosk-small-en")
+    parser.add_argument("--julius-jconf",  default="julius/scrabble.jconf")
+    parser.add_argument("--sample", type=int, default=None,
+                        help="Randomly sample N words from the eval set")
+    parser.add_argument("--seed", type=int, default=42,
+                        help="Random seed for --sample (default: 42)")
     args = parser.parse_args()
 
     audio_index = load_audio_index()
+    if args.sample and args.sample < len(audio_index):
+        rng = random.Random(args.seed)
+        sampled_keys = rng.sample(list(audio_index.keys()), args.sample)
+        audio_index = {k: audio_index[k] for k in sampled_keys}
     print(f"Eval set: {len(audio_index)} words with audio\n")
 
-    engines = ["whisper", "vosk"] if args.engine == "all" else [args.engine]
+    engines = ["whisper", "vosk", "julius"] if args.engine == "all" else [args.engine]
     results = []
     for engine in engines:
         print(f"=== {engine.upper()} ===")

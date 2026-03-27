@@ -1,0 +1,670 @@
+0	[<s>]	sil
+1	[</s>]	sil
+2	[YA]	y aa
+2	[YABBER]	y ae b ah
+2	[YABBERED]	y ae b er d
+2	[YABBERING]	y ae b er ih ng
+2	[YABBERS]	y ae b er z
+2	[YABBIE]	y ae b iy
+2	[YABBIES]	y ae b iy z
+2	[YABBY]	y ae b iy
+2	[YACHT]	y aa t
+2	[YACHTED]	y ao t ih d
+2	[YACHTER]	y aa t er
+2	[YACHTERS]	y aa t er z
+2	[YACHTIE]	y aa t s iy
+2	[YACHTIES]	y aa t s iy z
+2	[YACHTING]	y aa t ih ng
+2	[YACHTINGS]	y aa t s ih ng z
+2	[YACHTMAN]	y aa t s m ah n
+2	[YACHTMEN]	y aa t s m ah n
+2	[YACHTS]	y aa t s
+2	[YACHTSMAN]	y aa t s m ah n
+2	[YACHTSMEN]	y ao t s m ah n
+2	[YACHTSWOMAN]	y aa ch s w aa m ah n
+2	[YACHTSWOMEN]	y aa ch s w aa m ah n s
+2	[YACK]	y ae k
+2	[YACKED]	y ae k t
+2	[YACKING]	y ae k ih ng
+2	[YACKS]	y ae k s
+2	[YAFF]	y ae f
+2	[YAFFED]	y ae f t
+2	[YAFFING]	y ae f ih ng
+2	[YAFFLE]	y ae f l
+2	[YAFFLES]	y ae f ah l z
+2	[YAFFS]	y ae f s
+2	[YAG]	y ae g
+2	[YAGE]	y aa hh ey
+2	[YAGER]	y ey jh er
+2	[YAGERS]	y ey g er z
+2	[YAGES]	y ae g z
+2	[YAGI]	y aa g iy
+2	[YAGIS]	y ae jh ih s
+2	[YAGS]	y ae g z
+2	[YAH]	y aa
+2	[YAHOO]	y aa hh uw
+2	[YAHOOISM]	y ae hh ah w ih z ah m
+2	[YAHOOISMS]	y aa hh y uw ay z ih z
+2	[YAHOOS]	y aa hh uw z
+2	[YAHRZEIT]	y aa t s ay t
+2	[YAHRZEITS]	y aa r z ah t s
+2	[YAIRD]	y eh r d
+2	[YAIRDS]	y eh r d z
+2	[YAJE]	y aa
+2	[YAJES]	y aa z
+2	[YAK]	y ae k
+2	[YAKITORI]	y ae k ih t ao ah r iy
+2	[YAKITORIS]	y aa k ih t ao r iy z
+2	[YAKKED]	y ae k t
+2	[YAKKER]	y ae k er
+2	[YAKKERS]	y ae k er z
+2	[YAKKING]	y ae k ih ng
+2	[YAKS]	y ae k s
+2	[YAKUZA]	y ae k uw z ah
+2	[YALD]	y ao l d
+2	[YAM]	y ae m
+2	[YAMALKA]	y aa m aa l k ah
+2	[YAMALKAS]	y ah m aa l k ah s
+2	[YAMEN]	y aa m ah n
+2	[YAMENS]	y ae m ah n z
+2	[YAMMER]	y ae m ah
+2	[YAMMERED]	y ae m ah d
+2	[YAMMERER]	y ae m er er
+2	[YAMMERERS]	y ae m er er z
+2	[YAMMERING]	y ae m ah r ih ng
+2	[YAMMERS]	y ae m ah z
+2	[YAMS]	y ae m z
+2	[YAMULKA]	y ah m y uw l k ah
+2	[YAMULKAS]	y ah m y uw l k ah s
+2	[YAMUN]	y ae m ah n
+2	[YAMUNS]	y ae m ah n z
+2	[YANG]	y ae ng
+2	[YANGS]	y ae ng z
+2	[YANK]	y ae ng k
+2	[YANKED]	y ae ng k t
+2	[YANKING]	y ae ng k ih ng
+2	[YANKS]	y ae ng k s
+2	[YANQUI]	y ae ng k ih
+2	[YANQUIS]	y ae n k w ih s
+2	[YANTRA]	y ah n t r ah
+2	[YANTRAS]	y ae n t r ah z
+2	[YAP]	y ae p
+2	[YAPOCK]	y ae p aa k
+2	[YAPOCKS]	y ah p aa k s
+2	[YAPOK]	y ae p aa k
+2	[YAPOKS]	y aa p aa k s
+2	[YAPON]	y aa p aa n
+2	[YAPONS]	y aa p aa n z
+2	[YAPPED]	y ae p t
+2	[YAPPER]	y ae p ah
+2	[YAPPERS]	y ae p er z
+2	[YAPPIER]	y ae p iy er
+2	[YAPPIEST]	y ae p ih s t
+2	[YAPPING]	y ae p ih ng
+2	[YAPPINGLY]	y ae p ih ng l iy
+2	[YAPPY]	y ae p iy
+2	[YAPS]	y ae p s
+2	[YAR]	y aa
+2	[YARAK]	y ae r ae k
+2	[YARAKS]	y aa r aa k s
+2	[YARD]	y aa r d
+2	[YARDAGE]	y aa r d ih jh
+2	[YARDAGES]	y aa r d ih jh ih z
+2	[YARDARM]	y aa d aa m
+2	[YARDARMS]	y aa d aa m z
+2	[YARDBIRD]	y aa d b ah d
+2	[YARDBIRDS]	y aa r d b er d z
+2	[YARDED]	y aa r d ah d
+2	[YARDER]	y aa r d er
+2	[YARDERS]	y aa r d er z
+2	[YARDING]	y aa r d ih ng
+2	[YARDLAND]	y aa r d l ah n d
+2	[YARDLANDS]	y aa r d l ah n d z
+2	[YARDLIGHT]	y aa r d l ay t
+2	[YARDLIGHTS]	y aa r d l ah t s
+2	[YARDMAN]	y aa r d m ah n
+2	[YARDMASTER]	y aa r d m ae s t er
+2	[YARDMASTERS]	y aa r d m ae s t er z
+2	[YARDMEN]	y aa r d m eh n
+2	[YARDS]	y aa r d z
+2	[YARDSTICK]	y aa r d s t ih k
+2	[YARDSTICKS]	y aa r d s t ih k s
+2	[YARDWAND]	y aa r d w ah n d
+2	[YARDWANDS]	y aa r d w aa n d z
+2	[YARDWORK]	y aa r d w er k
+2	[YARDWORKS]	y aa r d w er k s
+2	[YARE]	y eh
+2	[YARELY]	y eh r l iy
+2	[YARER]	y aa r er
+2	[YAREST]	y eh r ah s t
+2	[YARMELKE]	y aa r m ah l eh k
+2	[YARMELKES]	y aa r m ah l eh k s
+2	[YARMULKA]	y er m ah l k ah
+2	[YARMULKAS]	y er m ah l k ah s
+2	[YARMULKE]	y aa r m ah l k ah
+2	[YARMULKES]	y aa r m ah l k ah s
+2	[YARN]	y aa r n
+2	[YARNED]	y aa n d
+2	[YARNER]	y aa r n er
+2	[YARNERS]	y aa r n er z
+2	[YARNING]	y aa n ih ng
+2	[YARNS]	y aa r n z
+2	[YARROW]	y aa r ow
+2	[YARROWS]	y ae r ow z
+2	[YAS]	y ae s
+2	[YASHMAC]	y ae sh m ae k
+2	[YASHMACS]	y ae sh m ae k s
+2	[YASHMAK]	y ae sh m ae k
+2	[YASHMAKS]	y ae sh m ae k s
+2	[YASMAK]	y ae s m ah k
+2	[YASMAKS]	y ae s m ah k s
+2	[YATAGAN]	y ae t ah g ae n
+2	[YATAGANS]	y ae t ah g ah n z
+2	[YATAGHAN]	y ae t ah g ae n
+2	[YATAGHANS]	y ae t ah hh ae n z
+2	[YATTER]	y ae t er
+2	[YATTERED]	y ae t er d
+2	[YATTERING]	y ae t er ih ng
+2	[YATTERS]	y ae t er z
+2	[YAUD]	y ao d
+2	[YAUDS]	y aa d z
+2	[YAULD]	y ao l d
+2	[YAUP]	y aa p
+2	[YAUPED]	y ah p t
+2	[YAUPER]	y uw p er
+2	[YAUPERS]	y uw p er z
+2	[YAUPING]	y aw p ih ng
+2	[YAUPON]	y ao p ah n
+2	[YAUPONS]	y ao p ah n z
+2	[YAUPS]	y aa p s
+2	[YAUTIA]	y aa t y ah
+2	[YAUTIAS]	y aa sh ah s
+2	[YAW]	y ao
+2	[YAWED]	y ao d
+2	[YAWEY]	y ao iy
+2	[YAWING]	y oy ng
+2	[YAWL]	y ao l
+2	[YAWLED]	y ao l d
+2	[YAWLING]	y ao l ih ng
+2	[YAWLS]	y ao l z
+2	[YAWMETER]	y aa m eh t er
+2	[YAWMETERS]	y ao m y eh t er z
+2	[YAWN]	y ao n
+2	[YAWNED]	y ao n d
+2	[YAWNER]	y ao n er
+2	[YAWNERS]	y ao n er z
+2	[YAWNING]	y ao n ih ng
+2	[YAWNINGLY]	y ao n ih ng l iy
+2	[YAWNS]	y ao n z
+2	[YAWP]	y ao p
+2	[YAWPED]	y ao p t
+2	[YAWPER]	y ao p er
+2	[YAWPERS]	y ao p er z
+2	[YAWPING]	y ao p ih ng
+2	[YAWPINGS]	y ao p ih ng z
+2	[YAWPS]	y ao p s
+2	[YAWS]	y ao z
+2	[YAY]	y ey
+2	[YAYS]	y ey z
+2	[YCLAD]	ih k l ae d
+2	[YCLEPED]	s ih l p ah d
+2	[YCLEPT]	ih k l eh p t
+2	[YE]	y iy
+2	[YEA]	y ey
+2	[YEAH]	y ae
+2	[YEAHS]	y iy z
+2	[YEALING]	y iy l ih ng
+2	[YEALINGS]	y iy l ih ng z
+2	[YEAN]	y iy n
+2	[YEANED]	y ey n d
+2	[YEANING]	y iy n ih ng
+2	[YEANLING]	y iy n l ih ng
+2	[YEANLINGS]	y iy n l ih ng z
+2	[YEANS]	y iy n z
+2	[YEAR]	y ih r
+2	[YEARBOOK]	y ih r b uh k
+2	[YEARBOOKS]	y ih r b uh k s
+2	[YEAREND]	y ih r eh n d
+2	[YEARENDS]	y eh r ah n d z
+2	[YEARLIES]	y er l iy z
+2	[YEARLING]	y er l ih ng
+2	[YEARLINGS]	y er l ih ng z
+2	[YEARLONG]	y ih r l ao ng
+2	[YEARLY]	y ih r l iy
+2	[YEARN]	y er n
+2	[YEARNED]	y er n d
+2	[YEARNER]	y er n er
+2	[YEARNERS]	y er n er z
+2	[YEARNING]	y er n ih ng
+2	[YEARNINGLY]	y er n ih ng l iy
+2	[YEARNINGS]	y er n ih ng z
+2	[YEARNS]	y er n z
+2	[YEARS]	y ih r z
+2	[YEARSLONG]	y ih r s l ao ng
+2	[YEAS]	y ey z
+2	[YEASAYER]	y ey s ey ah
+2	[YEASAYERS]	y iy s ey er z
+2	[YEAST]	y iy s t
+2	[YEASTED]	y iy s t ih d
+2	[YEASTIER]	y iy s t ih ah r
+2	[YEASTIEST]	y iy s t ih ih s t
+2	[YEASTILY]	y eh s t ah l iy
+2	[YEASTINESS]	y iy s t ah n ah s
+2	[YEASTINESSES]	y iy s t ah n s iy n z
+2	[YEASTING]	y iy s t ih ng
+2	[YEASTLESS]	y iy s l ah s
+2	[YEASTLIKE]	y iy s t l ay k
+2	[YEASTS]	y iy s t s
+2	[YEASTY]	y iy s t iy
+2	[YECCH]	y eh k
+2	[YECCHS]	y eh k s
+2	[YECH]	y eh k
+2	[YECHS]	y eh sh ih z
+2	[YECHY]	y eh ch iy
+2	[YEEHAW]	y iy hh ao
+2	[YEELIN]	y iy l ih n
+2	[YEELINS]	y iy l ih n z
+2	[YEESH]	y iy sh
+2	[YEET]	y iy t
+2	[YEETED]	y iy t ih d
+2	[YEETING]	y iy t ih ng
+2	[YEETS]	y iy t s
+2	[YEGG]	y eh g
+2	[YEGGMAN]	y eh g m ah n
+2	[YEGGMEN]	y eh g m eh n
+2	[YEGGS]	y eh g z
+2	[YEH]	y eh
+2	[YELD]	y eh l d
+2	[YELK]	y eh l k
+2	[YELKS]	y eh l k s
+2	[YELL]	y eh l
+2	[YELLED]	y eh l d
+2	[YELLER]	y eh l ah
+2	[YELLERS]	y eh l er z
+2	[YELLING]	y eh l ih ng
+2	[YELLINGS]	y eh l ih ng z
+2	[YELLOW]	y eh l ow
+2	[YELLOWCAKE]	y eh l ow k ey k
+2	[YELLOWCAKES]	y eh l ow k ey k s
+2	[YELLOWED]	y eh l ow d
+2	[YELLOWER]	y eh l ow er
+2	[YELLOWEST]	y eh l ow ih s t
+2	[YELLOWFIN]	y eh l ow f ih n
+2	[YELLOWFINS]	y eh l ow f ih n z
+2	[YELLOWHAMMER]	y eh l ow hh ae m ah
+2	[YELLOWHAMMERS]	y eh l ow hh ae m er z
+2	[YELLOWING]	y eh l ow ih ng
+2	[YELLOWISH]	y eh l ow ih sh
+2	[YELLOWJACKET]	y eh l ow jh eh k ih t
+2	[YELLOWJACKETS]	y eh l ow jh eh k ih t s
+2	[YELLOWLEGS]	y eh l ow ah l z
+2	[YELLOWLY]	y eh l ow l iy
+2	[YELLOWNESS]	y eh l ow n ah s
+2	[YELLOWNESSES]	y eh l ow n ay z ah s
+2	[YELLOWS]	y eh l ow z
+2	[YELLOWTAIL]	y eh l ow t ey
+2	[YELLOWTAILS]	y eh l ow t ey l z
+2	[YELLOWTHROAT]	y eh l ow er th aa t
+2	[YELLOWTHROATS]	y eh l ow er th r ey t s
+2	[YELLOWWARE]	y eh l ow w eh r
+2	[YELLOWWARES]	y eh l ow w eh r z
+2	[YELLOWWOOD]	y eh l ow w aa d
+2	[YELLOWWOODS]	y eh l ow w eh d z
+2	[YELLOWY]	y eh l ow iy
+2	[YELLS]	y eh l z
+2	[YELP]	y eh l p
+2	[YELPED]	y eh l p d
+2	[YELPER]	y eh l p er
+2	[YELPERS]	y eh l p er z
+2	[YELPING]	y eh l p ih ng
+2	[YELPS]	y eh l p s
+2	[YEN]	y eh n
+2	[YENNED]	y eh n d
+2	[YENNING]	y eh n ih ng
+2	[YENS]	y eh n z
+2	[YENTA]	y eh n t ah
+2	[YENTAS]	y eh n t ah z
+2	[YENTE]	y eh n t iy
+2	[YENTES]	y eh n t iy z
+2	[YEOMAN]	y ow m ah n
+2	[YEOMANLY]	y eh m ah n l iy
+2	[YEOMANRIES]	y ow m ah n r ih z
+2	[YEOMANRY]	y ow m ah n r iy
+2	[YEOMEN]	y ow m ah n
+2	[YEOW]	y aw
+2	[YEP]	y eh p
+2	[YEPS]	y eh p s
+2	[YER]	y er
+2	[YERBA]	y er b ah
+2	[YERBAS]	y er b ah z
+2	[YERK]	y er k
+2	[YERKED]	y er k t
+2	[YERKING]	y er k ih ng
+2	[YERKS]	y er k s
+2	[YES]	y eh s
+2	[YESES]	y eh s ih z
+2	[YESHIVA]	y ih sh iy v ah
+2	[YESHIVAH]	y eh sh iy v ah
+2	[YESHIVAHS]	y eh sh iy v ah z
+2	[YESHIVAS]	y eh sh iy v ah s
+2	[YESHIVOT]	y iy sh iy v aa t
+2	[YESHIVOTH]	y iy sh iy v aa th
+2	[YESSED]	y eh s t
+2	[YESSES]	y eh s ih z
+2	[YESSING]	y eh s ih ng
+2	[YESSIR]	y eh s er
+2	[YESSIREE]	y eh s ih r iy
+2	[YESSUM]	y eh s m
+2	[YESTER]	y eh s t er
+2	[YESTERDAY]	y eh s t er d ey
+2	[YESTERDAYS]	y eh s t er d ey z
+2	[YESTEREVE]	y eh s t er v ey
+2	[YESTEREVES]	y eh s t er v iy s
+2	[YESTERN]	y eh s t er n
+2	[YESTERNIGHT]	y eh s t ah n ay t
+2	[YESTERNIGHTS]	y eh s t er n ih t s
+2	[YESTERYEAR]	y eh s t er y ih r
+2	[YESTERYEARS]	y eh s t er y eh r z
+2	[YESTREEN]	y eh s t r iy n
+2	[YESTREENS]	y eh s t r iy n z
+2	[YET]	y eh t
+2	[YETI]	y eh t iy
+2	[YETIS]	y eh t iy z
+2	[YETT]	y eh t
+2	[YETTS]	y eh t s
+2	[YEUK]	y uw k
+2	[YEUKED]	y uw k t
+2	[YEUKING]	y uw k ih ng
+2	[YEUKS]	y uw k s
+2	[YEUKY]	y uw k iy
+2	[YEW]	y uw
+2	[YEWS]	y uw z
+2	[YEZ]	y eh z
+2	[YIELD]	y iy l d
+2	[YIELDABLE]	y eh l ah d ah b ah l
+2	[YIELDED]	y iy l d ih d
+2	[YIELDER]	y iy l d er
+2	[YIELDERS]	y iy l d er z
+2	[YIELDING]	y iy l d ih ng
+2	[YIELDINGNESS]	y eh l d ih n s ih z
+2	[YIELDINGNESSES]	y eh l ih d n ay z ah z
+2	[YIELDS]	y iy l d z
+2	[YIKES]	y ay k s
+2	[YILL]	y ih l
+2	[YILLS]	y ih l z
+2	[YIN]	y ih n
+2	[YINCE]	y ih n s
+2	[YINGYANG]	y ih ng g iy ae ng
+2	[YINGYANGS]	y ih ng g ah n z
+2	[YINS]	y ih n
+2	[YIP]	y ih p
+2	[YIPE]	y ay p
+2	[YIPES]	y ay p s
+2	[YIPPED]	y ih p t
+2	[YIPPEE]	y ih p iy
+2	[YIPPIE]	y ih p iy
+2	[YIPPIES]	y ih p iy z
+2	[YIPPING]	y ih p ih ng
+2	[YIPS]	y ih p s
+2	[YIRD]	y ih r d
+2	[YIRDS]	y er d ih s t
+2	[YIRR]	y ih r
+2	[YIRRED]	y ih r d
+2	[YIRRING]	y ih r ih ng
+2	[YIRRS]	y ih r z
+2	[YIRTH]	y er th
+2	[YIRTHS]	y er th s
+2	[YLEM]	iy l eh m
+2	[YLEMS]	y eh l ah m z
+2	[YO]	y ow
+2	[YOB]	y aa b
+2	[YOBBERIES]	y aa b er iy z
+2	[YOBBERY]	y aa b er iy
+2	[YOBBIER]	y aa b iy er
+2	[YOBBIEST]	y aa b iy ah s t
+2	[YOBBISH]	y aa b ih sh
+2	[YOBBISHNESS]	y aa b ih sh n ah s
+2	[YOBBISHNESSES]	y aa b ih sh n iy s
+2	[YOBBO]	y aa b ow
+2	[YOBBOES]	y uw b ow z
+2	[YOBBOS]	y aa b ow z
+2	[YOBBY]	y aa b iy
+2	[YOBS]	y ao b z
+2	[YOCK]	y aa k
+2	[YOCKED]	y aa k t
+2	[YOCKING]	y aa k ih ng
+2	[YOCKS]	y aa k s
+2	[YOCTOSECOND]	y aa k ah t ah s k ah n d
+2	[YOCTOSECONDS]	y ow k t ow s eh k ah n d z
+2	[YOD]	y aa d
+2	[YODEL]	y ow d ah l
+2	[YODELED]	y ow d ah l d
+2	[YODELER]	y ow d ah l er
+2	[YODELERS]	y ow d ah l er z
+2	[YODELING]	y ow d ah l ih ng
+2	[YODELLED]	y ow d l d
+2	[YODELLER]	y ow d l ah r
+2	[YODELLERS]	y ow d l ah z
+2	[YODELLING]	y ow d ah l ih ng
+2	[YODELS]	y ow d l z
+2	[YODH]	y aa d
+2	[YODHS]	y aa d z
+2	[YODLE]	y aa d ah l
+2	[YODLED]	y aa d ah l
+2	[YODLER]	y ow d ah l er
+2	[YODLERS]	y ow d l er z
+2	[YODLES]	y ow d ah l z
+2	[YODLING]	y aa d ah l ih ng
+2	[YODS]	y aa d z
+2	[YOGA]	y ow g ah
+2	[YOGAS]	y ow g ah z
+2	[YOGEE]	y aa g iy
+2	[YOGEES]	y ah g iy z
+2	[YOGH]	y aa g
+2	[YOGHOURT]	y aa g ah t
+2	[YOGHOURTS]	y ao g ah t s
+2	[YOGHS]	y aa k s
+2	[YOGHURT]	y aa g ah t
+2	[YOGHURTS]	y ao g ah t s
+2	[YOGI]	y ow g iy
+2	[YOGIC]	y ow g ih k
+2	[YOGIN]	y aa g ih n
+2	[YOGINI]	y ow g ih n iy
+2	[YOGINIS]	y ow g ih n ah n z
+2	[YOGINS]	y aa g ih n z
+2	[YOGIS]	y ow g ih z
+2	[YOGISM]	y ow g ih z ah m
+2	[YOGISMS]	y ow g ih z ah m z
+2	[YOGOURT]	y ow g ah t
+2	[YOGOURTS]	y aa g ao r t s
+2	[YOGURT]	y ow g er t
+2	[YOGURTS]	y ao g ah t s
+2	[YOHIMBE]	y ow hh ih m b
+2	[YOHIMBES]	y ow hh ih z ah m
+2	[YOHIMBINE]	y ow hh ih m b iy n
+2	[YOHIMBINES]	y ow hh ih m b ay n z
+2	[YOICKS]	y oy k s
+2	[YOK]	y aa k
+2	[YOKE]	y ow k
+2	[YOKED]	y ow k t
+2	[YOKEFELLOW]	y uw k ih f eh l ow
+2	[YOKEFELLOWS]	y uw k ah f eh l ow z
+2	[YOKEL]	y ow k eh l
+2	[YOKELESS]	y ow k eh l ah s
+2	[YOKELISH]	y ow k ah l ih sh
+2	[YOKELS]	y ow k ah l z
+2	[YOKEMATE]	y ow k ah m ey t
+2	[YOKEMATES]	y ow k ah m ey t s
+2	[YOKES]	y ow k s
+2	[YOKING]	y ow k ih ng
+2	[YOKOZUNA]	y ow k ah z uw n ah
+2	[YOKOZUNAS]	y ow k ah z uw n ah z
+2	[YOKS]	y aa k s
+2	[YOLK]	y ow k
+2	[YOLKED]	y ow l k t
+2	[YOLKIER]	y ow k l iy er
+2	[YOLKIEST]	y ow l k iy s t
+2	[YOLKLESS]	y aa l k ah l z
+2	[YOLKS]	y ow k s
+2	[YOLKY]	y ow k l iy
+2	[YOM]	y aa m
+2	[YOMIM]	y aa m ah m
+2	[YOMP]	y aa m p
+2	[YOMPED]	y aa m p t
+2	[YOMPING]	y aa m p ih ng
+2	[YOMPS]	y aa m p s
+2	[YON]	y aa n
+2	[YOND]	y aa n d
+2	[YONDER]	y aa n d er
+2	[YONDERS]	y aa n d er z
+2	[YONI]	y ow n iy
+2	[YONIC]	y ow n ih k
+2	[YONIS]	y aa n ih s
+2	[YONKER]	y aa ng k er
+2	[YONKERS]	y aa ng k er z
+2	[YONKS]	y aa ng k s
+2	[YOOF]	y uw f
+2	[YOOFS]	y uw f s
+2	[YORE]	y ao r
+2	[YORES]	y ao r z
+2	[YOTTABYTE]	y aa t ah b ay t
+2	[YOTTABYTES]	y aa t ah t ih b z
+2	[YOU]	y uw
+2	[YOUNG]	y ah ng
+2	[YOUNGBERRIES]	y ah ng b r iy z
+2	[YOUNGBERRY]	y ah ng b eh r iy
+2	[YOUNGBLOOD]	y ah ng b l ah d
+2	[YOUNGBLOODS]	y ah ng b l ah d
+2	[YOUNGER]	y ah ng g er
+2	[YOUNGERS]	y ah ng g er z
+2	[YOUNGEST]	y ah ng g ah s t
+2	[YOUNGISH]	y ay ng ih sh
+2	[YOUNGLING]	y ah ng l ih ng
+2	[YOUNGLINGS]	y ah ng g ah l ih ng z
+2	[YOUNGNESS]	y ah n g n ah s
+2	[YOUNGNESSES]	y ah n g n ah s ah s
+2	[YOUNGS]	y ah ng z
+2	[YOUNGSTER]	y ah ng s t er
+2	[YOUNGSTERS]	y ah ng s t er z
+2	[YOUNKER]	y ah ng k er
+2	[YOUNKERS]	y ah ng k er z
+2	[YOUPON]	y uw p ao n
+2	[YOUPONS]	y uw p aa n z
+2	[YOUR]	y ao r
+2	[YOURN]	y ao r n
+2	[YOURS]	y uh r z
+2	[YOURSELF]	y er s eh l f
+2	[YOURSELVES]	y uh r s eh l v z
+2	[YOUS]	y uw s
+2	[YOUSE]	y aw s
+2	[YOUTH]	y uw th
+2	[YOUTHEN]	y uw th ah n
+2	[YOUTHENED]	y ah th ah n d
+2	[YOUTHENING]	y ah dh ah n ih ng
+2	[YOUTHENS]	y ah th ah n z
+2	[YOUTHFUL]	y uw th f ah l
+2	[YOUTHFULLY]	y uw th f ah l iy
+2	[YOUTHFULNESS]	y uw th f ah l n ah s
+2	[YOUTHFULNESSES]	y uw th f ah n g ih l z ah n z
+2	[YOUTHQUAKE]	y uw th k w ey k
+2	[YOUTHQUAKES]	y uw th k w aa k s
+2	[YOUTHS]	y uw dh z
+2	[YOW]	y aw
+2	[YOWE]	y aw
+2	[YOWED]	y ow d
+2	[YOWES]	y ow z
+2	[YOWIE]	y aw w iy
+2	[YOWIES]	y ow iy z
+2	[YOWING]	y ow ih ng
+2	[YOWL]	y aw l
+2	[YOWLED]	y aw l d
+2	[YOWLER]	y uw l er
+2	[YOWLERS]	y uw l er z
+2	[YOWLING]	y aw l ih ng
+2	[YOWLS]	y aw l z
+2	[YOWS]	y ow z
+2	[YOWZA]	y uw z ah
+2	[YPERITE]	iy p ah r ay t
+2	[YPERITES]	p eh r ah t iy z
+2	[YTTERBIA]	t er b iy y ah
+2	[YTTERBIAS]	t er b ey r iy ah s
+2	[YTTERBIC]	ih t er r b ih k
+2	[YTTERBIUM]	ih t er b iy ah m
+2	[YTTERBIUMS]	t er b ih ch er ah m z
+2	[YTTERBOUS]	t ih b er ah s
+2	[YTTRIA]	y ih t r iy ah
+2	[YTTRIAS]	y ih t r iy ah z
+2	[YTTRIC]	ih t r ih k
+2	[YTTRIUM]	ih t r iy ah m
+2	[YTTRIUMS]	t ih r iy ah m z
+2	[YUAN]	y uw aa n
+2	[YUANS]	y uw ah n z
+2	[YUCA]	y uw k ah
+2	[YUCAS]	y uw k ah s
+2	[YUCCA]	y ah k ah
+2	[YUCCAS]	y uw k ah z
+2	[YUCCH]	y ah ch
+2	[YUCH]	y ah ch
+2	[YUCK]	y ah k
+2	[YUCKED]	y ah k t
+2	[YUCKIER]	y ah k iy er
+2	[YUCKIEST]	y ah k iy ah s t
+2	[YUCKINESS]	y ah k iy n ah s
+2	[YUCKINESSES]	y uw k ih n iy s ah z
+2	[YUCKING]	y ah k ih ng
+2	[YUCKS]	y ah k s
+2	[YUCKY]	y ah k iy
+2	[YUGA]	y uw g ah
+2	[YUGAS]	y uw g ah z
+2	[YUK]	y ah k
+2	[YUKATA]	y uw k aa t ah
+2	[YUKATAS]	y uw k aa t ah s
+2	[YUKE]	y uw k
+2	[YUKED]	y uw k t
+2	[YUKES]	y uw k s
+2	[YUKING]	y uw k ih ng
+2	[YUKKED]	y ah k t
+2	[YUKKIER]	y ah k iy k
+2	[YUKKIEST]	y ah k iy ah s t
+2	[YUKKING]	y ah k ih ng
+2	[YUKKY]	y ah k iy
+2	[YUKS]	y ah k s
+2	[YULAN]	y ah l ah n
+2	[YULANS]	y uw l ah n z
+2	[YULE]	y uw l
+2	[YULES]	y uw l z
+2	[YULETIDE]	y uw l t ay d
+2	[YULETIDES]	y uw l t ay d z
+2	[YUM]	y ah m
+2	[YUMMIER]	y ah m iy er
+2	[YUMMIES]	y ah m iy z
+2	[YUMMIEST]	y ah m iy ah s t
+2	[YUMMINESS]	y ah m ah n ah s
+2	[YUMMINESSES]	y ah m ih n ah s
+2	[YUMMY]	y ah m iy
+2	[YUP]	y ah p
+2	[YUPON]	y uw p aa n
+2	[YUPONS]	y uw p aa n z
+2	[YUPPIE]	y ah p iy
+2	[YUPPIEDOM]	y uw p iy d ey m ah
+2	[YUPPIEDOMS]	y uw p iy d iy ah m z
+2	[YUPPIEISH]	y ah p ih sh ih m
+2	[YUPPIES]	y ah p iy z
+2	[YUPPIFICATION]	y uw p ih f ih k ey sh ah n
+2	[YUPPIFICATIONS]	y uw p ih f ih k ey sh ah n z
+2	[YUPPIFIED]	y ah p ih f ay d
+2	[YUPPIFIES]	y ah p ah f ay z
+2	[YUPPIFY]	y ah p ih f ay
+2	[YUPPIFYING]	y ah p ah f ay ih ng
+2	[YUPPY]	y ah p iy
+2	[YUPPYDOM]	y ah p ih d ay m
+2	[YUPPYDOMS]	y ah p ih d ay m z
+2	[YUPS]	y ah p s
+2	[YURT]	y uh r t
+2	[YURTA]	y uh r t ah
+2	[YURTS]	y er t s
+2	[YUTZ]	y ah t s
+2	[YUTZES]	y ah t s iy z
+2	[YUZU]	y uw z uw
+2	[YUZUS]	y uw z ah s
+2	[YWIS]	w ih z

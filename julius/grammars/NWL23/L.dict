@@ -1,0 +1,5836 @@
+0	[<s>]	sil
+1	[</s>]	sil
+2	[LA]	l aa
+2	[LAAGER]	l aa g ah
+2	[LAAGERED]	l ey jh er d
+2	[LAAGERING]	l ey g er ih ng
+2	[LAAGERS]	l aa g ah z
+2	[LAARI]	l aa r iy
+2	[LAARIS]	l aa r ih s
+2	[LAB]	l ae b
+2	[LABANOTATION]	l ey b ah n ow t ey sh ah n
+2	[LABANOTATIONS]	l ae b ah n ey sh ah n z
+2	[LABARA]	l aa b aa r ah
+2	[LABARUM]	l ae b ah r ah m
+2	[LABARUMS]	l aa b er ah m z
+2	[LABDANUM]	l ae b d ah n ah m
+2	[LABDANUMS]	l ae b d ah n ah m z
+2	[LABEL]	l ey b ah l
+2	[LABELABLE]	l ey b ah l ah b ah l
+2	[LABELED]	l ey b ah l d
+2	[LABELER]	l ey b l er
+2	[LABELERS]	l ey b ah l er z
+2	[LABELING]	l ey b ah l ih ng
+2	[LABELLA]	l ah b eh l ah
+2	[LABELLATE]	l ae b ah l ey t
+2	[LABELLED]	l ey b ah l d
+2	[LABELLER]	l ey b ah l er
+2	[LABELLERS]	l ey b ah l er z
+2	[LABELLING]	l ey b ah l ih ng
+2	[LABELLOID]	l ey b ah l d
+2	[LABELLUM]	l ah b eh l ah m
+2	[LABELMATE]	l ey b ah m ah l t
+2	[LABELMATES]	l ey b ah m ah l t s
+2	[LABELS]	l ey b ah l z
+2	[LABIA]	l ey b iy ah
+2	[LABIAL]	l ey b iy ah l
+2	[LABIALITIES]	l ae b iy ah l ey t iy z
+2	[LABIALITY]	l ae b iy ah l ay t iy
+2	[LABIALIZATION]	l ae b iy ah l ey sh ah n ih s
+2	[LABIALIZATIONS]	l ae b iy ah l ah z ey sh ah n z
+2	[LABIALIZE]	l ey b ah l ay z
+2	[LABIALIZED]	l ey b ah l ay z d
+2	[LABIALIZES]	l ey b ah l ay z ih z
+2	[LABIALIZING]	l ey b ah l ay z ih ng
+2	[LABIALLY]	l ey b iy ah l iy
+2	[LABIALS]	l ey b iy ah l z
+2	[LABIATE]	l ey b iy ah t
+2	[LABIATED]	l ae b iy ey t ih d
+2	[LABIATES]	l ae b iy ah t s
+2	[LABILE]	l ey b ay l
+2	[LABILITIES]	l aa b ih l ah t iy z
+2	[LABILITY]	l ah b ih l ih t iy
+2	[LABIODENTAL]	l ey b iy ow d eh n t ah l
+2	[LABIODENTALS]	l ae b iy aa t ah n ah d ah n
+2	[LABIOVELAR]	l aa b iy aa v l er
+2	[LABIOVELARS]	l ae b y ah v ae l z
+2	[LABIUM]	l ey b iy ah m
+2	[LABOR]	l ey b er
+2	[LABORATORIES]	l ae b r ah t ao r iy z
+2	[LABORATORY]	l ae b r ah t ao r iy
+2	[LABORED]	l ey b er d
+2	[LABOREDLY]	l ey b er d l iy
+2	[LABORER]	l ey b er er
+2	[LABORERS]	l ey b er er z
+2	[LABORING]	l ey b er ih ng
+2	[LABORINGLY]	l ae b er ih ng l iy
+2	[LABORIOUS]	l ah b ao r iy ah s
+2	[LABORIOUSLY]	l ah b ao r iy ah s l iy
+2	[LABORIOUSNESS]	l ey b er iy ah n s ah z
+2	[LABORIOUSNESSES]	l ah b ao r iy ah n s ah z
+2	[LABORITE]	l ae b r ah ay t
+2	[LABORITES]	l ae b r ah t ay z
+2	[LABORS]	l ey b er z
+2	[LABORSAVING]	l ae b er s v ae ng
+2	[LABOUR]	l ey b er
+2	[LABOURATORIES]	l ae b r ah t ao r iy z
+2	[LABOURATORY]	l ae b r ah t ao r iy
+2	[LABOURED]	l ey b er d
+2	[LABOURER]	l ey b ah r ah
+2	[LABOURERS]	l ey b ah ah z
+2	[LABOURING]	l ey b ah r ih ng
+2	[LABOURINGLY]	l ah b ao r ih ng l iy
+2	[LABOURIOUS]	l ah b uh r iy ah s
+2	[LABOURIOUSLY]	l ah b uh r iy ah s l iy
+2	[LABOURIOUSNESS]	l ey b er iy ah s n ah s
+2	[LABOURITE]	l ey b ah r ay t
+2	[LABOURITES]	l ey b ah r ay t s
+2	[LABOURS]	l ey b er z
+2	[LABRA]	l aa b r ah
+2	[LABRADOODLE]	l ae b r ah d uw d l
+2	[LABRADOODLES]	l ae b r ah d uw d ah l z
+2	[LABRADOR]	l ae b r ah d ao r
+2	[LABRADORITE]	l ae b r ah d ao r ay t
+2	[LABRADORITES]	l ae b r ah d ao t er z
+2	[LABRADORS]	l ae b r ah d ao r z
+2	[LABRAL]	l ae b r ah l
+2	[LABRET]	l ey b r ih t
+2	[LABRETS]	l ah b r eh t s
+2	[LABROID]	l ah b r oy d
+2	[LABROIDS]	l ah b r oy d z
+2	[LABRUM]	l ey b r ah m
+2	[LABRUMS]	l aa b r ah m z
+2	[LABRUSCA]	l ah b r ah s k ah
+2	[LABRUSCAS]	l ah b r ah s k ah s
+2	[LABS]	l ae b z
+2	[LABURNUM]	l ah b er n ah m
+2	[LABURNUMS]	l ah b er n ah m z
+2	[LABYRINTH]	l ae b er ih n th
+2	[LABYRINTHIAN]	l ae b ah r ih n th iy eh n
+2	[LABYRINTHINE]	l ae b er ih n th iy n
+2	[LABYRINTHODONT]	l ae b er ey n th ah n t
+2	[LABYRINTHODONTS]	l ey b r ih th n ey sh ah n d
+2	[LABYRINTHS]	l ae b er ih n th s
+2	[LAC]	l ae k
+2	[LACCOLITH]	l ae k ah l ih th
+2	[LACCOLITHIC]	l ae k ah l ih th ih k
+2	[LACCOLITHS]	l ae k ah l ih th s
+2	[LACE]	l ey s
+2	[LACED]	l ey s t
+2	[LACELESS]	l ey s l ah s
+2	[LACELIKE]	l ey s l ay k
+2	[LACEMAKER]	l ey s m ey k er
+2	[LACEMAKERS]	l ey s m ey k er z
+2	[LACEMAKING]	l ey s m ey k ih ng
+2	[LACEMAKINGS]	l ey s m ey k ih ng z
+2	[LACER]	l ey s er
+2	[LACERABLE]	l ey s er ah b ah l
+2	[LACERATE]	l ae s er ey t
+2	[LACERATED]	l ae s ah r ey t ih d
+2	[LACERATES]	l ae s ah r ey t s
+2	[LACERATING]	l ae s ah r ey t ih ng
+2	[LACERATION]	l ae s er ey sh ah n
+2	[LACERATIONS]	l ae s er ey sh ah n z
+2	[LACERATIVE]	l ae s ah r ah t ih v
+2	[LACERS]	l ey s er z
+2	[LACERTIAN]	l ah s ah t ih ah n
+2	[LACERTIANS]	l aa s ch eh r ah n z
+2	[LACERTID]	l ae k er t s ih d
+2	[LACERTIDS]	l ae k er t s ih d
+2	[LACERTILIAN]	l aa s k er ey sh ah n ah l
+2	[LACERTILIANS]	l aa s k er ey sh ah n ah l z
+2	[LACERTINE]	l aa s t r eh n t iy
+2	[LACERTINES]	l ae k er t ay n z
+2	[LACES]	l ey s ah z
+2	[LACEWING]	l ey s w ih ng
+2	[LACEWINGS]	l ey s w ih ng z
+2	[LACEWOOD]	l ey s w uh d
+2	[LACEWOODS]	l ey s w uh d z
+2	[LACEWORK]	l ey s w er k
+2	[LACEWORKS]	l ey s w er k s
+2	[LACEY]	l ey s iy
+2	[LACHES]	l ae ch ih z
+2	[LACHESES]	l ae k ah s iy z
+2	[LACHRYMAL]	l ae k r ih m ah l
+2	[LACHRYMALS]	k ae l r iy m ae z ah m
+2	[LACHRYMATOR]	l ae k r iy m ey t er
+2	[LACHRYMATORS]	l ae k r iy m ey t er z
+2	[LACHRYMOSE]	l ae k r iy m ow z
+2	[LACHRYMOSELY]	k ae l r iy m ah s iy ah m
+2	[LACHRYMOSITIES]	l ae k r iy m ey sh ah m z iy
+2	[LACHRYMOSITY]	l ae k r iy m ey sh ah m iy
+2	[LACIER]	l ey s ih ah r
+2	[LACIEST]	l ey s ih ih s t
+2	[LACILY]	l ae s ah l iy
+2	[LACINESS]	l ey s n ah s
+2	[LACINESSES]	l ah sh iy n ah s ih z
+2	[LACING]	l ey s ih ng
+2	[LACINGS]	l ey s ih ng z
+2	[LACINIATE]	l ah s ih n iy ah t
+2	[LACINIATED]	l ah s ih n iy ey t ih d
+2	[LACINIATION]	l ae s ih n y ey sh ah n
+2	[LACINIATIONS]	l ae s iy n iy ey sh ah n z
+2	[LACK]	l ae k
+2	[LACKADAISICAL]	l ae k ah d ey z ih k ah l
+2	[LACKADAISICALLY]	l ae k ah d ey z ih k l ih
+2	[LACKADAY]	l ae k ah d ey
+2	[LACKED]	l ae k t
+2	[LACKER]	l ae k er
+2	[LACKERED]	l ae k er d
+2	[LACKERING]	l ae k er ih ng
+2	[LACKERS]	l ae k er z
+2	[LACKEY]	l ae k iy
+2	[LACKEYED]	l ae k iy d
+2	[LACKEYING]	l ae k iy ih ng
+2	[LACKEYS]	l ae k iy z
+2	[LACKING]	l ae k ih ng
+2	[LACKLUSTER]	l ae k l ah s t er
+2	[LACKLUSTERS]	l ae k l ah s t er z
+2	[LACKLUSTRE]	l ae k l aw s t er
+2	[LACKS]	l ae k s
+2	[LACONIC]	l aa k aa n ih k
+2	[LACONICALLY]	l ah k ao n ih k l ih
+2	[LACONICISM]	l ah k ao n ih s ih z ah m
+2	[LACONICISMS]	l ah k ao n ih s ih z ah m z
+2	[LACONISM]	l ae k ah n ih z ah m
+2	[LACONISMS]	l ae k ah n ih z ah m z
+2	[LACQUER]	l ae k er
+2	[LACQUERED]	l ae k er d
+2	[LACQUERER]	l ae k er iy er
+2	[LACQUERERS]	l ae k er iy z er
+2	[LACQUERING]	l ae k ah r ih ng
+2	[LACQUERS]	l ae k ah z
+2	[LACQUERWARE]	l ae k ah w eh
+2	[LACQUERWARES]	l ae k er w eh r z
+2	[LACQUERWORK]	l ae k w er k er
+2	[LACQUERWORKS]	l ae k w er k er z
+2	[LACQUEY]	l ae k iy
+2	[LACQUEYED]	l ae k y uw d
+2	[LACQUEYING]	l ae k w ih jh ih ng
+2	[LACQUEYS]	l ae k iy z
+2	[LACRIMAL]	l ae k r ih m ah l
+2	[LACRIMALS]	k ae l r ih m ah z
+2	[LACRIMATION]	l ae k r ih m ey sh ah n
+2	[LACRIMATIONS]	l ae k r ih m ey sh ah n z
+2	[LACRIMATOR]	l ae k r ih m ey t er
+2	[LACRIMATORS]	l ae k r ih m ey t er z
+2	[LACROSSE]	l ah k r ao s
+2	[LACROSSES]	l ah k r ao s ih z
+2	[LACRYMAL]	k ae l r iy m aa r
+2	[LACRYMALS]	k ae l r iy m ae z ah m
+2	[LACS]	l ae k s
+2	[LACTALBUMIN]	l ae k t ah l m b ey n
+2	[LACTALBUMINS]	l ae k t ah l ah m b eh n z
+2	[LACTAM]	l ae k t ae m
+2	[LACTAMS]	l ae k t ae m z
+2	[LACTARY]	l ae k t ah r iy
+2	[LACTASE]	l ae k t ey s
+2	[LACTASES]	l ae k t ey s ih z
+2	[LACTATE]	l ae k t ey t
+2	[LACTATED]	l ae k t ey t ih d
+2	[LACTATES]	l ae k t ey t s
+2	[LACTATING]	l ae k t ey t ih ng
+2	[LACTATION]	l ae k t ey sh ah n
+2	[LACTATIONAL]	l ae k t ey sh ah n ah l
+2	[LACTATIONS]	l ae k t ey sh ah n z
+2	[LACTEAL]	l ae k t iy l
+2	[LACTEALLY]	l ae k t iy ah l iy
+2	[LACTEALS]	l ae k t iy l z
+2	[LACTEAN]	l ae k t iy n
+2	[LACTEOUS]	l ae k t iy ah s
+2	[LACTIC]	l ae k t ih k
+2	[LACTIFEROUS]	l ae k t ah f ao r ah s
+2	[LACTITOL]	k ae l t ih t ow l
+2	[LACTITOLS]	l ae k t ah t ow l z
+2	[LACTOBACILLI]	l ae k t ah b ah l ey sh iy
+2	[LACTOBACILLUS]	l ae k t ow b ah s ih l ah s
+2	[LACTOGENIC]	l ae k t ah jh ah b ih n k
+2	[LACTOGLOBULIN]	l ae k t ah g ah b l ah ng
+2	[LACTOGLOBULINS]	l ae k t g ow l g iy n z
+2	[LACTOMETER]	l ae k t ah m ow t er
+2	[LACTOMETERS]	l ae k t ah m ow t er z
+2	[LACTONE]	l ae k t ow n
+2	[LACTONES]	l ae k t ow n z
+2	[LACTONIC]	l ae k t ah n ih k
+2	[LACTOPROTEIN]	l ae k t ow p r ow t ih n s
+2	[LACTOPROTEINS]	l ae k t ow p r ow t ah n s
+2	[LACTOSE]	l ae k t ow s
+2	[LACTOSES]	l ae k t ow s ah z
+2	[LACTULOSE]	l ae k t y uh l ow z
+2	[LACTULOSES]	l ae k t ah l ow z uw l z
+2	[LACUNA]	l ah k uw n ah
+2	[LACUNAE]	l ah k uw n iy
+2	[LACUNAL]	l ae k y ah n ah l
+2	[LACUNAR]	l ah k uw n er
+2	[LACUNARIA]	l ae k y uh n eh ah r iy ah
+2	[LACUNARS]	l ae k y ah n er z
+2	[LACUNARY]	l ae k y ah n eh r iy
+2	[LACUNAS]	l ah k y uw n ah z
+2	[LACUNATE]	l ae k y ah n ah t
+2	[LACUNE]	l ah k uw n
+2	[LACUNES]	l aa k uw n iy z
+2	[LACUNOSE]	l aa k uw n ow s iy
+2	[LACUSTRINE]	l ah k ah s t r ih n
+2	[LACY]	l ey s iy
+2	[LAD]	l ae d
+2	[LADANUM]	l ae d ah n ah m
+2	[LADANUMS]	l aa d aa n ah m z
+2	[LADDER]	l ae d er
+2	[LADDERBACK]	l ae d er b ae k
+2	[LADDERBACKS]	l ae d er b ae k s
+2	[LADDERED]	l ae d ah d
+2	[LADDERING]	l ae d ah ih ng
+2	[LADDERLIKE]	l ae d er l ay k
+2	[LADDERS]	l ae d er z
+2	[LADDIE]	l ae d iy
+2	[LADDIER]	l ae d y er
+2	[LADDIES]	l ae d ih z
+2	[LADDIEST]	l ae d iy ah s t
+2	[LADDISH]	l ae d ih sh
+2	[LADDISHLY]	l ae d ih sh l iy
+2	[LADDISHNESS]	l ae d ih sh n ah s
+2	[LADDISHNESSES]	l ae d ih sh n ah s
+2	[LADDISM]	l ae d ih z ah m
+2	[LADDISMS]	l ae d ah s m z
+2	[LADDY]	l ae d iy
+2	[LADE]	l ey d
+2	[LADED]	l ey d ih d
+2	[LADEN]	l ey d ah n
+2	[LADENED]	l ey d ah n d
+2	[LADENING]	l ey d ah n ih ng
+2	[LADENS]	l ey d ah n z
+2	[LADER]	l ey d er
+2	[LADERS]	l ey d er z
+2	[LADES]	l ey d z
+2	[LADHOOD]	l ae d hh uh d
+2	[LADHOODS]	l ae d hh uh d z
+2	[LADIES]	l ey d iy z
+2	[LADING]	l ey d ih ng
+2	[LADINGS]	l ey d ih ng z
+2	[LADINO]	l ah d iy n ow
+2	[LADINOS]	l aa d iy n ow z
+2	[LADLE]	l ey d ah l
+2	[LADLED]	l ey d ah l d
+2	[LADLEFUL]	l ae d l ah f ah l
+2	[LADLEFULS]	l ae d l ah f ah l z
+2	[LADLER]	l ey d l er
+2	[LADLERS]	l ey d l er z
+2	[LADLES]	l ey d ah l z
+2	[LADLING]	l ey d l ih ng
+2	[LADRON]	l ae d r ah n
+2	[LADRONE]	l aa d r ow n iy
+2	[LADRONES]	l aa d r ow n eh s
+2	[LADRONS]	l aa d r ah n z
+2	[LADS]	l ae d z
+2	[LADY]	l ey d iy
+2	[LADYBIRD]	l ey d iy b er d
+2	[LADYBIRDS]	l ey d ih b er d z
+2	[LADYBUG]	l ey d iy b ah g
+2	[LADYBUGS]	l ey d iy b ah g z
+2	[LADYFINGER]	l ey d iy f ih ng g er
+2	[LADYFINGERS]	l ey d ah f ih ng z
+2	[LADYFISH]	l ey d ah f ih sh
+2	[LADYFISHES]	l ae d ah f ay z ih z
+2	[LADYHOOD]	l ey d iy hh uh d
+2	[LADYHOODS]	l ey d hh uh d z
+2	[LADYISH]	l ey d iy ih sh
+2	[LADYKIN]	l ey d ih k ih n
+2	[LADYKINS]	l ey d ah k ah n z
+2	[LADYLIKE]	l ey d iy l ay k
+2	[LADYLOVE]	l ey d iy l ay v
+2	[LADYLOVES]	l ae d ah l aa v z
+2	[LADYNESS]	l ey d iy n ah s
+2	[LADYNESSES]	l ey d iy n ah s ah z
+2	[LADYPALM]	l ae d ih p l ae m
+2	[LADYPALMS]	l ae d ih p l ae m z
+2	[LADYSHIP]	l ey d iy sh ih p
+2	[LADYSHIPS]	l ey d ih sh ih p s
+2	[LAETRILE]	l eh t r ih l
+2	[LAETRILES]	l eh t r ah l z
+2	[LAEVO]	l ey v ow
+2	[LAEVOROTATORY]	l eh v er aa t ah r iy
+2	[LAEVULOSE]	l ah v uw s ow v
+2	[LAEVULOSES]	l eh v ah s ow l z
+2	[LAG]	l ae g
+2	[LAGAN]	l ae g ah n
+2	[LAGANS]	l aa g aa n z
+2	[LAGEND]	l ey jh ah n d
+2	[LAGENDS]	l ey jh ah n d z
+2	[LAGER]	l aa g er
+2	[LAGERED]	l ey jh er d
+2	[LAGERING]	l ey jh er ih ng
+2	[LAGERS]	l aa g ah z
+2	[LAGGARD]	l ae g er d
+2	[LAGGARDLY]	l ae g er d r iy
+2	[LAGGARDNESS]	l ae g er d n ah s
+2	[LAGGARDNESSES]	l ae g er d n ah s ah z
+2	[LAGGARDS]	l ae g er d z
+2	[LAGGED]	l ae g d
+2	[LAGGER]	l ae g er
+2	[LAGGERS]	l ae g er z
+2	[LAGGIER]	l ae g iy er
+2	[LAGGIEST]	l ae g iy ah s t
+2	[LAGGING]	l ae g ih ng
+2	[LAGGINGS]	l ae g ih ng z
+2	[LAGGY]	l ae g iy
+2	[LAGNAPPE]	l aa g n aa p iy
+2	[LAGNAPPES]	l ae g n ah p iy z
+2	[LAGNIAPPE]	l ae ng aa p
+2	[LAGNIAPPES]	l ae g n iy p ae s
+2	[LAGOMORPH]	l ae g ah m ao r f
+2	[LAGOMORPHS]	l ae g ah m ao r f s
+2	[LAGOON]	l ah g uw n
+2	[LAGOONAL]	l ae g ow l ah n
+2	[LAGOONS]	l ah g uw n z
+2	[LAGS]	l ae g z
+2	[LAGUNA]	l ah g uw n ah
+2	[LAGUNAS]	l ah g uw n ah z
+2	[LAGUNE]	l ah g uw n
+2	[LAGUNES]	l aa g w ah n z
+2	[LAH]	l aa
+2	[LAHAL]	l ey hh ah l
+2	[LAHALS]	l ey hh ah l z
+2	[LAHAR]	l aa hh aa r
+2	[LAHARS]	l aa hh er z
+2	[LAHS]	l aa s
+2	[LAIC]	l ey ih k
+2	[LAICAL]	l ey ih k ah l
+2	[LAICALLY]	l ey k ah l iy
+2	[LAICH]	l ey ch
+2	[LAICHS]	l ey k s
+2	[LAICISE]	l ey s ay z
+2	[LAICISED]	l ey s ah s t
+2	[LAICISES]	l ey s ay z ah z
+2	[LAICISING]	l ey s ih s ih ng
+2	[LAICISM]	l ey ih s ih z ah m
+2	[LAICISMS]	l ey s ih z ah m z
+2	[LAICIZATION]	l ey s iy ey t ah zh ah n
+2	[LAICIZATIONS]	l ey s iy ey t ah z iy n
+2	[LAICIZE]	l ey ih s ay z
+2	[LAICIZED]	l ey ih s ay z d
+2	[LAICIZES]	l ey ih s ay z ih z
+2	[LAICIZING]	l ey ih s ay z ih ng
+2	[LAICS]	l ey k s
+2	[LAID]	l ey d
+2	[LAIGH]	l ey
+2	[LAIGHS]	l ey z
+2	[LAIN]	l ey n
+2	[LAIR]	l eh r
+2	[LAIRAGE]	l eh r ih jh
+2	[LAIRAGES]	l eh r ih jh ih z
+2	[LAIRD]	l eh r d
+2	[LAIRDLY]	l eh r d l iy
+2	[LAIRDS]	l eh r d z
+2	[LAIRDSHIP]	l eh r d sh ih p
+2	[LAIRDSHIPS]	l eh r d sh ih p s
+2	[LAIRED]	l eh r d
+2	[LAIRIER]	l eh r iy er
+2	[LAIRIEST]	l eh r iy ah s t
+2	[LAIRING]	l eh r ih ng
+2	[LAIRS]	l eh r z
+2	[LAIRY]	l eh ah r iy
+2	[LAITANCE]	l ey t ah n s
+2	[LAITANCES]	l ey t ah n s ih z
+2	[LAITH]	l ey th
+2	[LAITHLY]	l ey th l iy
+2	[LAITIES]	l ey ah t ih z
+2	[LAITY]	l ey ah t iy
+2	[LAKE]	l ey k
+2	[LAKEBED]	l ey k b eh d
+2	[LAKEBEDS]	l ey k b eh d z
+2	[LAKED]	l ey k t
+2	[LAKEFILL]	l ey k f ih l
+2	[LAKEFILLS]	l ey k f ih l z
+2	[LAKEFRONT]	l ey k f r ah n t
+2	[LAKEFRONTS]	l ey k f r ah n t s
+2	[LAKEHEAD]	l ey k hh eh d
+2	[LAKEHEADS]	l ey k hh eh d z
+2	[LAKELAND]	l ey k l ah n d
+2	[LAKELANDS]	l ey k l ah n d z
+2	[LAKELIKE]	l ey k l ay k
+2	[LAKEPORT]	l ey k ao p r t
+2	[LAKEPORTS]	l ey k p ao r t s
+2	[LAKER]	l ey k er
+2	[LAKERS]	l ey k er z
+2	[LAKES]	l ey k s
+2	[LAKESHORE]	l ey k sh ao r
+2	[LAKESHORES]	l ey k hh aw z er
+2	[LAKESIDE]	l ey k s ay d
+2	[LAKESIDES]	l ey k s ay d z
+2	[LAKEVIEW]	l ey k v y uw
+2	[LAKEWARD]	l ey k w er d
+2	[LAKEWARDS]	l ey k w er d z
+2	[LAKH]	l aa k
+2	[LAKHS]	l aa k s
+2	[LAKIER]	l ey k iy er
+2	[LAKIEST]	l ey k iy ah s t
+2	[LAKING]	l ey k ih ng
+2	[LAKINGS]	l ey k ih ng z
+2	[LAKY]	l ey k iy
+2	[LALAPALOOZA]	l aa l aa p aa w ah s ah
+2	[LALAPALOOZAS]	l ah p ae l ah p ah z ah l
+2	[LALIQUE]	l ah l iy k
+2	[LALIQUES]	l ah l iy k s
+2	[LALL]	l ao l
+2	[LALLAN]	l ae l ah n
+2	[LALLAND]	l ae l ah n d
+2	[LALLANDS]	l ae l ah n d z
+2	[LALLANS]	l ae l ah n z
+2	[LALLATION]	l ah l ey sh ah n
+2	[LALLATIONS]	l ah l ey sh ah n z
+2	[LALLED]	l ae l d
+2	[LALLING]	l ae l ih ng
+2	[LALLS]	l ao l z
+2	[LALLYGAG]	l ae l iy g ae g
+2	[LALLYGAGGED]	l ae l ih jh ae g d
+2	[LALLYGAGGER]	l ae l iy g aa r d
+2	[LALLYGAGGERS]	l ae l iy g ae s er
+2	[LALLYGAGGING]	l ae l ih g ae ng d
+2	[LALLYGAGS]	l ae l iy g ae z
+2	[LAM]	l ae m
+2	[LAMA]	l aa m ah
+2	[LAMAS]	l aa m ah z
+2	[LAMASERIES]	l aa m ah s ah r ih z
+2	[LAMASERY]	l ah m aa s ah r iy
+2	[LAMB]	l ae m
+2	[LAMBADA]	l aa m b aa d ah
+2	[LAMBADAS]	l aa m b aa d ah z
+2	[LAMBAST]	l ae m b ae s t
+2	[LAMBASTE]	l ae m b ae s t
+2	[LAMBASTED]	l ae m b ae s t ih d
+2	[LAMBASTES]	l ae m b ae s t s
+2	[LAMBASTING]	l ae m b ey s t ih ng
+2	[LAMBASTS]	l ae m b ae s t s
+2	[LAMBDA]	l ae m d ah
+2	[LAMBDAS]	l ae m b ah z
+2	[LAMBDOID]	l ae m b oy d
+2	[LAMBED]	l ae m d
+2	[LAMBENCIES]	l ae m b ah n s iy z
+2	[LAMBENCY]	l ae m b ah n s ih
+2	[LAMBENT]	l ae m b ah n t
+2	[LAMBENTLY]	l ae m b ah n t l iy
+2	[LAMBER]	l ae m ah
+2	[LAMBERS]	l ae m b er z
+2	[LAMBERT]	l ae m b er t
+2	[LAMBERTS]	l ae m b er t s
+2	[LAMBIE]	l ae m b iy
+2	[LAMBIER]	l ae m b iy er
+2	[LAMBIES]	l ae m b iy z
+2	[LAMBIEST]	l ae m b iy ah s t
+2	[LAMBING]	l ae m ih ng
+2	[LAMBINGS]	l ae m ih ng z
+2	[LAMBKILL]	l ae m k b ih l
+2	[LAMBKILLS]	l ae m k b ih l z
+2	[LAMBKIN]	l ae m k ih n
+2	[LAMBKINS]	l ae m k ih n z
+2	[LAMBLIKE]	l ae m b l ay k
+2	[LAMBREQUIN]	l ae m b r ah k ih n
+2	[LAMBREQUINS]	l ae m b r ih k w ah n z
+2	[LAMBRUSCO]	l ae m b r uh s k ow
+2	[LAMBRUSCOS]	l ah m b r ah s k ow z
+2	[LAMBS]	l ae m z
+2	[LAMBSKIN]	l ae m s k ih n
+2	[LAMBSKINS]	l ae m s k ih n z
+2	[LAMBSWOOL]	l ae m z w uh l
+2	[LAMBSWOOLS]	l ae m z b uw l z
+2	[LAMBY]	l ae m b iy
+2	[LAME]	l ey m
+2	[LAMEBRAIN]	l ey m b r ey n
+2	[LAMEBRAINED]	l eh m ah b r ey n d
+2	[LAMEBRAINS]	l eh m b r ey n z
+2	[LAMED]	l aa m eh d
+2	[LAMEDH]	l aa m eh d
+2	[LAMEDHS]	l ae m ih d s
+2	[LAMEDS]	l ey m d z
+2	[LAMELLA]	l ah m eh l ah
+2	[LAMELLAE]	l ah m eh l ah
+2	[LAMELLAR]	l ah m eh l er
+2	[LAMELLAS]	l ah m eh l ah s
+2	[LAMELLATE]	l ae m ah l ey t
+2	[LAMELLATED]	l ae m ah l ey t ih d
+2	[LAMELLATELY]	l ae m ih l eh t l iy
+2	[LAMELLIBRANCH]	l ah m eh l b r ah n k ah n
+2	[LAMELLIBRANCHS]	l ey m ah b l ih n sh ah ng z
+2	[LAMELLICORN]	l ah m eh l k ah l ih n
+2	[LAMELLICORNS]	l ah m eh l k ah n ih ng z
+2	[LAMELLIFORM]	l ah m eh l ih f er ih n
+2	[LAMELLOSE]	l ah m eh l ow s
+2	[LAMELY]	l ey m l iy
+2	[LAMENESS]	l ey m n ah s
+2	[LAMENESSES]	l ae m ah n s ah z
+2	[LAMENT]	l ah m eh n t
+2	[LAMENTABLE]	l ah m eh n t ah b ah l
+2	[LAMENTABLENESS]	l ae m ah n t ah n b iy l z
+2	[LAMENTABLY]	l ae m ah n t ah b l ih
+2	[LAMENTATION]	l ae m ah n t ey sh ah n
+2	[LAMENTATIONS]	l ae m ah n t ey sh ah n z
+2	[LAMENTED]	l ah m eh n t ih d
+2	[LAMENTEDLY]	l ah m eh n t ah d l iy
+2	[LAMENTER]	l ah m eh n t er
+2	[LAMENTERS]	l ah m eh n t er z
+2	[LAMENTING]	l ah m eh n t ih ng
+2	[LAMENTS]	l ah m eh n t s
+2	[LAMER]	l ey m er
+2	[LAMES]	l ey m z
+2	[LAMEST]	l ey m ih s t
+2	[LAMIA]	l ey m iy ah
+2	[LAMIAE]	l aa m iy aa
+2	[LAMIAS]	l aa m iy ah z
+2	[LAMINA]	l ae m ah n ah
+2	[LAMINABLE]	l ae m ah n ah b ah l
+2	[LAMINAE]	l aa m iy n ah
+2	[LAMINAL]	l ae m ah n ah l
+2	[LAMINALS]	l ae m ah n ah l z
+2	[LAMINAR]	l ae m ih n er
+2	[LAMINARIA]	l ae m ih n eh ah r iy ah
+2	[LAMINARIAN]	l ae m ih n eh ah r iy ah n
+2	[LAMINARIANS]	l aa m eh n ih r iy ah n z
+2	[LAMINARIAS]	l aa m iy n ih r iy ah z
+2	[LAMINARIN]	l aa m ih n aa r n iy
+2	[LAMINARINS]	l ae m ah n er n z
+2	[LAMINARY]	l ae m ah n eh r iy
+2	[LAMINAS]	l aa m iy n ah z
+2	[LAMINATE]	l ae m ah n ah t
+2	[LAMINATED]	l ae m ah n ey t ah d
+2	[LAMINATES]	l ae m ah n ah t s
+2	[LAMINATING]	l ae m ah n ey t ih ng
+2	[LAMINATION]	l ae m ih n ey sh ah n
+2	[LAMINATIONS]	l ae m ah n ey sh ah n z
+2	[LAMINATOR]	l ae m ah n aa t er
+2	[LAMINATORS]	l ae m ah n ey t er z
+2	[LAMING]	l ey m ih ng
+2	[LAMININ]	l ah m ih n ih n
+2	[LAMININS]	l ae m ah n ah n z
+2	[LAMINITIS]	l aa m iy n iy t iy z
+2	[LAMINITISES]	l ae m ah n ih t ah s ah s
+2	[LAMINOSE]	l aa m iy n ow s ow
+2	[LAMINOUS]	l ae m ah n ah s
+2	[LAMISTER]	l ae m ih s t er
+2	[LAMISTERS]	l ae m ih s t er z
+2	[LAMMED]	l ae m d
+2	[LAMMERGEIER]	l ae m ah g ay ah
+2	[LAMMERGEIERS]	l ae m er jh iy er z
+2	[LAMMERGEYER]	l ae m ah g ay ah
+2	[LAMMERGEYERS]	l ae m er jh iy er z
+2	[LAMMING]	l ae m ih ng
+2	[LAMP]	l ae m p
+2	[LAMPAD]	l ae m p ah d
+2	[LAMPADS]	l ae m p ah d z
+2	[LAMPAS]	l ae m p ah z
+2	[LAMPASES]	l ae m p ah s ih z
+2	[LAMPBLACK]	l ae m b p l ae k
+2	[LAMPBLACKS]	l ae m b p l ae k s
+2	[LAMPED]	l ae m p
+2	[LAMPERS]	l ae m p er z
+2	[LAMPERSES]	l ae m p er s ah z
+2	[LAMPING]	l ae m p ih ng
+2	[LAMPION]	l ae m p iy ah n
+2	[LAMPIONS]	l ae m p iy ah n z
+2	[LAMPLESS]	l ae m p l ah s
+2	[LAMPLIGHT]	l ae m p l ay t
+2	[LAMPLIGHTER]	l ae m p l ay t er
+2	[LAMPLIGHTERS]	l ae m p l ay t er z
+2	[LAMPLIGHTS]	l ae m p l ay t s
+2	[LAMPLIT]	l ae m p l ih t
+2	[LAMPOON]	l ae m p uw n
+2	[LAMPOONED]	l ae m p uw n d
+2	[LAMPOONER]	l ae m p uw n er
+2	[LAMPOONERIES]	l ae m p uw n er iy z
+2	[LAMPOONERS]	l ae m p uw n er z
+2	[LAMPOONERY]	l ae m p uw n er iy
+2	[LAMPOONING]	l ae m p uw n ih ng
+2	[LAMPOONIST]	l ae m p uw n ah s t
+2	[LAMPOONISTS]	l ae m p uw n ih t s
+2	[LAMPOONS]	l ae m p uw n z
+2	[LAMPPOST]	l ae m p p ow s t
+2	[LAMPPOSTS]	l ae m p p ow s t s
+2	[LAMPREY]	l ae m p r iy
+2	[LAMPREYS]	l ae m p r iy z
+2	[LAMPS]	l ae m p s
+2	[LAMPSHADE]	l ae m p sh ey d
+2	[LAMPSHADES]	l ae m p sh ey d z
+2	[LAMPSHELL]	l ae m sh p ah l
+2	[LAMPSHELLS]	l ae m p sh ah l z
+2	[LAMPSTAND]	l ae p s m ah n t
+2	[LAMPSTANDS]	l ae p s t m ah n d t s
+2	[LAMPYRID]	l ae m p r iy ah d
+2	[LAMPYRIDS]	l ae m p r iy ah d z
+2	[LAMS]	l ae m z
+2	[LAMSTER]	l ae m s t er
+2	[LAMSTERS]	l ae m s t er z
+2	[LANAI]	l ah n ay
+2	[LANAIS]	l ah n ay z
+2	[LANATE]	l aa n aa t iy
+2	[LANATED]	l ae n ah t ah d
+2	[LANCE]	l ae n s
+2	[LANCED]	l aa n s t
+2	[LANCELET]	l ae n s l ah t
+2	[LANCELETS]	l ae n s ah l t s
+2	[LANCEOLATE]	l ae n s iy ah l ey t
+2	[LANCER]	l ae n s er
+2	[LANCERS]	l ae n s er z
+2	[LANCES]	l ae n s ih z
+2	[LANCET]	l ae n s ah t
+2	[LANCETED]	l ae n s ah t ah d
+2	[LANCETS]	l ae n s ah t s
+2	[LANCEWOOD]	l ae n s w uh d
+2	[LANCEWOODS]	l ae n s w uh d z
+2	[LANCH]	l ae n ch
+2	[LANCHED]	l ae n ch t
+2	[LANCHES]	l ae n ch ih z
+2	[LANCHING]	l ae n ch ih ng
+2	[LANCIERS]	l ae n s iy er z
+2	[LANCIFORM]	l ae n s ih f ao r m
+2	[LANCINATE]	l ae n s ah n ey t
+2	[LANCINATED]	l ae n s ah n ey t ah d
+2	[LANCINATES]	l ae n s ah n ey t s
+2	[LANCINATING]	l aa n s ih n ey t ih ng
+2	[LANCING]	l ae n s ih ng
+2	[LAND]	l ae n d
+2	[LANDAU]	l ae n d aw
+2	[LANDAULET]	l ae n d ah y uw l t
+2	[LANDAULETS]	l ae n d ah y ah l t s
+2	[LANDAUS]	l ae n d ao z
+2	[LANDED]	l ae n d ah d
+2	[LANDER]	l ae n d er
+2	[LANDERS]	l ae n d er z
+2	[LANDFALL]	l ae n d f ao l
+2	[LANDFALLS]	l ae n d f ao l z
+2	[LANDFAST]	l ae n d f ae s t
+2	[LANDFILL]	l ae n d f ih l
+2	[LANDFILLED]	l ae n d f ih l d
+2	[LANDFILLING]	l ae n d f ih l ih ng
+2	[LANDFILLS]	l ae n d f ih l z
+2	[LANDFORM]	l ae n d f ao r m
+2	[LANDFORMS]	l ae n d f ao r m z
+2	[LANDGRAB]	l ae n d g r ae b
+2	[LANDGRABS]	l ae n d g r ae z
+2	[LANDGRAVE]	l ae n d g r ey v
+2	[LANDGRAVES]	l ae n d g r ey v z
+2	[LANDHOLDER]	l ae n d hh ow l d er
+2	[LANDHOLDERS]	l ae n d hh ow l d er z
+2	[LANDHOLDING]	l ae n d hh ow l d ih ng
+2	[LANDHOLDINGS]	l ae n d hh ow l d ih ng z
+2	[LANDING]	l ae n d ih ng
+2	[LANDINGS]	l ae n d ih ng z
+2	[LANDLADIES]	l ae n d l ey d ih z
+2	[LANDLADY]	l ae n d l ey d iy
+2	[LANDLER]	l ae n d l er
+2	[LANDLERS]	l ae n d l er z
+2	[LANDLESS]	l ae n d l ah s
+2	[LANDLESSNESS]	l ae n d l ah s n ah s
+2	[LANDLESSNESSES]	l ae n d l ah s n ah s
+2	[LANDLINE]	l ae n d l ay n
+2	[LANDLINES]	l ae n d l ay n z
+2	[LANDLOCKED]	l ae n d l aa k t
+2	[LANDLOPER]	l ae n d l ow p er
+2	[LANDLOPERS]	l ae n d l ow p er z
+2	[LANDLORD]	l ae n d l ao r d
+2	[LANDLORDISM]	l ae n d l er d ay z ah m
+2	[LANDLORDISMS]	l ae n d l er ay d z ih m z
+2	[LANDLORDS]	l ae n d l ao r d z
+2	[LANDLUBBER]	l ae n d l ah b ah
+2	[LANDLUBBERLY]	l ae n d ah l b er iy
+2	[LANDLUBBERS]	l ae n d l ah b ah z
+2	[LANDLUBBING]	l ae n d ah l b ih ng
+2	[LANDMAN]	l ae n d m ah n
+2	[LANDMARK]	l ae n d m aa r k
+2	[LANDMARKED]	l ae n d m aa r d ih k
+2	[LANDMARKING]	l ae n d m aa r k ih ng
+2	[LANDMARKS]	l ae n d m aa r k s
+2	[LANDMASS]	l ae n d m ae s
+2	[LANDMASSES]	l ae n d m ae s ih z
+2	[LANDMEN]	l ae n d m ah n
+2	[LANDOWNER]	l ae n d ow n er
+2	[LANDOWNERS]	l ae n d ow n er z
+2	[LANDOWNERSHIP]	l ae n d ah n w er s
+2	[LANDOWNERSHIPS]	l ae n d ow w ih n s er z
+2	[LANDOWNING]	l ae n d aw n ih ng
+2	[LANDOWNINGS]	l ae n d ow ih ng z
+2	[LANDRACE]	l ae n d r ey s
+2	[LANDRACES]	l ae n d r ey s ih z
+2	[LANDS]	l ae n d z
+2	[LANDSCAPE]	l ae n d s k ey p
+2	[LANDSCAPED]	l ae n d s k ey p t
+2	[LANDSCAPER]	l ae n d s k ey p er
+2	[LANDSCAPERS]	l ae n d s k ey p er z
+2	[LANDSCAPES]	l ae n d s k ey p s
+2	[LANDSCAPING]	l ae n d s k ey p ih ng
+2	[LANDSCAPINGS]	l ae n d s k ey p ih ng
+2	[LANDSCAPIST]	l ae n d s k ey p ih s t
+2	[LANDSCAPISTS]	l ae n d s k ey p ih s t s
+2	[LANDSIDE]	l ae n d s ay d
+2	[LANDSIDES]	l ae n d s ay z d
+2	[LANDSKIP]	l ae n d s k ih p
+2	[LANDSKIPS]	l ae n d s k ih p s
+2	[LANDSLEIT]	l ae n d s l ay t
+2	[LANDSLID]	l ae n d s l ih d
+2	[LANDSLIDDEN]	l ae n d s l ih d ah n
+2	[LANDSLIDE]	l ae n d s l ay d
+2	[LANDSLIDES]	l ae n d s l ay d z
+2	[LANDSLIDING]	l ae n d s l ay d ih ng
+2	[LANDSLIP]	l ae n d s l ih p
+2	[LANDSLIPS]	l ae n d s l ih p s
+2	[LANDSMAN]	l ae n d z m ah n
+2	[LANDSMEN]	l ae n d z m ah n
+2	[LANDWARD]	l ae n d w er d
+2	[LANDWARDS]	l ae n d w er d z
+2	[LANDWASH]	l ae n d w aa sh
+2	[LANDWASHES]	l ae n d w aa sh ah z
+2	[LANE]	l ey n
+2	[LANELY]	l ey n l iy
+2	[LANES]	l ey n z
+2	[LANEWAY]	l ey n w ey
+2	[LANEWAYS]	l ey n w ey z
+2	[LANG]	l ae ng
+2	[LANGBEINITE]	l ae ng b ih n ay t
+2	[LANGBEINITES]	l ae ng b ih n ay t s
+2	[LANGLAUF]	l ae ng l ow
+2	[LANGLAUFER]	l ae ng l ah f aw n er
+2	[LANGLAUFERS]	l ae ng l ah f aw n er z
+2	[LANGLAUFS]	l ae ng l aw n z
+2	[LANGLEY]	l ae ng l iy
+2	[LANGLEYS]	l ae ng l iy z
+2	[LANGOSTINO]	l aa ng g ow s t iy n ow
+2	[LANGOSTINOS]	l ae ng g ow s t iy n ow s
+2	[LANGOUSTE]	l ae ng g uw s t
+2	[LANGOUSTES]	l ae ng g ah s t s
+2	[LANGOUSTINE]	l aa ng g ah s t iy n
+2	[LANGOUSTINES]	l ae ng g ah s t iy n z
+2	[LANGRAGE]	l ae ng g r ih jh
+2	[LANGRAGES]	l ae ng g r ih jh ih z
+2	[LANGREL]	l ae ng g r ah l
+2	[LANGRELS]	l ae ng g r ah l z
+2	[LANGRIDGE]	l ae ng g r ih jh
+2	[LANGRIDGES]	l ae ng g r ih jh ih z
+2	[LANGSHAN]	l ae ng sh ah n
+2	[LANGSHANS]	l ae ng sh ah n z
+2	[LANGSYNE]	l ae ng s ay n
+2	[LANGSYNES]	l ae ng g iy z ah n z
+2	[LANGUAGE]	l ae ng g w ah jh
+2	[LANGUAGES]	l ae ng g w ah jh ah z
+2	[LANGUE]	l aa ng
+2	[LANGUED]	l ae ng w eh d
+2	[LANGUES]	l ae ng g uw z
+2	[LANGUET]	l ae ng g w ih t
+2	[LANGUETS]	l ae ng g ah t s
+2	[LANGUETTE]	l ae ng g ih t
+2	[LANGUETTES]	l ae ng g ah t s
+2	[LANGUID]	l ae ng g w ah d
+2	[LANGUIDLY]	l ae ng g w ih d l ih
+2	[LANGUIDNESS]	l ae ng g w ih n d ah n z
+2	[LANGUIDNESSES]	l ae ng g w ah n d ay z ah z
+2	[LANGUISH]	l ae ng g w ih sh
+2	[LANGUISHED]	l ae ng g w ih sh t
+2	[LANGUISHER]	l ae ng g w ih sh er
+2	[LANGUISHERS]	l ae ng g w ih sh er z
+2	[LANGUISHES]	l ae ng g w ih sh ih z
+2	[LANGUISHING]	l ae ng g w ih sh ih ng
+2	[LANGUISHINGLY]	l ae ng g w ih sh ih ng l iy
+2	[LANGUISHMENT]	l ae ng g w ih sh m ah n t
+2	[LANGUISHMENTS]	l ae ng g w ah s m ah n t s
+2	[LANGUOR]	l ae ng g ah
+2	[LANGUOROUS]	l ae ng g ah r ah s
+2	[LANGUOROUSLY]	l ae ng g ah r ah s l ih
+2	[LANGUORS]	l ae ng g w er z
+2	[LANGUR]	l ah ng g uh ah r
+2	[LANGURS]	l ah ng g uh ah z
+2	[LANIARD]	l ae n y er d
+2	[LANIARDS]	l ae n y er d z
+2	[LANIARIES]	l ae n y er iy z
+2	[LANIARY]	l ae n y er iy
+2	[LANITAL]	l ae n ih t ah l
+2	[LANITALS]	l ae n ah t ah l z
+2	[LANK]	l ae ng k
+2	[LANKER]	l ae ng k er
+2	[LANKEST]	l ae ng k ah s t
+2	[LANKIER]	l ae ng k ih ah r
+2	[LANKIEST]	l ae ng k ih ih s t
+2	[LANKILY]	l ae ng k l iy
+2	[LANKINESS]	l ae ng k ih n ih s
+2	[LANKINESSES]	l ae ng k n ah s ah n z
+2	[LANKLY]	l ae ng l iy
+2	[LANKNESS]	l ae ng k n ah s
+2	[LANKNESSES]	l ae ng k n ah s ih z
+2	[LANKY]	l ae ng k iy
+2	[LANNER]	l ae n er
+2	[LANNERET]	l ae n er ah t
+2	[LANNERETS]	l ae n er ah s t
+2	[LANNERS]	l ae n er z
+2	[LANOLIN]	l ae n ah l ah n
+2	[LANOLINE]	l ae n ah l ay n
+2	[LANOLINES]	l ae n ah l ay n z
+2	[LANOLINS]	l ae n ah l ih n z
+2	[LANOSE]	l ey n ow s
+2	[LANOSITIES]	l ah n ow s ah t iy z
+2	[LANOSITY]	l ah n ao s ah t iy
+2	[LANSQUENET]	l aa n s k ah n eh t
+2	[LANSQUENETS]	l ae n s k ah n ah t s
+2	[LANTANA]	l ae n t ae n ah
+2	[LANTANAS]	l aa n t aa n ah z
+2	[LANTERN]	l ae n t er n
+2	[LANTERNS]	l ae n t er n z
+2	[LANTHANIDE]	l ae n th ah n ay d
+2	[LANTHANIDES]	l ae n th ah n ay d z
+2	[LANTHANOID]	l ae n th ah n oy d
+2	[LANTHANOIDS]	l ae n th ah d ey n z
+2	[LANTHANON]	l ae n th ah n aa n
+2	[LANTHANONS]	l ae n th ah n aa n z
+2	[LANTHANUM]	l ae n th ah n ah m
+2	[LANTHANUMS]	l ae n th ah n ah m ah s
+2	[LANTHORN]	l ae n th er n
+2	[LANTHORNS]	l ae n th er n z
+2	[LANUGINOUS]	l ah n y uw jh ih n ah s
+2	[LANUGO]	l ah n y uw g ow
+2	[LANUGOS]	l ae n y uw ow s
+2	[LANYARD]	l ae n y er d
+2	[LANYARDS]	l ae n y ah d z
+2	[LAOGAI]	l aa ow g oy
+2	[LAOGAIS]	l ah g aa w iy z
+2	[LAP]	l ae p
+2	[LAPAROSCOPE]	l aa p aa r k ah s p ow
+2	[LAPAROSCOPES]	l aa p er ah s k ow p s
+2	[LAPAROSCOPIC]	l ae p er aa s k ah p ih k
+2	[LAPAROSCOPIES]	l aa p er aa s p iy k s
+2	[LAPAROSCOPIST]	l aa p er aa s p ah k ah s
+2	[LAPAROSCOPISTS]	l aa p er aa s p ah k ah s t s
+2	[LAPAROSCOPY]	l ae p er aa s k ah p iy
+2	[LAPAROTOMIES]	l ae p er aa t iy m eh v
+2	[LAPAROTOMY]	l aa p er aa t ah m iy
+2	[LAPBOARD]	l ae p b ao r d
+2	[LAPBOARDS]	l ae p b ao r d z
+2	[LAPDOG]	l ae p d ao g
+2	[LAPDOGS]	l ae p d ao g z
+2	[LAPEL]	l ah p eh l
+2	[LAPELED]	l ey p ah l d
+2	[LAPELLED]	l ey p ah l d
+2	[LAPELS]	l ah p eh l z
+2	[LAPFUL]	l ae f ah l
+2	[LAPFULS]	l ae p f ah l z
+2	[LAPIDARIAN]	l ae p ih d eh ah r iy ah n
+2	[LAPIDARIES]	l ae p ih d ah r ih z
+2	[LAPIDARY]	l ae p ah d eh r iy
+2	[LAPIDATE]	l ae p ih d ey t
+2	[LAPIDATED]	l ae p ah t ey d ih d
+2	[LAPIDATES]	l ae p ah t ey t s
+2	[LAPIDATING]	l ae p ah t ey d ih ng
+2	[LAPIDES]	l ah p ay d z
+2	[LAPIDIFIED]	l ah p ih d ah f ay d
+2	[LAPIDIFIES]	l ah p ih d ah f ay z
+2	[LAPIDIFY]	l ah p ih d ah f ay
+2	[LAPIDIFYING]	l ae p ah d ay ah f ih ng
+2	[LAPIDIST]	l ae p ah d ah s t
+2	[LAPIDISTS]	l ae p ah d ah s t s
+2	[LAPILLI]	l ah p ih l iy
+2	[LAPILLUS]	l ae p ih l ah s
+2	[LAPIN]	l ae p ih n
+2	[LAPINS]	l ae p ah n z
+2	[LAPIS]	l ae p ah s
+2	[LAPISES]	l ah p ay z ih z
+2	[LAPPED]	l ae p t
+2	[LAPPER]	l ae p er
+2	[LAPPERED]	l ae p er d
+2	[LAPPERING]	l ae p er ih ng
+2	[LAPPERS]	l ae p er z
+2	[LAPPET]	l ae p ah t
+2	[LAPPETED]	l ae p ah t ah d
+2	[LAPPETS]	l ae p ah t s
+2	[LAPPING]	l ae p ih ng
+2	[LAPS]	l ae p s
+2	[LAPSABLE]	l ae p s ah b ah l
+2	[LAPSE]	l ae p s
+2	[LAPSED]	l ae p s t
+2	[LAPSER]	l ae p s er
+2	[LAPSERS]	l ae p s er z
+2	[LAPSES]	l ae p s ih z
+2	[LAPSIBLE]	l ae p s ah b ah l
+2	[LAPSING]	l ae p s ih ng
+2	[LAPSTRAKE]	l ae p s t r ey k
+2	[LAPSTRAKES]	l ae p s t r ey k ah z
+2	[LAPSTREAK]	l ae p s k r iy k
+2	[LAPSUS]	l ae p s ah s
+2	[LAPSUSES]	l ae p s ah s ah z
+2	[LAPTOP]	l ae p t aa p
+2	[LAPTOPS]	l ae p t aa p s
+2	[LAPWING]	l ae p w ih ng
+2	[LAPWINGS]	l ae p w ih ng z
+2	[LAR]	l aa r
+2	[LARBOARD]	l aa b ao d
+2	[LARBOARDS]	l aa r b ao r d z
+2	[LARCENER]	l aa r s ah n er
+2	[LARCENERS]	l aa r s ah n er z
+2	[LARCENIES]	l aa s ah n ih z
+2	[LARCENIST]	l aa r s ah n ah s t
+2	[LARCENISTS]	l aa r s ah n ah s t s
+2	[LARCENOUS]	l aa r s ah n ah s
+2	[LARCENOUSLY]	l aa r s ah n ah s l iy
+2	[LARCENY]	l aa r s ah n iy
+2	[LARCH]	l aa r ch
+2	[LARCHEN]	l aa r ch ah n
+2	[LARCHES]	l aa ch ih z
+2	[LARCHWOOD]	l aa r ch w uh d
+2	[LARCHWOODS]	l aa r ch w uh d z
+2	[LARD]	l aa r d
+2	[LARDED]	l aa r d ih d
+2	[LARDER]	l aa r d er
+2	[LARDERS]	l aa d ah z
+2	[LARDIER]	l aa r d iy er
+2	[LARDIEST]	l aa r d iy ah s t
+2	[LARDING]	l aa d ih ng
+2	[LARDLIKE]	l aa r d l ay k
+2	[LARDON]	l aa r d ah n
+2	[LARDONS]	l aa r d ah n z
+2	[LARDOON]	l aa d uw n
+2	[LARDOONS]	l aa r d uw n z
+2	[LARDS]	l aa r d z
+2	[LARDY]	l aa r d iy
+2	[LAREE]	l er iy
+2	[LAREES]	l er iy z
+2	[LARES]	l aa r eh s
+2	[LARGANDO]	l aa r g aa n d ow
+2	[LARGE]	l aa r jh
+2	[LARGEHEARTED]	l aa r jh ah f eh t er d
+2	[LARGELY]	l aa r jh l iy
+2	[LARGEMOUTH]	l aa r m jh aw th
+2	[LARGEMOUTHS]	l aa r m jh ah n th s
+2	[LARGENESS]	l aa r jh n ih s
+2	[LARGENESSES]	l aa r jh ah n s ah s
+2	[LARGER]	l aa r jh er
+2	[LARGES]	l aa r jh ah z
+2	[LARGESS]	l aa r jh ah s
+2	[LARGESSE]	l aa r g eh s
+2	[LARGESSES]	l aa r jh ah s ih z
+2	[LARGEST]	l aa r jh ah s t
+2	[LARGHETTO]	l aa r f eh t ow
+2	[LARGHETTOS]	l aa r jh ah t aa f s
+2	[LARGISH]	l aa jh ih sh
+2	[LARGO]	l aa r g ow
+2	[LARGOS]	l aa g ow z
+2	[LARI]	l aa r iy
+2	[LARIAT]	l eh r iy ah t
+2	[LARIATED]	l eh r iy ah t ih d
+2	[LARIATING]	l eh r iy ah t ih ng
+2	[LARIATS]	l ae r ih ah t s
+2	[LARIGAN]	l ae r ih g ah n
+2	[LARIGANS]	l eh r ih g ah n z
+2	[LARINE]	l aa r iy n iy
+2	[LARIS]	l eh r ih s
+2	[LARK]	l aa r k
+2	[LARKED]	l aa k t
+2	[LARKER]	l aa r k er
+2	[LARKERS]	l aa r k er z
+2	[LARKIER]	l aa r k iy er
+2	[LARKIEST]	l aa r k iy ah s t
+2	[LARKINESS]	l aa r k ah n ih s
+2	[LARKINESSES]	l aa r k ah n ah s ih z
+2	[LARKING]	l aa k ih ng
+2	[LARKISH]	l aa r k ih sh
+2	[LARKISHNESS]	l aa r k ih sh n ah s
+2	[LARKISHNESSES]	l aa r k ih sh n ah s
+2	[LARKS]	l aa r k s
+2	[LARKSOME]	l aa r k s ah m
+2	[LARKSPUR]	l aa r k s p er
+2	[LARKSPURS]	l aa k s p er z
+2	[LARKY]	l aa r k iy
+2	[LARN]	l aa n
+2	[LARNED]	l aa r n d
+2	[LARNING]	l aa n ih ng
+2	[LARNS]	l aa n z
+2	[LARNT]	l aa r n t
+2	[LARP]	l aa p
+2	[LARPED]	l aa r p t
+2	[LARPER]	l aa p ah
+2	[LARPERS]	l aa r p er z
+2	[LARPING]	l aa r p ih ng
+2	[LARPINGS]	l aa r p ih ng z
+2	[LARPS]	l aa r p s
+2	[LARRIGAN]	l ae r ih g ah n
+2	[LARRIGANS]	l ae r ih g ah n z
+2	[LARRIKIN]	l ae r ih k n
+2	[LARRIKINS]	l ae r ih k ih n z
+2	[LARRUP]	l ae r ah p
+2	[LARRUPED]	l ae r ah p t
+2	[LARRUPER]	l ae r ah p er
+2	[LARRUPERS]	l ae r ah p er z
+2	[LARRUPING]	l ae r ah p ih ng
+2	[LARRUPS]	l ae r ah p s
+2	[LARS]	l aa r z
+2	[LARUM]	l aa r ah m
+2	[LARUMS]	l aa r ah m z
+2	[LARVA]	l aa r v ah
+2	[LARVAE]	l aa r v iy
+2	[LARVAL]	l aa r v ah l
+2	[LARVAS]	l aa r v ah s
+2	[LARVICIDAL]	l aa r v ih s ah d ah
+2	[LARVICIDE]	l aa r v ih s ay d
+2	[LARVICIDED]	l aa r v ah s ay d
+2	[LARVICIDES]	l aa r v ah s ay d z
+2	[LARVICIDING]	l aa r v ih z ih ng
+2	[LARYNGAL]	l er ih ng g ah l
+2	[LARYNGALS]	l eh r iy ng g ah l z
+2	[LARYNGEAL]	l aa r ih n jh iy ah l
+2	[LARYNGEALIST]	l eh r iy n jh eh l ah t s
+2	[LARYNGEALISTS]	l eh r iy n jh eh l ih s t s
+2	[LARYNGEALS]	l eh r iy n ey g ah l z
+2	[LARYNGECTOMEE]	l eh r ih ng g eh m k t ih k ah
+2	[LARYNGECTOMEES]	l eh r ih ng g eh k t ah m ih s
+2	[LARYNGECTOMIES]	l eh r ih ng g eh m ch ah s ih s
+2	[LARYNGECTOMIZED]	l eh r iy n jh eh m p k ah t s ey jh ih z
+2	[LARYNGECTOMY]	l eh r ih ng g eh k t ah m iy
+2	[LARYNGES]	l ah r ih n jh iy z
+2	[LARYNGITIC]	l eh r ih ng g eh t ih k ih ng
+2	[LARYNGITIDES]	l eh r ih n jh ay t ah d s
+2	[LARYNGITIS]	l aa r ih n jh ay t ah s
+2	[LARYNGITISES]	l eh r ih n jh ay t ah s ih z
+2	[LARYNGOLOGIES]	l eh r iy n y ow g l ah s iy z
+2	[LARYNGOLOGIST]	l eh r iy n ow g ah l ih s t
+2	[LARYNGOLOGISTS]	l eh r iy n y uw g l ah s t s
+2	[LARYNGOLOGY]	l eh r ih ng g aa l ih jh iy
+2	[LARYNGOSCOPE]	l aa r ih n g ah s k ow p
+2	[LARYNGOSCOPES]	l eh r iy ng g ow p s k ah s
+2	[LARYNGOSCOPIES]	l eh r iy n g ow p s k iy z
+2	[LARYNGOSCOPY]	l aa r ih n g ao s k ow p iy
+2	[LARYNGOTOMIES]	l eh r iy n t aa m ah g ow s
+2	[LARYNGOTOMY]	l eh r iy n aa m p t ah jh iy
+2	[LARYNX]	l eh r ih ng k s
+2	[LARYNXES]	l ae r ih ng k s ih z
+2	[LAS]	l aa s
+2	[LASAGNA]	l aa s aa n y ah
+2	[LASAGNAS]	l aa s aa n y ah z
+2	[LASAGNE]	l ah z aa n y ah
+2	[LASAGNES]	l aa s aa n y eh s
+2	[LASCAR]	l ae s k er
+2	[LASCARS]	l ae s k ah z
+2	[LASCIVIOUS]	l ah s ih v iy ah s
+2	[LASCIVIOUSLY]	l ah s ih v ih ah s l ih
+2	[LASCIVIOUSNESS]	l ah s ih v ih ah s n ah s
+2	[LASE]	l ey z
+2	[LASED]	l ey s t
+2	[LASER]	l ey z er
+2	[LASERDISC]	l ey z er d ih k s
+2	[LASERDISCS]	l ey z er d ih k s ih z
+2	[LASERDISK]	l ah z er d ih s k
+2	[LASERDISKS]	l aa s er d ih s k s
+2	[LASERED]	l ey z er d
+2	[LASERING]	l ey z er ih ng
+2	[LASERS]	l ey z er z
+2	[LASES]	l ey z ah z
+2	[LASH]	l ae sh
+2	[LASHED]	l ae sh t
+2	[LASHER]	l ae sh er
+2	[LASHERS]	l ae sh er z
+2	[LASHES]	l ae sh ih z
+2	[LASHING]	l ae sh ih ng
+2	[LASHINGS]	l ae sh ih ng z
+2	[LASHINS]	l ae sh ah n z
+2	[LASHKAR]	l ae sh k aa r
+2	[LASHKARS]	l ae sh k aa r z
+2	[LASHLESS]	l ae sh l ah s
+2	[LASING]	l ey s ih ng
+2	[LASS]	l ae s
+2	[LASSES]	l ae s ih z
+2	[LASSI]	l ae s iy
+2	[LASSIE]	l ae s iy
+2	[LASSIES]	l ae s iy z
+2	[LASSIS]	l ae s ih s
+2	[LASSITUDE]	l ae s ih t y uw d
+2	[LASSITUDES]	l ae s ih t uw d z
+2	[LASSO]	l ae s ow
+2	[LASSOED]	l ae s uw d
+2	[LASSOER]	l ae s ow er
+2	[LASSOERS]	l ae s ow er z
+2	[LASSOES]	l ae s uw z
+2	[LASSOING]	l ae s uw ih ng
+2	[LASSOS]	l ae s uw z
+2	[LASSY]	l ae s iy
+2	[LAST]	l ae s t
+2	[LASTBORN]	l aa s t b ao n
+2	[LASTBORNS]	l ae s b ao r n z
+2	[LASTED]	l ae s t ah d
+2	[LASTER]	l ae s t er
+2	[LASTERS]	l ae s t er z
+2	[LASTING]	l ae s t ih ng
+2	[LASTINGLY]	l ae s t ih ng l iy
+2	[LASTINGNESS]	l aa s t ih ng n ih s
+2	[LASTINGNESSES]	l ae s t ih n g ah n s ah z
+2	[LASTINGS]	l ae s t ih ng z
+2	[LASTLY]	l ae s t l iy
+2	[LASTS]	l ae s t s
+2	[LAT]	l aa t
+2	[LATAKIA]	l ae t ah k iy ah
+2	[LATAKIAS]	l ah t ey k iy ah z
+2	[LATCH]	l ae ch
+2	[LATCHED]	l ae ch t
+2	[LATCHES]	l ae ch ah z
+2	[LATCHET]	l ae ch ah t
+2	[LATCHETS]	l ae ch ah t s
+2	[LATCHING]	l ae ch ih ng
+2	[LATCHKEY]	l ae ch k iy
+2	[LATCHKEYS]	l ae ch k iy z
+2	[LATCHSTRING]	l ae k s t r ih ng
+2	[LATCHSTRINGS]	l ae k t s r ih ng z
+2	[LATE]	l ey t
+2	[LATECOMER]	l ey t k ah m er
+2	[LATECOMERS]	l ey t k ah m er z
+2	[LATED]	l ey t ah d
+2	[LATEEN]	l ah t iy n
+2	[LATEENER]	l ae t iy n ah
+2	[LATEENERS]	l ey t iy n er z
+2	[LATEENS]	l ey t iy n ah s
+2	[LATELY]	l ey t l iy
+2	[LATEN]	l ey t ah n
+2	[LATENCIES]	l ey t n ah s iy z
+2	[LATENCY]	l ey t ah n s iy
+2	[LATENED]	l ey t n ah d
+2	[LATENESS]	l ey t n ah s
+2	[LATENESSES]	l ey t n ah s ah z
+2	[LATENING]	l ey t ah n ih ng
+2	[LATENS]	l ey t ah n z
+2	[LATENSIFICATION]	l ae t ah n s ah f ah k ey sh ah n
+2	[LATENT]	l ey t ah n t
+2	[LATENTLY]	l ey t ah n t l iy
+2	[LATENTS]	l ey t ah n t s
+2	[LATER]	l ey t er
+2	[LATERAD]	l ey t er ah d
+2	[LATERAL]	l ae t er ah l
+2	[LATERALED]	l ey t er ah l d
+2	[LATERALING]	l ae t er ah l ih ng
+2	[LATERALIZATION]	l ae t er ah l ah z ey sh ah n
+2	[LATERALIZATIONS]	l ae t er ah l ah z ey sh ah n z
+2	[LATERALIZE]	l ae t er ah l ay z
+2	[LATERALIZED]	l ae t er ah l ay z d
+2	[LATERALIZES]	l ae t er ah l ay z ih z
+2	[LATERALIZING]	l ae t er ah l ay z ih ng
+2	[LATERALLED]	l ae t er ah l d
+2	[LATERALLING]	l ae t er l ae ng
+2	[LATERALLY]	l ae t er ah l iy
+2	[LATERALS]	l ey t er ah l z
+2	[LATERBORN]	l ae t er b er n
+2	[LATERBORNS]	l ae t er b er n z
+2	[LATERITE]	l ae t ah r ay t
+2	[LATERITES]	l ae t er ay t s
+2	[LATERITIC]	l ae t ah r ih t ih k
+2	[LATERIZATION]	l ae t er ah z ey sh ah n
+2	[LATERIZATIONS]	l ae t er ah z ey sh ah n z
+2	[LATERIZE]	l ae t er ay z
+2	[LATERIZED]	l ey t er ay z d
+2	[LATERIZES]	l ae t er ay z ih z
+2	[LATERIZING]	l ae t er ay z ih ng
+2	[LATEST]	l ey t ah s t
+2	[LATESTS]	l ey t s ih s t
+2	[LATEWOOD]	l ey t w uh d
+2	[LATEWOODS]	l ey t w uh d z
+2	[LATEX]	l ey t eh k s
+2	[LATEXES]	l ey t eh k s ah z
+2	[LATH]	l ae th
+2	[LATHE]	l ey dh
+2	[LATHED]	l ae dh d
+2	[LATHER]	l ae dh er
+2	[LATHERED]	l aa dh ah d
+2	[LATHERER]	l ae dh er er
+2	[LATHERERS]	l ae dh er er z
+2	[LATHERING]	l aa dh ah r ih ng
+2	[LATHERS]	l ae dh er z
+2	[LATHERY]	l ae dh er iy
+2	[LATHES]	l ey dh z
+2	[LATHI]	l ah t iy
+2	[LATHIER]	l ae th iy er
+2	[LATHIEST]	l ae th iy ah s t
+2	[LATHING]	l ey dh ih ng
+2	[LATHINGS]	l ey dh ih ng z
+2	[LATHIS]	l aa t ih z
+2	[LATHS]	l ae th s
+2	[LATHWORK]	l ae th w er k
+2	[LATHWORKS]	l ae th w er k s
+2	[LATHY]	l ae th iy
+2	[LATHYRISM]	l ae th er ih s t
+2	[LATHYRISMS]	l ae th er ih s t s
+2	[LATHYRITIC]	l ae th er ih t ih k
+2	[LATI]	l aa t iy
+2	[LATICES]	l ey t ih s iy z
+2	[LATICIFER]	l ae t ah s ay f er
+2	[LATICIFERS]	l ae t ah s ay f er z
+2	[LATIFUNDIA]	l aa t iy f eh n sh ah
+2	[LATIFUNDIO]	l aa t eh f iy n aa f iy ow
+2	[LATIFUNDIOS]	l ae t ah f ah n d uw sh ah n z
+2	[LATIFUNDIUM]	l ah t ih f ah n d uw m ah n t
+2	[LATIFUNDIUMS]	l ah t ih f ah n d uw m ah s t
+2	[LATIGO]	l ah t iy g ow
+2	[LATIGOES]	l ae t ah g ow z
+2	[LATIGOS]	l ah t iy g ow z
+2	[LATILLA]	l aa t ih l ah
+2	[LATILLAS]	l ah t ih l ah z
+2	[LATIMERIA]	l ah t ih m er iy ah
+2	[LATIMERIAS]	l ah t ih m er iy ah z
+2	[LATINA]	l aa t iy n ah
+2	[LATINAS]	l ah t iy n ah z
+2	[LATINITIES]	l ah t ih n ah t iy z
+2	[LATINITY]	l ah t ih n ah t iy
+2	[LATINIZATION]	l ae t ih n ay z ey sh ah n
+2	[LATINIZATIONS]	l ae t ih n ah z ey sh ah n z
+2	[LATINIZE]	l ae t ih n ay z
+2	[LATINIZED]	l ae t ih n ay z d
+2	[LATINIZES]	l ae t ih n ay z ih z
+2	[LATINIZING]	l ae t ih n ay z ih ng
+2	[LATINO]	l aa t iy n ow
+2	[LATINOS]	l aa t iy n ow s
+2	[LATISH]	l ey t ih sh
+2	[LATITUDE]	l ae t ah t uw d
+2	[LATITUDES]	l ae t ah t uw d z
+2	[LATITUDINAL]	l ae t ah t uw d ah n ah l
+2	[LATITUDINALLY]	l ae t ah t ah d ah n l iy
+2	[LATITUDINARIAN]	l ae t ih t y uw d ih n eh r ih ah n
+2	[LATITUDINARIANS]	l ae t ih t y uw d ih n eh r r ih ah n z
+2	[LATKE]	l aa t k iy
+2	[LATKES]	l ey t k s
+2	[LATOSOL]	l ey t ah s ao l
+2	[LATOSOLIC]	l ey t ow s ah l ih k
+2	[LATOSOLS]	l ey t ah s ao l z
+2	[LATRIA]	l ah t r ay ah
+2	[LATRIAS]	l ey t r iy ah z
+2	[LATRINE]	l ah t r iy n
+2	[LATRINES]	l ah t r iy n z
+2	[LATS]	l aa t s
+2	[LATTE]	l aa t ey
+2	[LATTEN]	l ae t ah n
+2	[LATTENS]	l ae t ah n z
+2	[LATTER]	l ae t er
+2	[LATTERLY]	l ae t ah l ih
+2	[LATTERS]	l ae t er z
+2	[LATTES]	l ae t s
+2	[LATTICE]	l ae t ah s
+2	[LATTICED]	l ae t ih s t
+2	[LATTICES]	l ae t ih s ih z
+2	[LATTICEWORK]	l ae t ah s w er k
+2	[LATTICEWORKS]	l ae t ah w er s k er z
+2	[LATTICING]	l ae t ih s ih ng
+2	[LATTICINGS]	l ae t ih s ih ng z
+2	[LATTIN]	l ae t ih n
+2	[LATTINS]	l ae t ih n z
+2	[LATU]	l aa t uw
+2	[LAUAN]	l uw aa n
+2	[LAUANS]	l aw ah n z
+2	[LAUD]	l ao d
+2	[LAUDABILITIES]	l ao d ey t ah b l ah s
+2	[LAUDABILITY]	l aa d ah t ih b l ah t iy
+2	[LAUDABLE]	l ao d ah b ah l
+2	[LAUDABLENESS]	l ao d ah b ah l n ih s
+2	[LAUDABLENESSES]	l ao d ah n z iy l z
+2	[LAUDABLY]	l ao d ih b l iy
+2	[LAUDANUM]	l ao d ah n ah m
+2	[LAUDANUMS]	l ao d ah n ah m z
+2	[LAUDATION]	l ao d ey sh ah n
+2	[LAUDATIONS]	l aa d ey sh ah n z
+2	[LAUDATIVE]	l ao d ah t ih v
+2	[LAUDATOR]	l ao d ah t er
+2	[LAUDATORS]	l ao d ah t er z
+2	[LAUDATORY]	l ao d ah t ao r iy
+2	[LAUDED]	l ao d ih d
+2	[LAUDER]	l ao d er
+2	[LAUDERS]	l ao d er z
+2	[LAUDING]	l ao d ih ng
+2	[LAUDS]	l ao d z
+2	[LAUGH]	l ae f
+2	[LAUGHABLE]	l ae f ah b ah l
+2	[LAUGHABLENESS]	l ae f ah g ah n l iy z
+2	[LAUGHABLENESSES]	l ae f ah g ah n s ah l z
+2	[LAUGHABLY]	l aa f ah b l ih
+2	[LAUGHED]	l ae f t
+2	[LAUGHER]	l aa k er
+2	[LAUGHERS]	l ao g er z
+2	[LAUGHING]	l ae f ih ng
+2	[LAUGHINGLY]	l ae f ih ng l iy
+2	[LAUGHINGS]	l ae f ih ng z
+2	[LAUGHINGSTOCK]	l ae f ih ng s t aa k
+2	[LAUGHINGSTOCKS]	l ae f ih ng s t aa k s
+2	[LAUGHLINE]	l ae f l ay n
+2	[LAUGHLINES]	l ao g l iy n ah s
+2	[LAUGHS]	l ae f s
+2	[LAUGHTER]	l ae f t er
+2	[LAUGHTERS]	l ao t er z
+2	[LAUNCE]	l aa n s
+2	[LAUNCES]	l ao n s ih z
+2	[LAUNCH]	l ao n ch
+2	[LAUNCHED]	l ao n ch t
+2	[LAUNCHER]	l ao n ch er
+2	[LAUNCHERS]	l ao n ch er z
+2	[LAUNCHES]	l ao n ch ah z
+2	[LAUNCHING]	l ao n ch ih ng
+2	[LAUNCHPAD]	l ao n p ae k t s
+2	[LAUNCHPADS]	l ao n p k ao d z
+2	[LAUNDER]	l ao n d er
+2	[LAUNDERED]	l ao n d er d
+2	[LAUNDERER]	l ao n d er er
+2	[LAUNDERERS]	l ao n d er er z
+2	[LAUNDERETTE]	l ao n d r eh t
+2	[LAUNDERETTES]	l ao n d r eh t s
+2	[LAUNDERING]	l ao n d er ih ng
+2	[LAUNDERS]	l ao n d er z
+2	[LAUNDRESS]	l ao n d r ih s
+2	[LAUNDRESSES]	l ao n d r ih s ih z
+2	[LAUNDRETTE]	l ao n d r ih t
+2	[LAUNDRETTES]	l ao n d r ih t s
+2	[LAUNDRIES]	l ao n d r iy z
+2	[LAUNDROMAT]	l ao n d r ah m ae t
+2	[LAUNDROMATS]	l ao n d r ah m ae t s
+2	[LAUNDRY]	l ao n d r iy
+2	[LAUNDRYMAN]	l ao n d r ih m ae n
+2	[LAUNDRYMEN]	l ao n d r ih m eh n
+2	[LAUNDRYWOMAN]	l ao n d r ih w uh m ah n
+2	[LAUNDRYWOMEN]	l ao n d r ih w ih m ih n
+2	[LAURA]	l ao r ah
+2	[LAURAE]	l ao r ey
+2	[LAURAS]	l ao r ah s
+2	[LAUREATE]	l ao r iy ah t
+2	[LAUREATED]	l aw r iy ey t ih d
+2	[LAUREATES]	l ao r iy ah t s
+2	[LAUREATESHIP]	l aw r iy sh ih p
+2	[LAUREATESHIPS]	l aw r iy sh ih z
+2	[LAUREATING]	l aw r iy ey t ih ng
+2	[LAUREATION]	l ao r iy ey sh ah n
+2	[LAUREATIONS]	l aw r iy ah n ah s
+2	[LAUREL]	l ao r ah l
+2	[LAURELED]	l aa r ah l d
+2	[LAURELING]	l ao r ah l ih ng
+2	[LAURELLED]	l aa r ah l d
+2	[LAURELLING]	l aw r ah l ih ng
+2	[LAURELS]	l ao r ah l z
+2	[LAURUSTINUS]	l aw r eh s t uw n ah s
+2	[LAURUSTINUSES]	l aw r ah s t ah n s ih z
+2	[LAUWINE]	l ao w ih n
+2	[LAUWINES]	l aw w ay n z
+2	[LAV]	l ae v
+2	[LAVA]	l aa v ah
+2	[LAVABO]	l ah v ey b ow
+2	[LAVABOES]	l ah v ey b ow z
+2	[LAVABOS]	l ah v ey b ow z
+2	[LAVAGE]	l ae v ih jh
+2	[LAVAGES]	l ae v ih jh ih z
+2	[LAVALAVA]	l aa v aa l aa v ah
+2	[LAVALAVAS]	l aa v aa l ah v ah z
+2	[LAVALIER]	l ae v ah l ih r
+2	[LAVALIERE]	l ae v ah l ih r
+2	[LAVALIERES]	l ae v ah l iy z
+2	[LAVALIERS]	l ae v ah l iy z er
+2	[LAVALIKE]	l ae v ah l ih k
+2	[LAVALLIERE]	l aa v aa l iy r iy
+2	[LAVALLIERES]	l ae v ah l iy er z
+2	[LAVAS]	l aa v ah s
+2	[LAVASH]	l ah v aa sh
+2	[LAVASHES]	l ae v ah sh ah z
+2	[LAVATERA]	l aa v aa t r iy ah
+2	[LAVATERAS]	l aa v aa t r iy z
+2	[LAVATION]	l ey v ey sh ah n
+2	[LAVATIONS]	l ah v ey sh ah n z
+2	[LAVATORIAL]	l ae v ah t ao r iy ah l
+2	[LAVATORIES]	l ae v ah t ao r iy z
+2	[LAVATORY]	l ae v ah t ao r iy
+2	[LAVE]	l ey v
+2	[LAVED]	l ey v d
+2	[LAVEER]	l ah v ih ah
+2	[LAVEERED]	l ey v er d
+2	[LAVEERING]	l ey v er ih ng
+2	[LAVEERS]	l ey v y er z
+2	[LAVENDER]	l ae v ah n d er
+2	[LAVENDERED]	l ae v ah n d er d
+2	[LAVENDERING]	l ae v ah n d er ih ng
+2	[LAVENDERS]	l ae v ah n d er z
+2	[LAVER]	l ey v er
+2	[LAVEROCK]	l ae v ah r ah k
+2	[LAVEROCKS]	l ae v er k aa p s
+2	[LAVERS]	l ey v er z
+2	[LAVES]	l ey v z
+2	[LAVING]	l ey v ih ng
+2	[LAVISH]	l ae v ih sh
+2	[LAVISHED]	l ae v ih sh t
+2	[LAVISHER]	l ae v ih sh er
+2	[LAVISHERS]	l ae v ih sh er z
+2	[LAVISHES]	l ae v ih sh ah z
+2	[LAVISHEST]	l ae v ih sh ah s t
+2	[LAVISHING]	l ae v ih sh ih ng
+2	[LAVISHLY]	l ae v ih sh l iy
+2	[LAVISHNESS]	l ae v ih sh n ih s
+2	[LAVISHNESSES]	l ae v ih sh n ah s
+2	[LAVROCK]	l ae v r ah k
+2	[LAVROCKS]	l ae v r ah k s
+2	[LAVS]	l ae v z
+2	[LAW]	l ao
+2	[LAWBOOK]	l ao b uh k
+2	[LAWBOOKS]	l ao b uh k s
+2	[LAWBREAKER]	l ao b r ey k er
+2	[LAWBREAKERS]	l ao b r ey k er z
+2	[LAWBREAKING]	l ao b r ey k ih ng
+2	[LAWBREAKINGS]	l ao b r ey k ih ng z
+2	[LAWED]	l ao d
+2	[LAWFUL]	l ao f ah l
+2	[LAWFULLY]	l ao f ah l iy
+2	[LAWFULNESS]	l ao f ah l n ah s
+2	[LAWFULNESSES]	l ao f ah l n iy s ih z
+2	[LAWGIVER]	l ao g ih v ah
+2	[LAWGIVERS]	l ao g ih v ah z
+2	[LAWGIVING]	l aa v ih jh ih ng
+2	[LAWGIVINGS]	l ao g ih v ih ng z
+2	[LAWINE]	l ao ay n
+2	[LAWINES]	l ao iy n ih s
+2	[LAWING]	l ao ih ng
+2	[LAWINGS]	l ao ih ng z
+2	[LAWLESS]	l ao l ah s
+2	[LAWLESSLY]	l ao l ah s l ih
+2	[LAWLESSNESS]	l ao l ah s n ah s
+2	[LAWLESSNESSES]	l ao r ah l s n ah s
+2	[LAWLIKE]	l ao l ay k
+2	[LAWMAKER]	l ao m ey k er
+2	[LAWMAKERS]	l ao m ey k er z
+2	[LAWMAKING]	l ao m ey k ih ng
+2	[LAWMAKINGS]	l ao m ey k ih ng z
+2	[LAWMAN]	l ao m ah n
+2	[LAWMEN]	l ao m eh n
+2	[LAWN]	l ao n
+2	[LAWNED]	l ao n d
+2	[LAWNING]	l ao n ih ng
+2	[LAWNMOWER]	l ao n m ow er
+2	[LAWNMOWERS]	l ao n m ow er z
+2	[LAWNS]	l ao n z
+2	[LAWNY]	l ao n iy
+2	[LAWRENCIUM]	l ao r eh n s iy ah m
+2	[LAWRENCIUMS]	l aa r ah n s iy m
+2	[LAWS]	l ao z
+2	[LAWSUIT]	l ao s uw t
+2	[LAWSUITS]	l ao s uw t s
+2	[LAWYER]	l ao y er
+2	[LAWYERED]	l ao y er d
+2	[LAWYERING]	l ao y er ih ng
+2	[LAWYERINGS]	l ao y er ih ng z
+2	[LAWYERLIKE]	l ao y er l ay k
+2	[LAWYERLY]	l ao y er l iy
+2	[LAWYERS]	l ao y er z
+2	[LAX]	l ae k s
+2	[LAXATION]	l ae k s ey sh ah n
+2	[LAXATIONS]	l ae k s ey sh ah n z
+2	[LAXATIVE]	l ae k s ah t ih v
+2	[LAXATIVES]	l ae k s ah t ih v z
+2	[LAXER]	l ae k s er
+2	[LAXES]	l ae k s ah z
+2	[LAXEST]	l ae k s eh s t
+2	[LAXITIES]	l ae k s ih t ih z
+2	[LAXITY]	l ae k s ah t iy
+2	[LAXLY]	l ae k s l iy
+2	[LAXNESS]	l ae k s n ah s
+2	[LAXNESSES]	l ae k s n ah s
+2	[LAY]	l ey
+2	[LAYABOUT]	l ey ah b aw t
+2	[LAYABOUTS]	l ey ah b aw t s
+2	[LAYAWAY]	l ey ah w ey
+2	[LAYAWAYS]	l ey ah w ey z
+2	[LAYED]	l ey d
+2	[LAYER]	l ey er
+2	[LAYERAGE]	l eh r ih jh
+2	[LAYERAGES]	l eh r ih jh ih z
+2	[LAYERED]	l ey er d
+2	[LAYERING]	l ey er ih ng
+2	[LAYERINGS]	l ey er ih ng z
+2	[LAYERS]	l ey er z
+2	[LAYETTE]	l ey eh t
+2	[LAYETTES]	l ey eh t s
+2	[LAYIN]	l ey ih n
+2	[LAYING]	l ey ih ng
+2	[LAYINS]	l ey ih n z
+2	[LAYMAN]	l ey m ah n
+2	[LAYMEN]	l ey m ah n
+2	[LAYOFF]	l ey ao f
+2	[LAYOFFS]	l ey ao f s
+2	[LAYOUT]	l ey aw t
+2	[LAYOUTS]	l ey aw t s
+2	[LAYOVER]	l ey ow v er
+2	[LAYOVERS]	l ey ow v er z
+2	[LAYPEOPLE]	l ey p iy p ah l
+2	[LAYPERSON]	l ey p er s ih n
+2	[LAYPERSONS]	l ey p er s ah n z
+2	[LAYS]	l ey z
+2	[LAYUP]	l ey ah p
+2	[LAYUPS]	l ey p ah s
+2	[LAYWOMAN]	l ey m ah n
+2	[LAYWOMEN]	l ey w ah m ah n
+2	[LAZAR]	l ey z er
+2	[LAZARET]	l ae z ah r eh t
+2	[LAZARETS]	l ae z ah r eh t s
+2	[LAZARETTE]	l ae z ah r eh t
+2	[LAZARETTES]	l ae z ah r eh t s
+2	[LAZARETTO]	l ae z ah r eh t ow
+2	[LAZARETTOS]	l ae z ah r eh t ow z
+2	[LAZARS]	l ae z ah z
+2	[LAZE]	l ey z
+2	[LAZED]	l ey z d
+2	[LAZES]	l ey z ih z
+2	[LAZIED]	l ey z iy d
+2	[LAZIER]	l ey z iy er
+2	[LAZIES]	l ey z iy z
+2	[LAZIEST]	l ey z iy ah s t
+2	[LAZILY]	l ae z ah l iy
+2	[LAZINESS]	l ey z iy n ah s
+2	[LAZINESSES]	l ae z ah n z ah z
+2	[LAZING]	l ey z ih ng
+2	[LAZULI]	l ah z uw l iy
+2	[LAZULIS]	l ae z ah l ah s
+2	[LAZULITE]	l ae z ah l ay t
+2	[LAZULITES]	l ae z ah l ay t s
+2	[LAZURITE]	l ae z er ay t
+2	[LAZURITES]	l ae z er ay t s
+2	[LAZY]	l ey z iy
+2	[LAZYBONES]	l ey z iy b ow n z
+2	[LAZYING]	l ey z iy ih ng
+2	[LAZYISH]	l ey z iy ih sh
+2	[LAZZARONE]	l aa t s aa r ow n iy
+2	[LAZZARONI]	l aa t s aa r aa n iy
+2	[LEA]	l iy
+2	[LEACH]	l iy ch
+2	[LEACHABILITIES]	l iy ch ah b ih l ah t iy z
+2	[LEACHABILITY]	l iy ah k ah b ih l ah t iy
+2	[LEACHABLE]	l iy ch ah b ah l
+2	[LEACHATE]	l iy ch ey t
+2	[LEACHATES]	l iy ch ah t s
+2	[LEACHED]	l iy ch t
+2	[LEACHER]	l iy ch er
+2	[LEACHERS]	l iy ch er z
+2	[LEACHES]	l iy ch ih z
+2	[LEACHIER]	l iy ch er
+2	[LEACHIEST]	l iy ch iy ah s t
+2	[LEACHING]	l iy ch ih ng
+2	[LEACHY]	l iy ch iy
+2	[LEAD]	l eh d
+2	[LEADABLE]	l iy d ah b l
+2	[LEADED]	l eh d ih d
+2	[LEADEN]	l eh d ah n
+2	[LEADENED]	l eh d ah n d
+2	[LEADENING]	l eh d ah n ih ng
+2	[LEADENLY]	l eh d ah n l iy
+2	[LEADENNESS]	l eh d ah n ah n z
+2	[LEADENNESSES]	l eh d ah n z ah n s
+2	[LEADENS]	l eh d ah n z
+2	[LEADER]	l iy d er
+2	[LEADERBOARD]	l iy d er b ao r d
+2	[LEADERBOARDS]	l iy d er b ao r d z
+2	[LEADERLESS]	l iy d er l ah s
+2	[LEADERS]	l iy d er z
+2	[LEADERSHIP]	l iy d er sh ih p
+2	[LEADERSHIPS]	l iy d er sh ih p s
+2	[LEADIER]	l iy d iy er
+2	[LEADIEST]	l eh d iy ah s t
+2	[LEADING]	l iy d ih ng
+2	[LEADINGS]	l iy d ih ng z
+2	[LEADLESS]	l eh d l ah s
+2	[LEADMAN]	l iy d m ah n
+2	[LEADMEN]	l iy d m ah n
+2	[LEADOFF]	l iy d ao f
+2	[LEADOFFS]	l eh d f aa z
+2	[LEADPLANT]	l iy d p l ae n t
+2	[LEADPLANTS]	l eh d p l ae n t s
+2	[LEADS]	l iy d z
+2	[LEADSCREW]	l iy d s k r uw
+2	[LEADSCREWS]	l iy d s k w eh r z
+2	[LEADSMAN]	l iy d z m ah n
+2	[LEADSMEN]	l iy d s m ah n
+2	[LEADWORK]	l eh d w er k
+2	[LEADWORKS]	l eh d w er k s
+2	[LEADWORT]	l eh d w er t
+2	[LEADWORTS]	l eh d w er t s
+2	[LEADY]	l eh d iy
+2	[LEAF]	l iy f
+2	[LEAFAGE]	l iy f ih jh
+2	[LEAFAGES]	l iy f ey jh ih z
+2	[LEAFCUTTER]	l iy f k ah p t er
+2	[LEAFCUTTERS]	l iy f k ah p t er z
+2	[LEAFED]	l iy f t
+2	[LEAFER]	l iy f er
+2	[LEAFERS]	l iy f er z
+2	[LEAFHOPPER]	l iy f hh aa p er
+2	[LEAFHOPPERS]	l iy f hh aa p er z
+2	[LEAFIER]	l iy f ih ah r
+2	[LEAFIEST]	l iy f ih ih s t
+2	[LEAFINESS]	l iy f ah n z
+2	[LEAFINESSES]	l iy f ih n z ah n z
+2	[LEAFING]	l iy f ih ng
+2	[LEAFLESS]	l iy f l ah s
+2	[LEAFLET]	l iy f l ah t
+2	[LEAFLETED]	l iy f t l ih d
+2	[LEAFLETEER]	l iy f l ih t er
+2	[LEAFLETEERS]	l iy f l t iy n z
+2	[LEAFLETER]	l iy f l t er
+2	[LEAFLETERS]	l iy f l t er z
+2	[LEAFLETING]	l iy f t l ih ng
+2	[LEAFLETS]	l iy f l ah t s
+2	[LEAFLETTED]	l iy f l ih t ih d
+2	[LEAFLETTING]	l iy f t l ih f
+2	[LEAFLIKE]	l iy f l ay k
+2	[LEAFMOLD]	l iy f m ah l d
+2	[LEAFMOLDS]	l iy f m ae f s
+2	[LEAFROLL]	l iy f r ao l
+2	[LEAFROLLER]	l iy f r ow l er
+2	[LEAFROLLERS]	l eh f r ow l er z
+2	[LEAFROLLS]	l eh f r ow l z
+2	[LEAFS]	l iy f s
+2	[LEAFSTALK]	l iy f t s k ae l
+2	[LEAFSTALKS]	l iy f t s k ae p s
+2	[LEAFWORM]	l iy f w er m
+2	[LEAFWORMS]	l iy f w er m z
+2	[LEAFY]	l iy f iy
+2	[LEAGUE]	l iy g
+2	[LEAGUED]	l iy g d
+2	[LEAGUER]	l iy g er
+2	[LEAGUERED]	l iy g er d
+2	[LEAGUERING]	l iy g er ih ng
+2	[LEAGUERS]	l iy g er z
+2	[LEAGUES]	l iy g z
+2	[LEAGUING]	l iy g ih ng
+2	[LEAK]	l iy k
+2	[LEAKAGE]	l iy k ah jh
+2	[LEAKAGES]	l iy k ih jh ih z
+2	[LEAKED]	l iy k t
+2	[LEAKER]	l iy k er
+2	[LEAKERS]	l iy k er z
+2	[LEAKIER]	l iy k ih ah r
+2	[LEAKIEST]	l iy k ih ih s t
+2	[LEAKILY]	l iy k ah l iy
+2	[LEAKINESS]	l iy k ah n ih s
+2	[LEAKINESSES]	l iy k ih n ih s ih z
+2	[LEAKING]	l iy k ih ng
+2	[LEAKLESS]	l iy k l ah s
+2	[LEAKPROOF]	l iy k p r uw f
+2	[LEAKS]	l iy k s
+2	[LEAKY]	l iy k iy
+2	[LEAL]	l iy l
+2	[LEALLY]	l iy l iy
+2	[LEALTIES]	l iy t iy z
+2	[LEALTY]	l iy t l iy
+2	[LEAN]	l iy n
+2	[LEANED]	l iy n d
+2	[LEANER]	l iy n er
+2	[LEANERS]	l iy n er z
+2	[LEANEST]	l iy n ah s t
+2	[LEANING]	l iy n ih ng
+2	[LEANINGS]	l iy n ih ng z
+2	[LEANLY]	l iy n l iy
+2	[LEANNESS]	l iy n n ah s
+2	[LEANNESSES]	l iy n eh s ah s
+2	[LEANS]	l iy n z
+2	[LEANT]	l iy ah n t
+2	[LEAP]	l iy p
+2	[LEAPED]	l eh p t
+2	[LEAPER]	l iy p er
+2	[LEAPERS]	l iy p er z
+2	[LEAPFROG]	l iy p f r ao g
+2	[LEAPFROGGED]	l iy p f r ao g d
+2	[LEAPFROGGING]	l iy p f r ao g ih ng
+2	[LEAPFROGS]	l iy p f r ao g z
+2	[LEAPING]	l iy p ih ng
+2	[LEAPS]	l iy p s
+2	[LEAPT]	l eh p t
+2	[LEAR]	l ih r
+2	[LEARIER]	l ih r iy er
+2	[LEARIEST]	l ih r iy ah s t
+2	[LEARN]	l er n
+2	[LEARNABILITIES]	l er n ah b ah l ay t s
+2	[LEARNABILITY]	l eh r n ah b ih l ah t iy
+2	[LEARNABLE]	l er n ah b ah l
+2	[LEARNED]	l er n d
+2	[LEARNEDLY]	l er n ih d l ih
+2	[LEARNEDNESS]	l er n d ah n s ah z
+2	[LEARNEDNESSES]	l er n d ah n s ah z
+2	[LEARNER]	l er n er
+2	[LEARNERS]	l er n er z
+2	[LEARNING]	l er n ih ng
+2	[LEARNINGS]	l er n ih ng z
+2	[LEARNS]	l er n z
+2	[LEARNT]	l er n t
+2	[LEARS]	l ih r z
+2	[LEARY]	l ih r iy
+2	[LEAS]	l iy z
+2	[LEASABLE]	l iy s ah b ah l
+2	[LEASE]	l iy s
+2	[LEASEBACK]	l iy s b ae k
+2	[LEASEBACKS]	l iy s b ae k s
+2	[LEASED]	l iy s t
+2	[LEASEHOLD]	l iy s hh ow l d
+2	[LEASEHOLDER]	l iy s hh ow l d ah r
+2	[LEASEHOLDERS]	l iy s hh ow l d ah z
+2	[LEASEHOLDS]	l iy s hh ow l d z
+2	[LEASER]	l iy s er
+2	[LEASERS]	l iy s er z
+2	[LEASES]	l iy s ih z
+2	[LEASH]	l iy sh
+2	[LEASHED]	l iy sh t
+2	[LEASHES]	l iy sh ih z
+2	[LEASHING]	l iy sh ih ng
+2	[LEASING]	l iy s ih ng
+2	[LEASINGS]	l iy s ih ng z
+2	[LEAST]	l iy s t
+2	[LEASTS]	l iy s t s
+2	[LEASTWAYS]	l iy s t w ey z
+2	[LEASTWISE]	l iy s t w ay z
+2	[LEATHER]	l eh dh er
+2	[LEATHERBACK]	l eh dh er b ae k
+2	[LEATHERBACKS]	l eh dh er b ae k s
+2	[LEATHERED]	l eh dh ah d
+2	[LEATHERETTE]	l eh dh ah r eh t
+2	[LEATHERETTES]	l eh dh er ah t s
+2	[LEATHERIER]	l eh dh er iy er
+2	[LEATHERIEST]	l eh dh er ah s t
+2	[LEATHERINESS]	l eh dh er ay n z
+2	[LEATHERINESSES]	l eh th er ah n z iy n z
+2	[LEATHERING]	l eh dh ah ih ng
+2	[LEATHERINGS]	l eh dh er ih ng z
+2	[LEATHERLEAF]	l eh dh er l iy f
+2	[LEATHERLEAFS]	l eh dh er l ey s
+2	[LEATHERLEAVES]	l eh dh er l iy v z
+2	[LEATHERLIKE]	l eh dh er l ay k
+2	[LEATHERMAN]	l eh dh er m ah n
+2	[LEATHERMEN]	l eh dh er m ah n
+2	[LEATHERN]	l eh dh er n
+2	[LEATHERNECK]	l eh dh ah n eh k
+2	[LEATHERNECKS]	l eh dh ah n eh k s
+2	[LEATHERS]	l eh dh er z
+2	[LEATHERWEAR]	l eh dh er w eh r
+2	[LEATHERWEARS]	l eh dh er w eh r z
+2	[LEATHERWOOD]	l eh dh er w uh d
+2	[LEATHERWOODS]	l eh dh er w uh d z
+2	[LEATHERWORK]	l eh dh ah w er k
+2	[LEATHERWORKS]	l eh dh er w er k s
+2	[LEATHERY]	l eh dh er iy
+2	[LEAVE]	l iy v
+2	[LEAVED]	l iy v d
+2	[LEAVEN]	l eh v ah n
+2	[LEAVENED]	l eh v ah n d
+2	[LEAVENER]	l eh v ah n er
+2	[LEAVENERS]	l iy v n er z
+2	[LEAVENING]	l eh v ah n ih ng
+2	[LEAVENINGS]	l eh v ah n ih ng z
+2	[LEAVENS]	l eh v ah n z
+2	[LEAVER]	l iy v er
+2	[LEAVERS]	l iy v er z
+2	[LEAVES]	l iy v z
+2	[LEAVIER]	l iy v iy er
+2	[LEAVIEST]	l iy v iy ah s t
+2	[LEAVING]	l iy v ih ng
+2	[LEAVINGS]	l iy v ih ng z
+2	[LEAVY]	l iy v iy
+2	[LEBEN]	l eh b ah n
+2	[LEBENS]	l eh b ah n z
+2	[LEBENSRAUM]	l ey b ah n z r aw m
+2	[LEBENSRAUMS]	l eh b ah n s r ah m z
+2	[LEBKUCHEN]	l eh b k ah v ah n
+2	[LECH]	l eh k
+2	[LECHAYIM]	l ah k ay ih m
+2	[LECHAYIMS]	l eh k ay ay m z
+2	[LECHED]	l eh k t
+2	[LECHER]	l eh ch er
+2	[LECHERED]	l eh k er d
+2	[LECHERIES]	l eh ch ah r ih z
+2	[LECHERING]	l eh k er ih ng
+2	[LECHEROUS]	l eh ch er ah s
+2	[LECHEROUSLY]	l eh k er ah s l iy
+2	[LECHEROUSNESS]	l eh k er ah s n ah s
+2	[LECHEROUSNESSES]	l eh k er ah z n iy s
+2	[LECHERS]	l eh ch ah z
+2	[LECHERY]	l eh ch ah r iy
+2	[LECHES]	l eh k ah s
+2	[LECHING]	l eh k ih ng
+2	[LECHWE]	l eh ch w ey
+2	[LECHWES]	l eh k w eh z
+2	[LECITHIN]	l eh s ah th ah n
+2	[LECITHINASE]	l eh k ih s t ay n ah s
+2	[LECITHINASES]	l eh k ah s th ay n ah s
+2	[LECITHINS]	l eh s ah th ah n z
+2	[LECTERN]	l eh k t er n
+2	[LECTERNS]	l eh k t ah n z
+2	[LECTIN]	l eh k t ih n
+2	[LECTINS]	l eh k t ah n z
+2	[LECTION]	l eh k sh ah n
+2	[LECTIONARIES]	l eh k t ah n ih r iy z
+2	[LECTIONARY]	l eh k t ah n eh r iy
+2	[LECTIONS]	l eh k sh ah n z
+2	[LECTOR]	l eh k t er
+2	[LECTORS]	l eh k t er z
+2	[LECTOTYPE]	l eh k t ah t p ay
+2	[LECTOTYPES]	l eh k t ah t ay p s
+2	[LECTURE]	l eh k ch er
+2	[LECTURED]	l eh k ch er d
+2	[LECTURER]	l eh k ch er er
+2	[LECTURERS]	l eh k ch er er z
+2	[LECTURES]	l eh k ch er z
+2	[LECTURESHIP]	l eh k ch ah sh ih p
+2	[LECTURESHIPS]	l eh k ch ah sh ih p s
+2	[LECTURING]	l eh k ch er ih ng
+2	[LECYTHI]	l eh s iy th iy
+2	[LECYTHIS]	l eh s ih th iy z
+2	[LECYTHUS]	l eh s ih th ah s
+2	[LED]	l eh d
+2	[LEDE]	l iy d
+2	[LEDERHOSEN]	l ey d ah hh ow z ah n
+2	[LEDES]	l eh d z
+2	[LEDGE]	l eh jh
+2	[LEDGED]	l eh jh d
+2	[LEDGER]	l eh jh er
+2	[LEDGERS]	l eh jh er z
+2	[LEDGES]	l eh jh ih z
+2	[LEDGIER]	l eh jh iy er
+2	[LEDGIEST]	l eh jh ih s t
+2	[LEDGY]	l eh jh iy
+2	[LEE]	l iy
+2	[LEEBOARD]	l iy b er aa d
+2	[LEEBOARDS]	l iy b er aa d z
+2	[LEECH]	l iy ch
+2	[LEECHCRAFT]	l iy k s t r aa f t
+2	[LEECHCRAFTS]	l iy k s t r ae f t s
+2	[LEECHED]	l iy ch t
+2	[LEECHES]	l iy ch ih z
+2	[LEECHING]	l iy ch ih ng
+2	[LEECHLIKE]	l iy ch l ay k
+2	[LEEK]	l iy k
+2	[LEEKS]	l iy k s
+2	[LEER]	l ih ah
+2	[LEERED]	l ih ah d
+2	[LEERIER]	l ih r iy er
+2	[LEERIEST]	l iy r iy ah s t
+2	[LEERILY]	l ih ah r ih l iy
+2	[LEERINESS]	l ih r iy n ah s
+2	[LEERINESSES]	l ih r ih n ah s ih z
+2	[LEERING]	l ih ah r ih ng
+2	[LEERINGLY]	l ih r ih ng l iy
+2	[LEERS]	l ih ah z
+2	[LEERY]	l ih r iy
+2	[LEES]	l iy z
+2	[LEET]	l iy t
+2	[LEETS]	l iy t s
+2	[LEEWARD]	l iy w er d
+2	[LEEWARDLY]	l iy w er d l iy
+2	[LEEWARDS]	l iy w er d z
+2	[LEEWAY]	l iy w ey
+2	[LEEWAYS]	l iy w ey z
+2	[LEFT]	l eh f t
+2	[LEFTER]	l eh f t er
+2	[LEFTEST]	l eh f t ah s t
+2	[LEFTIE]	l eh f t iy
+2	[LEFTIES]	l eh f t iy z
+2	[LEFTISH]	l eh f t ih sh
+2	[LEFTISM]	l eh f t ih z ah m
+2	[LEFTISMS]	l eh f t ih z ah m z
+2	[LEFTIST]	l eh f t ih s t
+2	[LEFTISTS]	l eh f t ih s t s
+2	[LEFTMOST]	l eh f t m ow s t
+2	[LEFTOVER]	l eh f t ow v er
+2	[LEFTOVERS]	l eh f t ow v er z
+2	[LEFTS]	l eh f t s
+2	[LEFTWARD]	l eh f t w er d
+2	[LEFTWARDS]	l eh f t w er d z
+2	[LEFTWING]	l eh f t w ih ng
+2	[LEFTY]	l eh f t iy
+2	[LEG]	l eh g
+2	[LEGACIES]	l eh g ah s iy z
+2	[LEGACY]	l eh g ah s iy
+2	[LEGAL]	l iy g ah l
+2	[LEGALESE]	l eh g ah l iy s
+2	[LEGALESES]	l ah g ey l ah s ah s
+2	[LEGALISATION]	l eh g ah s ah l ih z ey sh ah n
+2	[LEGALISATIONS]	l eh g ah l ah s ey sh ah n z
+2	[LEGALISE]	l iy g ah l ay z
+2	[LEGALISED]	l iy g ah l ay z d
+2	[LEGALISES]	l iy g ah l ay z ih z
+2	[LEGALISING]	l iy g ah l ay z ih ng
+2	[LEGALISM]	l iy g ah l ih z ah m
+2	[LEGALISMS]	l iy g ah l ih z ah m z
+2	[LEGALIST]	l iy g ah l ih s t
+2	[LEGALISTIC]	l eh g ah l ih s t ih k
+2	[LEGALISTICALLY]	l eh g ah l eh s t ih k l iy
+2	[LEGALISTS]	l iy g ah l ih s t s
+2	[LEGALITIES]	l iy g ae l ih t iy z
+2	[LEGALITY]	l iy g ae l ah t iy
+2	[LEGALIZATION]	l iy g ah l ah z ey sh ah n
+2	[LEGALIZATIONS]	l eh g ah l ah z ey sh ah n z
+2	[LEGALIZE]	l iy g ah l ay z
+2	[LEGALIZED]	l iy g ah l ay z d
+2	[LEGALIZER]	l iy g ah l ay z er
+2	[LEGALIZERS]	l iy g ah l ay z er z
+2	[LEGALIZES]	l iy g ah l ay z ih z
+2	[LEGALIZING]	l iy g ah l ay z ih ng
+2	[LEGALLY]	l iy g ah l iy
+2	[LEGALS]	l iy g ah l z
+2	[LEGATE]	l eh g ah t
+2	[LEGATED]	l eh g ah t ih d
+2	[LEGATEE]	l eh g ah t iy
+2	[LEGATEES]	l eh g ah t iy z
+2	[LEGATES]	l eh g ah t s
+2	[LEGATESHIP]	l eh g ah s t ih hh
+2	[LEGATESHIPS]	l eh g ah t s ih z
+2	[LEGATINE]	l eh g ah t iy n
+2	[LEGATING]	l eh g ah t ih ng
+2	[LEGATION]	l ih g ey sh n
+2	[LEGATIONS]	l ih g ey sh n z
+2	[LEGATO]	l ah g aa t ow
+2	[LEGATOR]	l eh g ah t er
+2	[LEGATORS]	l eh g ah t er z
+2	[LEGATOS]	l eh g ah t ow z
+2	[LEGEND]	l eh jh ah n d
+2	[LEGENDARIES]	l eh jh ah n eh r iy z
+2	[LEGENDARILY]	l eh jh ah n eh r ah l iy
+2	[LEGENDARY]	l eh jh ah n d eh r iy
+2	[LEGENDIZE]	l eh jh ah n ay z d
+2	[LEGENDIZED]	l eh jh ah n d ay z d
+2	[LEGENDIZES]	l eh jh ah n ay z d
+2	[LEGENDIZING]	l eh jh ah n d ay z ih ng
+2	[LEGENDRIES]	l eh g ah n d r iy z
+2	[LEGENDRY]	l eh g ih n d r iy
+2	[LEGENDS]	l eh jh ah n d z
+2	[LEGER]	l eh jh er
+2	[LEGERDEMAIN]	l eh jh er d ah m ey n
+2	[LEGERDEMAINS]	l eh jh er d eh m ah n z ih z
+2	[LEGERITIES]	l ah g eh r ah t iy z
+2	[LEGERITY]	l ih jh eh r ah t iy
+2	[LEGERS]	l eh jh er z
+2	[LEGES]	l iy jh ih z
+2	[LEGGED]	l eh g ah d
+2	[LEGGIER]	l eh g iy er
+2	[LEGGIERO]	l eh g ih r ow
+2	[LEGGIES]	l eh g iy z
+2	[LEGGIEST]	l eh jh iy ah s t
+2	[LEGGIN]	l eh g ih n
+2	[LEGGINESS]	l eh g iy n ah s
+2	[LEGGINESSES]	l eh g ih n ah s ih z
+2	[LEGGING]	l eh g ih ng
+2	[LEGGINGS]	l eh g ih ng z
+2	[LEGGINS]	l eh g ih n z
+2	[LEGGY]	l eh g iy
+2	[LEGHOLD]	l eh g hh ah l d
+2	[LEGHOLDS]	l eh g hh ah l d z
+2	[LEGHORN]	l eh g hh ao r n
+2	[LEGHORNS]	l eh g hh ao r n z
+2	[LEGIBILITIES]	l ah jh ih b ah t ah l ay z
+2	[LEGIBILITY]	l eh jh ah b ih l ah t iy
+2	[LEGIBLE]	l eh jh ah b ah l
+2	[LEGIBLY]	l eh jh ah b ah l iy
+2	[LEGION]	l iy jh ah n
+2	[LEGIONARIES]	l iy jh ah n eh r iy z
+2	[LEGIONARY]	l iy jh ah n eh r iy
+2	[LEGIONELLA]	l iy jh ah n eh l ah
+2	[LEGIONELLAS]	l ey jh ow n eh l ah n ah s
+2	[LEGIONNAIRE]	l iy jh ah n eh r
+2	[LEGIONNAIRES]	l iy jh ah n eh r z
+2	[LEGIONS]	l iy jh ah n z
+2	[LEGISLATE]	l eh jh ih s l ey t
+2	[LEGISLATED]	l eh jh ah s l ey t ah d
+2	[LEGISLATES]	l eh jh ih s l ey t s
+2	[LEGISLATING]	l eh jh ih s l ey t ih ng
+2	[LEGISLATION]	l eh jh ah s l ey sh ah n
+2	[LEGISLATIONS]	l eh jh ah s l ey sh ah n z
+2	[LEGISLATIVE]	l eh jh ah s l ey t ih v
+2	[LEGISLATIVELY]	l eh jh ih s l ey t ih v l iy
+2	[LEGISLATIVES]	l eh jh ah s l ey t ih v z
+2	[LEGISLATOR]	l eh jh ah s l ey t er
+2	[LEGISLATORIAL]	l eh jh ah s ah t l eh r iy ah
+2	[LEGISLATORS]	l eh jh ah s l ey t er z
+2	[LEGISLATORSHIP]	l eh jh ih s l ey t er sh ih p
+2	[LEGISLATORSHIPS]	l eh jh ah s l ey t er z
+2	[LEGISLATURE]	l eh jh ah s l ey ch er
+2	[LEGISLATURES]	l eh jh ih s l ey ch er z
+2	[LEGIST]	l iy jh ih s t
+2	[LEGISTS]	l eh jh ih s t s
+2	[LEGIT]	l eh jh ih t
+2	[LEGITIMACIES]	l eh jh ah t ih m ih k ah s
+2	[LEGITIMACY]	l ah jh ih t ah m ah s iy
+2	[LEGITIMATE]	l ah jh ih t ah m ah t
+2	[LEGITIMATED]	l ah jh ih t ah m ah t ih d
+2	[LEGITIMATELY]	l ah jh ih t ah m ah t l iy
+2	[LEGITIMATES]	l eh jh ah t ay t ah m z
+2	[LEGITIMATING]	l eh jh ah t ih t ih ng
+2	[LEGITIMATION]	l ih jh ih t ih m ey sh n
+2	[LEGITIMATIONS]	l eh jh ah t ey sh m ah n ah s
+2	[LEGITIMATIZE]	l ih jh ih t ih m ah t ay z
+2	[LEGITIMATIZED]	l ih jh ih t ih m ah t ay z d
+2	[LEGITIMATIZES]	l ih jh ih t ih m ah t ay z ih z
+2	[LEGITIMATIZING]	l ih jh ih t ih m ah t ay z ih ng
+2	[LEGITIMATOR]	l eh jh ah t ey t er m
+2	[LEGITIMATORS]	l eh jh ah t ay m ah n t er z
+2	[LEGITIMISE]	l eh jh ah t ih m ah s
+2	[LEGITIMISED]	l ah jh ih t ah m ah s t
+2	[LEGITIMISES]	l eh jh ah t ih z m ih n z
+2	[LEGITIMISING]	l ah jh ih t ah m ih ng z
+2	[LEGITIMISM]	l ah jh ih t ah m ah z ah m
+2	[LEGITIMISMS]	l ah jh ih t ah m ah n z ih z
+2	[LEGITIMIST]	l ah jh ih t ah m ah s t
+2	[LEGITIMISTS]	l ah jh ih t ah m ah s t s
+2	[LEGITIMIZATION]	l eh jh ah t ah m ih z ih n ah d
+2	[LEGITIMIZATIONS]	l eh jh ah t ah m ih z ah n ah s
+2	[LEGITIMIZE]	l ah jh ih t ah m ay z
+2	[LEGITIMIZED]	l ih jh ih t ah m ay z d
+2	[LEGITIMIZER]	l eh jh ah t ay m ah s er
+2	[LEGITIMIZERS]	l eh jh ah t ih m ih n z er z
+2	[LEGITIMIZES]	l ih jh ih t ah m ay z ih z
+2	[LEGITIMIZING]	l ih jh ih t ah m ay z ih ng
+2	[LEGITIMIZINGS]	l eh jh ah t ay m ih s ih ng z
+2	[LEGITS]	l eh jh ih t s
+2	[LEGLESS]	l eh g l ah s
+2	[LEGLIKE]	l eh g l ay k
+2	[LEGMAN]	l eh g m ae n
+2	[LEGMEN]	l eh g m ah n
+2	[LEGONG]	l eh g ao ng
+2	[LEGONGS]	l eh g aa ng z
+2	[LEGROOM]	l ah g r uw m
+2	[LEGROOMS]	l eh g r uw m z
+2	[LEGS]	l eh g z
+2	[LEGUME]	l eh g y uw m
+2	[LEGUMES]	l eh g y uw m z
+2	[LEGUMIN]	l eh g y ah m ah n
+2	[LEGUMINOUS]	l ih g y uw m ih n ah s
+2	[LEGUMINS]	l eh g y ah m ah n z
+2	[LEGWARMER]	l eh g w ao m ah
+2	[LEGWARMERS]	l eh g w ao m ah z
+2	[LEGWORK]	l eh g w er k
+2	[LEGWORKS]	l eh g w er k s
+2	[LEHAYIM]	l ah hh ay ah m
+2	[LEHAYIMS]	l ah hh ay ah m z
+2	[LEHR]	l eh r
+2	[LEHRS]	l eh r z
+2	[LEHUA]	l ah hh uw ah
+2	[LEHUAS]	l eh hh y uw ah s
+2	[LEI]	l ey
+2	[LEIOMYOMA]	l ay ow m iy ah m ah
+2	[LEIOMYOMAS]	l ay ow m iy ah z ah m
+2	[LEIOMYOMATA]	l iy ow m ow eh t ah m ah
+2	[LEIS]	l ey z
+2	[LEISHMANIA]	l iy sh m ey n iy ah
+2	[LEISHMANIAL]	l iy sh iy m ey n iy ah l
+2	[LEISHMANIAS]	l iy sh ah m ey n iy ah s
+2	[LEISHMANIASES]	l iy sh ah m ey n iy ah s
+2	[LEISHMANIASIS]	l iy sh m ah n ay ah s ih s
+2	[LEISHMANIASISES]	l iy sh ah m n ay s ah s
+2	[LEISTER]	l iy s t er
+2	[LEISTERED]	l ay s t er d
+2	[LEISTERING]	l ay s t er ih ng
+2	[LEISTERS]	l ay s t er z
+2	[LEISURE]	l eh zh er
+2	[LEISURED]	l eh zh ah d
+2	[LEISURELINESS]	l ay v er s ay n ah l z
+2	[LEISURELINESSES]	l eh v er s iy n ah l z ih n z
+2	[LEISURELY]	l iy z er l iy
+2	[LEISURES]	l eh zh er z
+2	[LEITMOTIF]	l ay t m ow t iy f
+2	[LEITMOTIFS]	l ay t t ah m ah t s
+2	[LEITMOTIV]	l eh t ah t aa m ih t
+2	[LEITMOTIVS]	l eh t iy t aa m ih t s
+2	[LEK]	l eh k
+2	[LEKE]	l eh k iy
+2	[LEKKED]	l eh k t
+2	[LEKKING]	l eh k ih ng
+2	[LEKS]	l eh k s
+2	[LEKU]	l eh k uw
+2	[LEKVAR]	l eh k v er
+2	[LEKVARS]	l eh k v er z
+2	[LEKYTHI]	l eh k ih th iy
+2	[LEKYTHOI]	l eh k ih th oy
+2	[LEKYTHOS]	l eh k ih th ow z
+2	[LEKYTHUS]	l eh k ih th uw s
+2	[LEMAN]	l iy m ah n
+2	[LEMANS]	l eh m ah n z
+2	[LEMMA]	l eh m ah
+2	[LEMMAS]	l eh m ah z
+2	[LEMMATA]	l eh m ah t ah
+2	[LEMMATIZE]	l eh m ah t ay z
+2	[LEMMATIZED]	l eh m ah t ay z d
+2	[LEMMATIZES]	l eh m ah t ay z ih z
+2	[LEMMATIZING]	l eh m ah t ay z ih ng
+2	[LEMMING]	l eh m ih ng
+2	[LEMMINGLIKE]	l eh m ih ng l ay k
+2	[LEMMINGS]	l eh m ih ng z
+2	[LEMNISCAL]	l eh m ih n s k ah l
+2	[LEMNISCATE]	l eh m n ih s k ih t
+2	[LEMNISCATES]	l eh m n ih s k ey t s
+2	[LEMNISCI]	l eh m n s iy s iy
+2	[LEMNISCUS]	l eh m n ih s k ah s
+2	[LEMON]	l eh m ah n
+2	[LEMONADE]	l eh m ah n ey d
+2	[LEMONADES]	l eh m ah n ey d z
+2	[LEMONGRASS]	l eh m ah ng g r ah s
+2	[LEMONGRASSES]	l eh m ah n g r ae s ih z
+2	[LEMONIER]	l eh m ah n iy er
+2	[LEMONIEST]	l eh m ah n ah s t
+2	[LEMONISH]	l eh m ah n ih sh
+2	[LEMONLIKE]	l eh m ah n l ay k
+2	[LEMONS]	l eh m ah n z
+2	[LEMONY]	l eh m ah n iy
+2	[LEMPIRA]	l eh m p r aa
+2	[LEMPIRAS]	l eh m p r ao z
+2	[LEMUR]	l iy m er
+2	[LEMURES]	l eh m y ah r iy z
+2	[LEMURINE]	l eh m y er ay n
+2	[LEMURLIKE]	l eh m y er l ah k
+2	[LEMUROID]	l iy m ah oy d
+2	[LEMUROIDS]	l eh m y er oy d z
+2	[LEMURS]	l iy m er z
+2	[LEND]	l eh n d
+2	[LENDABLE]	l eh n d ah b ah l
+2	[LENDER]	l eh n d er
+2	[LENDERS]	l eh n d er z
+2	[LENDING]	l eh n d ih ng
+2	[LENDINGS]	l eh n d ih ng z
+2	[LENDS]	l eh n d z
+2	[LENES]	l iy n z
+2	[LENGTH]	l eh ng k th
+2	[LENGTHEN]	l eh ng th ah n
+2	[LENGTHENED]	l eh ng th ah n d
+2	[LENGTHENER]	l eh ng th ah n er
+2	[LENGTHENERS]	l eh ng th ah n er z
+2	[LENGTHENING]	l eh ng th ah n ih ng
+2	[LENGTHENINGS]	l eh ng th ah n ih ng z
+2	[LENGTHENS]	l eh ng th ah n z
+2	[LENGTHIER]	l eh ng th ih ah r
+2	[LENGTHIEST]	l eh ng th ih ih s t
+2	[LENGTHILY]	l eh ng th ih l ih
+2	[LENGTHINESS]	l eh ng th iy n ah s
+2	[LENGTHINESSES]	l eh ng th ah n s iy n z
+2	[LENGTHS]	l eh ng k th s
+2	[LENGTHWAYS]	l eh ng th w ey z
+2	[LENGTHWISE]	l eh ng th w ay z
+2	[LENGTHY]	l eh ng th iy
+2	[LENIENCE]	l iy n iy ah n s
+2	[LENIENCES]	l eh n iy ah n s ih z
+2	[LENIENCIES]	l eh n iy ah n s ih z
+2	[LENIENCY]	l iy n y ah n s iy
+2	[LENIENT]	l iy n iy ah n t
+2	[LENIENTLY]	l iy n y ah n t l iy
+2	[LENIS]	l iy n ah s
+2	[LENITE]	l iy n ay t
+2	[LENITED]	l eh n ih t ih d
+2	[LENITES]	l eh n ih t s
+2	[LENITIES]	l eh n ah t iy z
+2	[LENITING]	l eh n ih t ih ng
+2	[LENITION]	l ih n ih sh ah n
+2	[LENITIONS]	l ah n ih sh ah n z
+2	[LENITIVE]	l eh n ih t ih v
+2	[LENITIVELY]	l eh n ih t ih v l iy
+2	[LENITIVES]	l eh n ih t ih v z
+2	[LENITY]	l eh n ih t iy
+2	[LENO]	l eh n ow
+2	[LENOS]	l iy n ow z
+2	[LENS]	l eh n z
+2	[LENSE]	l eh n s
+2	[LENSED]	l eh n s t
+2	[LENSES]	l eh n z ah z
+2	[LENSING]	l eh n s ih ng
+2	[LENSINGS]	l eh n s ih ng z
+2	[LENSLESS]	l eh n s l ah s
+2	[LENSMAN]	l eh n s m ah n
+2	[LENSMEN]	l eh n s m ah n
+2	[LENT]	l eh n t
+2	[LENTAMENTE]	l eh n t ey m ah n t
+2	[LENTANDO]	l eh n t aa n d ow
+2	[LENTEN]	l eh n t ah n
+2	[LENTIC]	l eh n t ih k
+2	[LENTICEL]	l eh n t ih s eh l
+2	[LENTICELS]	l eh n t ah s ah l z
+2	[LENTICULAR]	l eh n t ih k y uh l ah
+2	[LENTICULE]	l eh n t ah k y uw l
+2	[LENTICULES]	l eh n t ah k y uw l z
+2	[LENTIGINES]	l eh n t ih g ay n z
+2	[LENTIGO]	l eh n t ay g ow
+2	[LENTIL]	l eh n t ah l
+2	[LENTILS]	l eh n t ah l z
+2	[LENTISK]	l eh n t ih s k
+2	[LENTISKS]	l eh n t ih k s
+2	[LENTISSIMO]	l eh n t ih s iy ow
+2	[LENTIVIRUS]	l eh n t ih v iy r ah s
+2	[LENTIVIRUSES]	l eh n t ih v ih r ih s t s
+2	[LENTO]	l eh n t ow
+2	[LENTOID]	l eh n t oy d
+2	[LENTOIDS]	l eh n t oy d z
+2	[LENTOS]	l eh n t ow z
+2	[LEONE]	l iy ow n
+2	[LEONES]	l iy ow n z
+2	[LEONINE]	l iy ah n ay n
+2	[LEOPARD]	l eh p er d
+2	[LEOPARDESS]	l eh p ah d eh s
+2	[LEOPARDESSES]	l eh p ah d eh s ih z
+2	[LEOPARDS]	l eh p er d z
+2	[LEOTARD]	l iy ah t aa r d
+2	[LEOTARDED]	l eh t ah d r eh d
+2	[LEOTARDS]	l iy ah t er d z
+2	[LEPER]	l eh p er
+2	[LEPERS]	l eh p er z
+2	[LEPIDOLITE]	l eh p ih d ah l ay t
+2	[LEPIDOLITES]	l eh p ih d ah l ay z t
+2	[LEPIDOPTERA]	l eh p ah t ah p aa r d ah
+2	[LEPIDOPTERAN]	l eh p ah t ah p aa r d ah n
+2	[LEPIDOPTERANS]	l eh p ah t ah p aa r d ah n z
+2	[LEPIDOPTERIST]	l eh p ah d ao p er ah t s
+2	[LEPIDOPTERISTS]	l eh p ah d ao p er ah t s ih d z
+2	[LEPIDOPTEROLOGY]	l eh p ih d aa p t er r aa l ah jh iy
+2	[LEPIDOPTEROUS]	l eh p ah t ah p ao r ah d ah s
+2	[LEPIDOTE]	l eh p ih d ow t
+2	[LEPIDOTES]	l eh p ah t ow d z
+2	[LEPORID]	l eh p er ih d
+2	[LEPORIDAE]	l eh p er ay d ey
+2	[LEPORIDS]	l eh p er ah d z
+2	[LEPORINE]	l eh p ah r ay n
+2	[LEPRECHAUN]	l eh p er k aw n
+2	[LEPRECHAUNISH]	l eh p r ah hh ao n ch ih z
+2	[LEPRECHAUNS]	l eh p er k ao n z
+2	[LEPROMATOUS]	l eh p r ow m ah d ah s
+2	[LEPROSARIA]	l eh p r ah z ao r iy ah
+2	[LEPROSARIUM]	l eh p r ah s eh ah r iy ah m
+2	[LEPROSARIUMS]	l eh p r ow z ah m ah s
+2	[LEPROSE]	l eh p r ow z
+2	[LEPROSIES]	l eh p r ah s iy z
+2	[LEPROSY]	l eh p r ah s iy
+2	[LEPROTIC]	l eh p r aa t ih k
+2	[LEPROUS]	l eh p r ah s
+2	[LEPROUSLY]	l ah p r uw l s iy
+2	[LEPT]	l eh p t
+2	[LEPTA]	l eh p t ah
+2	[LEPTIN]	l eh p t ih n
+2	[LEPTINS]	l eh p t ih n z
+2	[LEPTOCEPHALI]	l eh p t ow s eh f ah l iy
+2	[LEPTOCEPHALUS]	l eh p t ah l aa s f ah k ah s
+2	[LEPTON]	l eh p t aa n
+2	[LEPTONIC]	l eh p t aa n ih k
+2	[LEPTONS]	l eh p t ah n z
+2	[LEPTOPHOS]	l eh p t ah f ow z
+2	[LEPTOPHOSES]	l eh p t ah f ow z ih z
+2	[LEPTOSOME]	l eh p t ow s ay m
+2	[LEPTOSOMES]	l eh p t ow s ay m z
+2	[LEPTOSPIRAL]	l eh p t ah p s ih r ah l
+2	[LEPTOSPIRE]	l eh p t ow s p ay r
+2	[LEPTOSPIRES]	l eh p t ah p s er z
+2	[LEPTOSPIROSES]	l eh p t ah p s ao r s ah s
+2	[LEPTOSPIROSIS]	l eh p t ah p s ao r s ah s
+2	[LEPTOTENE]	l eh p t ah t ow n
+2	[LEPTOTENES]	l eh p t ah t ah n z
+2	[LESBIAN]	l eh z b iy ah n
+2	[LESBIANISM]	l eh z b iy ah n ih z ah m
+2	[LESBIANISMS]	l eh s b iy ah n ah s t s
+2	[LESBIANS]	l eh z b iy ah n z
+2	[LESBIGAY]	l ah z b ay g ey
+2	[LESBIGAYS]	l eh s b ih g iy z
+2	[LESION]	l iy zh ah n
+2	[LESIONED]	l iy s iy ah n d
+2	[LESIONING]	l iy s iy ah n ih ng
+2	[LESIONS]	l iy zh ah n z
+2	[LESPEDEZA]	l eh s p eh d iy s ah
+2	[LESPEDEZAS]	l eh s p iy d ah s ah z
+2	[LESS]	l eh s
+2	[LESSEE]	l eh s iy
+2	[LESSEES]	l eh s iy z
+2	[LESSEESHIP]	l eh s ih sh ah p
+2	[LESSEESHIPS]	l eh s ih sh ah p s
+2	[LESSEN]	l eh s ah n
+2	[LESSENED]	l eh s ah n d
+2	[LESSENING]	l eh s ah n ih ng
+2	[LESSENS]	l eh s ah n z
+2	[LESSER]	l eh s er
+2	[LESSON]	l eh s ah n
+2	[LESSONED]	l eh s ah n d
+2	[LESSONING]	l eh s ah n ih ng
+2	[LESSONS]	l eh s ah n z
+2	[LESSOR]	l eh s er
+2	[LESSORS]	l eh s er z
+2	[LEST]	l eh s t
+2	[LET]	l eh t
+2	[LETCH]	l eh ch
+2	[LETCHED]	l eh ch t
+2	[LETCHES]	l eh ch ah z
+2	[LETCHING]	l eh ch ih ng
+2	[LETDOWN]	l eh t d aw n
+2	[LETDOWNS]	l eh t d aw n z
+2	[LETHAL]	l iy th ah l
+2	[LETHALITIES]	l eh th ah t ih l ah t iy z
+2	[LETHALITY]	l iy th ae l ah t iy
+2	[LETHALLY]	l iy th ah l iy
+2	[LETHALS]	l ey th ah l z
+2	[LETHARGIC]	l ah th aa r jh ih k
+2	[LETHARGICALLY]	l ih th aa jh ih k l ih
+2	[LETHARGIES]	l eh th er jh iy z
+2	[LETHARGY]	l eh th er jh iy
+2	[LETHE]	l iy th iy
+2	[LETHEAN]	l iy th iy ah n
+2	[LETHES]	l eh dh ih z
+2	[LETOUT]	l eh t aw t
+2	[LETOUTS]	l eh t aw t s
+2	[LETS]	l eh t s
+2	[LETTED]	l eh t ih d
+2	[LETTER]	l eh t er
+2	[LETTERBOX]	l ey t ah b aa k s
+2	[LETTERBOXED]	l eh t ah b aa k s t
+2	[LETTERBOXES]	l eh t ah b aa k s ih z
+2	[LETTERBOXING]	l eh t ah b aa k s ih ng
+2	[LETTERBOXINGS]	l eh t er b r ah k s ih ng z
+2	[LETTERED]	l eh t er d
+2	[LETTERER]	l eh t er er
+2	[LETTERERS]	l eh t er er z
+2	[LETTERFORM]	l eh t er f ao r m
+2	[LETTERFORMS]	l eh t er f ao r m z
+2	[LETTERHEAD]	l eh t er hh eh d
+2	[LETTERHEADS]	l eh t ah hh eh d z
+2	[LETTERING]	l eh t er ih ng
+2	[LETTERINGS]	l eh t er ih ng z
+2	[LETTERMAN]	l eh t er m ah n
+2	[LETTERMEN]	l eh t er m ah n
+2	[LETTERPRESS]	l eh t er p r eh s
+2	[LETTERPRESSES]	l eh t er p r eh s ah s
+2	[LETTERS]	l eh t er z
+2	[LETTERSPACING]	l eh t er s p ey s ih ng
+2	[LETTERSPACINGS]	l eh t er s p ey s ih ng z
+2	[LETTING]	l eh t ih ng
+2	[LETTUCE]	l eh t ah s
+2	[LETTUCES]	l ey t ih s ih z
+2	[LETUP]	l eh t ah p
+2	[LETUPS]	l eh t ah p s
+2	[LEU]	l uw
+2	[LEUCEMIA]	l uw s ey m iy ah
+2	[LEUCEMIAS]	l uw s ey m iy ah z
+2	[LEUCEMIC]	l uw s ey m ih k
+2	[LEUCIN]	l uw s ih n
+2	[LEUCINE]	l uw s iy n
+2	[LEUCINES]	l uw s iy n z
+2	[LEUCINS]	l uw s ih n z
+2	[LEUCISM]	l uw s ah m z
+2	[LEUCISMS]	l uw s ah s ah m z
+2	[LEUCISTIC]	l uw s ih s t ih k
+2	[LEUCITE]	l uw s ay t
+2	[LEUCITES]	l uw s ih t s
+2	[LEUCITIC]	l uw s ih t ih k
+2	[LEUCOCIDIN]	l uw k ah d ih s ah n
+2	[LEUCOCIDINS]	l uw k ah d ih s ah n z
+2	[LEUCOCYTE]	l uw k ah s ay t
+2	[LEUCOCYTES]	l uw k ah s ay t s
+2	[LEUCOCYTOSES]	l uw k ah s ey t s
+2	[LEUCOCYTOSIS]	l uw k ah k ey sh ah s
+2	[LEUCOMA]	l uw k ow m ah
+2	[LEUCOMAS]	l uw k ow m ah z
+2	[LEUCON]	l uw k ah n
+2	[LEUCONS]	l uw k ah n z
+2	[LEUCOPENIA]	l uw k ah p iy n iy ah
+2	[LEUCOPENIAS]	l uw k ah p iy n iy ah s
+2	[LEUCOPLAST]	l uw k ah p l ae s t
+2	[LEUCOPLASTS]	l uw k ah p l ae s t s
+2	[LEUCORRHEA]	l uw k ao r iy f ah
+2	[LEUCORRHEAS]	l uw k er iy f ah s
+2	[LEUCORRHOEA]	l uw k ow r ey f iy ow
+2	[LEUCORRHOEAS]	l uw k ow r iy f iy ah z
+2	[LEUCOSES]	l uw k ow s ah z
+2	[LEUCOSIS]	l uw k ow s ih s
+2	[LEUCOTIC]	l uw k ow t ih k
+2	[LEUCOTOMIES]	l uw k ow t ey m iy z
+2	[LEUCOTOMY]	l uw k ow t ey m iy
+2	[LEUD]	l y uw d
+2	[LEUDES]	l uw d iy z
+2	[LEUDS]	l uw d z
+2	[LEUKAEMIA]	l uw k iy m ih ah
+2	[LEUKAEMIAS]	l uw k ey m iy ah z
+2	[LEUKAEMIC]	l uw k ey m ih k
+2	[LEUKAEMOGENESES]	l uw k ah jh ey m ah n s ah z
+2	[LEUKAEMOGENESIS]	l uw k iy m ow jh eh n ih s ih s
+2	[LEUKEMIA]	l uw k iy m iy ah
+2	[LEUKEMIAS]	l uw k ey m iy ah s
+2	[LEUKEMIC]	l uw k iy m ih k
+2	[LEUKEMICS]	l uw k iy m ih k s
+2	[LEUKEMOGENESES]	l uw k ah m aa jh ah n s ah s
+2	[LEUKEMOGENESIS]	l uw k ah m aa jh ah n s iy z
+2	[LEUKEMOGENIC]	l uw k ah m aa jh ih n s ih k
+2	[LEUKEMOID]	l uw k ah m oy d
+2	[LEUKOCYTE]	l uw k ah s ay t
+2	[LEUKOCYTES]	l uw k ah s ay t s
+2	[LEUKOCYTIC]	l uw k ah s ih t ih k
+2	[LEUKOCYTOSES]	l uw k ah s ay k t s
+2	[LEUKOCYTOSIS]	l uw k ow s iy t ih s ah s
+2	[LEUKODYSTROPHY]	l uh k ah d er k ah p ah l iy
+2	[LEUKOMA]	l uw k ow m ah
+2	[LEUKOMAS]	l uw k ow m ah s
+2	[LEUKON]	l iy k ah n
+2	[LEUKONS]	l uw k ah n z
+2	[LEUKOPENIA]	l uw k ow p iy n iy ah
+2	[LEUKOPENIAS]	l uw k ow p iy n iy ah z
+2	[LEUKOPENIC]	l uw k ow p aa n ih k
+2	[LEUKOPLAKIA]	l uw k ah p l ay k ah
+2	[LEUKOPLAKIAS]	l uw k ah p aa l iy k ah s
+2	[LEUKOPLAKIC]	l iy k ow p aa l ih k
+2	[LEUKOPOIESES]	l uw k ow p oy s iy z
+2	[LEUKOPOIESIS]	l uw k ow p oy iy s ih s
+2	[LEUKOPOIETIC]	l iy uw k ow p ay t ih k
+2	[LEUKORRHEA]	l eh k ao r iy ah
+2	[LEUKORRHEAL]	l eh k er w eh l
+2	[LEUKORRHEAS]	l eh k ao r hh iy ah z
+2	[LEUKOSES]	l uw k ow s ah z
+2	[LEUKOSIS]	l uw k ow s ih s
+2	[LEUKOTIC]	l uw k ow t ih k
+2	[LEUKOTOMIES]	l uw k ow t ey m iy z
+2	[LEUKOTOMY]	l uw k ow t ey m iy
+2	[LEUKOTRIENE]	l uw k ow t r ay iy n
+2	[LEUKOTRIENES]	l uw k ah t r iy n iy z
+2	[LEV]	l eh v
+2	[LEVA]	l eh v ah
+2	[LEVAMISOLE]	l ah v ae m ih s ow l
+2	[LEVAMISOLES]	l ah v ae m ah s ow l z
+2	[LEVANT]	l ah v ae n t
+2	[LEVANTED]	l ih v ae n t ih d
+2	[LEVANTER]	l ah v ae n t er
+2	[LEVANTERS]	l ah v ae n t er z
+2	[LEVANTINE]	l eh v ah n t ay n
+2	[LEVANTINES]	l ah v ae n t ay n z
+2	[LEVANTING]	l ih v ae n t ih ng
+2	[LEVANTS]	l ih v ae n t s
+2	[LEVAS]	l eh v ah z
+2	[LEVATOR]	l ih v ey t ah
+2	[LEVATORES]	l eh v ah t ao r iy z
+2	[LEVATORS]	l eh v ah t er z
+2	[LEVEE]	l eh v iy
+2	[LEVEED]	l eh v iy d
+2	[LEVEEING]	l eh v iy ih ng
+2	[LEVEES]	l eh v iy z
+2	[LEVEL]	l eh v ah l
+2	[LEVELED]	l eh v ah l d
+2	[LEVELER]	l eh v ah l er
+2	[LEVELERS]	l eh v ah l er z
+2	[LEVELHEADED]	l eh v ah l hh eh d ah l d
+2	[LEVELHEADEDNESS]	l eh v ah l hh eh d ah n ah s l iy
+2	[LEVELING]	l eh v ah l ih ng
+2	[LEVELLED]	l eh v ah l d
+2	[LEVELLER]	l eh v l ah r
+2	[LEVELLERS]	l eh v l ah z
+2	[LEVELLING]	l eh v ah l ih ng
+2	[LEVELLY]	l eh v ah l iy
+2	[LEVELNESS]	l eh v l ah n s ah z
+2	[LEVELNESSES]	l eh v ah l n s ah z
+2	[LEVELS]	l eh v ah l z
+2	[LEVER]	l eh v er
+2	[LEVERAGE]	l eh v er ih jh
+2	[LEVERAGED]	l iy v er ih jh d
+2	[LEVERAGES]	l eh v er ih jh ih z
+2	[LEVERAGING]	l eh v r ih jh ih ng
+2	[LEVERED]	l iy v ah d
+2	[LEVERET]	l eh v ah r ih t
+2	[LEVERETS]	l eh v ah r ih t s
+2	[LEVERING]	l eh v er ih ng
+2	[LEVERS]	l eh v er z
+2	[LEVIABLE]	l eh v iy ah b ah l
+2	[LEVIATHAN]	l ah v ay ah th ah n
+2	[LEVIATHANS]	l ih v ay ah th ah n z
+2	[LEVIED]	l eh v iy d
+2	[LEVIER]	l eh v y er
+2	[LEVIERS]	l eh v y er z
+2	[LEVIES]	l eh v iy z
+2	[LEVIGATE]	l eh v ih g ey t
+2	[LEVIGATED]	l eh v ah g ey t ih d
+2	[LEVIGATES]	l eh v ah g ey t s
+2	[LEVIGATING]	l eh v ah g ey t ih ng
+2	[LEVIGATION]	l eh v ah g ey sh ah n
+2	[LEVIGATIONS]	l eh v ah g ah t ey sh ah n z
+2	[LEVIN]	l eh v ih n
+2	[LEVINS]	l eh v ih n z
+2	[LEVIRATE]	l eh v ih r ah t
+2	[LEVIRATES]	l eh v er ay t s
+2	[LEVIRATIC]	l eh v ah t r ey ih t ih k
+2	[LEVIS]	l eh v ih s
+2	[LEVITATE]	l eh v ih t ey t
+2	[LEVITATED]	l eh v ih t ey t ih d
+2	[LEVITATES]	l eh v ih t ey t s
+2	[LEVITATING]	l eh v ah t ey t ih ng
+2	[LEVITATION]	l eh v ih t ey sh ah n
+2	[LEVITATIONAL]	l eh v ah t ey sh ah n ah l
+2	[LEVITATIONS]	l eh v ih t ey sh n z
+2	[LEVITATOR]	l eh v ah t ey t er
+2	[LEVITATORS]	l eh v ah t ey t er z
+2	[LEVITIES]	l eh v ih t iy z
+2	[LEVITY]	l eh v ih t iy
+2	[LEVO]	l eh v ow
+2	[LEVODOPA]	l iy v ah d ow p ah
+2	[LEVODOPAS]	l eh v ah d ow p ah z
+2	[LEVOGYRE]	l eh v ah g ay r
+2	[LEVONORGESTREL]	l iy v ow n ao jh eh s t r l
+2	[LEVONORGESTRELS]	l eh v ah n v er jh ah s l iy z
+2	[LEVOROTARY]	l eh v er ah t ao r iy
+2	[LEVOROTATORY]	l eh v er ah t ao r iy
+2	[LEVS]	l eh v z
+2	[LEVULIN]	l eh v ah l ah n
+2	[LEVULINS]	l eh v ah l ah n z
+2	[LEVULOSE]	l eh v ah l ow s
+2	[LEVULOSES]	l eh v ah l ow s ih z
+2	[LEVY]	l eh v iy
+2	[LEVYING]	l eh v iy ih ng
+2	[LEWD]	l uw d
+2	[LEWDER]	l y uw d ah r
+2	[LEWDEST]	l y uw d ih s t
+2	[LEWDLY]	l y uw d l ih
+2	[LEWDNESS]	l uw d n ah s
+2	[LEWDNESSES]	l uw d n ah s
+2	[LEWIS]	l uw ih s
+2	[LEWISES]	l uw ah s ah z
+2	[LEWISITE]	l uw ah s ay t
+2	[LEWISITES]	l uw ah s ay t s
+2	[LEWISSON]	l uw ih s ah n
+2	[LEWISSONS]	l uw ih s ah n z
+2	[LEWK]	l uw k
+2	[LEWKS]	l uw k s
+2	[LEX]	l eh k s
+2	[LEXEME]	l eh k s iy m
+2	[LEXEMES]	l eh k s iy m z
+2	[LEXEMIC]	l eh k s eh m ih k
+2	[LEXES]	l eh k s ah z
+2	[LEXICA]	l eh k s ih k ah
+2	[LEXICAL]	l eh k s ih k ah l
+2	[LEXICALISATION]	l eh k s ih k ah l ih z ey sh ah n
+2	[LEXICALISATIONS]	l eh k s ih k ah l ih z ey sh ah n z
+2	[LEXICALITIES]	l eh k s ih k ah l ey t iy z
+2	[LEXICALITY]	l eh k s ih k ae l ah t iy
+2	[LEXICALIZATION]	l eh k s ih k ah l ay z ey sh ah n
+2	[LEXICALIZATIONS]	l eh k s ih k ah l ih z ey sh ah n z
+2	[LEXICALIZE]	l eh k s ih k ah l ay z
+2	[LEXICALIZED]	l eh k s ah k ah l ay z d
+2	[LEXICALIZES]	l eh k s ah k ah l ay z ih z
+2	[LEXICALIZING]	l eh k s ah k ah z ey l ih ng
+2	[LEXICALLY]	l eh k s ih k l ih
+2	[LEXICOGRAPHER]	l eh k s ih k aa g r ah f er
+2	[LEXICOGRAPHERS]	l eh k s ih k aa g r ah f er z
+2	[LEXICOGRAPHIC]	l ey k s ih k ah g r ae f ih k
+2	[LEXICOGRAPHICAL]	l eh k s ah k ah g r ae f ih k ah l
+2	[LEXICOGRAPHIES]	l eh k s ih k aa g r ah f iy z
+2	[LEXICOGRAPHY]	l eh k s ih k aa g r ah f iy
+2	[LEXICOLOGICAL]	l eh k s ah k ah l aa jh ih k ah l
+2	[LEXICOLOGICALLY]	l eh k s ih k aa l ah jh ih k l iy
+2	[LEXICOLOGIES]	l eh k s ih k ah l ay jh iy z
+2	[LEXICOLOGIST]	l eh k s ih k y ow l ih jh ah s t
+2	[LEXICOLOGISTS]	l eh k s ih k ah l aa jh ah s t s
+2	[LEXICOLOGY]	l eh k s ih k aa l ah jh iy
+2	[LEXICON]	l eh k s ih k aa n
+2	[LEXICONS]	l eh k s ih k aa n z
+2	[LEXIGRAM]	l eh k s ih g r ae m
+2	[LEXIGRAMS]	l eh k s ih g r ae m z
+2	[LEXIS]	l eh k s ih s
+2	[LEXISES]	l eh k s ih s ih z
+2	[LEY]	l ey
+2	[LEYS]	l ey z
+2	[LI]	l iy
+2	[LIABILITIES]	l ay ah b ih l ah t iy z
+2	[LIABILITY]	l ay ah b ih l ih t iy
+2	[LIABLE]	l ay ah b ah l
+2	[LIAISE]	l iy ey z
+2	[LIAISED]	l ih ey z d
+2	[LIAISES]	l ih ey z ih z
+2	[LIAISING]	l iy ey z ih ng
+2	[LIAISON]	l iy ey z aa n
+2	[LIAISONS]	l iy ey s aa n z
+2	[LIANA]	l iy aa n ah
+2	[LIANAS]	l ih aa n ah z
+2	[LIANE]	l iy ae n
+2	[LIANES]	l iy ey n z
+2	[LIANG]	l y ae ng
+2	[LIANGS]	l ay ah ng z
+2	[LIANOID]	l ay ah n oy d
+2	[LIAR]	l ay er
+2	[LIARD]	l y aa
+2	[LIARDS]	l ih r d z
+2	[LIARS]	l ay er z
+2	[LIAS]	l iy ah s
+2	[LIASES]	l ay ah s ah z
+2	[LIASSIC]	l ay ae s ih k
+2	[LIATRIS]	l ay ae t r ih s
+2	[LIATRISES]	l ay ah t r ay z ih z
+2	[LIB]	l ih b
+2	[LIBATION]	l ay b ey sh ah n
+2	[LIBATIONARY]	l ih b y ah n ey sh er
+2	[LIBATIONS]	l ay b ey sh n z
+2	[LIBBER]	l ih b er
+2	[LIBBERS]	l ih b er z
+2	[LIBECCHIO]	l iy b ih ch iy ow
+2	[LIBECCHIOS]	l ay b iy ch iy ow z
+2	[LIBECCIO]	l ay b iy ch iy ow
+2	[LIBECCIOS]	l ay b iy sh iy ah s
+2	[LIBEL]	l ay b ah l
+2	[LIBELANT]	l ay b l ah n t
+2	[LIBELANTS]	l ay b ah l ah n t s
+2	[LIBELED]	l ay b ah l d
+2	[LIBELEE]	l ay b ah l iy
+2	[LIBELEES]	l ay b ah l iy z
+2	[LIBELER]	l ay b ah l er
+2	[LIBELERS]	l ay b ah l er z
+2	[LIBELING]	l ay b ah l ih ng
+2	[LIBELIST]	l ay b l ih s t
+2	[LIBELISTS]	l ay b l ah s t s
+2	[LIBELLANT]	l ay b l ah n t
+2	[LIBELLANTS]	l ay b ah l ah n t s
+2	[LIBELLED]	l ay b l d
+2	[LIBELLEE]	l ay b eh l iy
+2	[LIBELLEES]	l ay b eh l iy z
+2	[LIBELLER]	l ay b ah l er
+2	[LIBELLERS]	l ay b ah l er z
+2	[LIBELLING]	l ay b ah l ih ng
+2	[LIBELLOUS]	l ay b ah l ah s
+2	[LIBELLOUSLY]	l ay b l eh s l iy
+2	[LIBELOUS]	l ay b ah l ah s
+2	[LIBELOUSLY]	l ay b l ah s l iy
+2	[LIBELS]	l ay b l z
+2	[LIBER]	l ay b ah
+2	[LIBERAL]	l ih b er ah l
+2	[LIBERALISATION]	l ih b er ah l ay z ey sh ah n
+2	[LIBERALISATIONS]	l ih b er ah l ay z ey sh ah n z
+2	[LIBERALISE]	l ih b er ah l ay s
+2	[LIBERALISED]	l ih b er ah l ah s t
+2	[LIBERALISES]	l ih b er ah l ah s ih z
+2	[LIBERALISING]	l ih b er ah l ah s ih ng
+2	[LIBERALISM]	l ih b er ah l ih z ah m
+2	[LIBERALISMS]	l ih b er ah l ih z ah m z
+2	[LIBERALIST]	l ih b er ah l ah s t
+2	[LIBERALISTIC]	l ay b er ah s l ih t ih k
+2	[LIBERALISTS]	l ih b er ah l ah s t s
+2	[LIBERALITIES]	l ih b ah r ae l ih t ih z
+2	[LIBERALITY]	l ih b er ae l ah t iy
+2	[LIBERALIZATION]	l ih b er ah l ih z ey sh ah n
+2	[LIBERALIZATIONS]	l ih b er ah l ih z ey sh ah n z
+2	[LIBERALIZE]	l ih b er ah l ay z
+2	[LIBERALIZED]	l ih b er ah l ay z d
+2	[LIBERALIZER]	l ih b er ah l ay z er
+2	[LIBERALIZERS]	l ih b er ah l ay z er z
+2	[LIBERALIZES]	l ih b er ah l ay z ih z
+2	[LIBERALIZING]	l ih b er ah l ay z ih ng
+2	[LIBERALLY]	l ih b er ah l iy
+2	[LIBERALNESS]	l ih b er ah l n ah s
+2	[LIBERALNESSES]	l ih b er ah n l ah s
+2	[LIBERALS]	l ih b er ah l z
+2	[LIBERATE]	l ih b er ey t
+2	[LIBERATED]	l ih b er ey t ih d
+2	[LIBERATES]	l ih b ah r ey t s
+2	[LIBERATING]	l ih b er ey t ih ng
+2	[LIBERATION]	l ih b er ey sh ah n
+2	[LIBERATIONIST]	l ih b er ey sh ah n ih s t
+2	[LIBERATIONISTS]	l ih b er ey sh ah n ih s t s
+2	[LIBERATIONS]	l ih b ah r ey sh n z
+2	[LIBERATOR]	l ih b er ey t ah r
+2	[LIBERATORS]	l ih b er ey t ah r z
+2	[LIBERATORY]	l ih b er ah t ao r iy
+2	[LIBERS]	l ay b er z
+2	[LIBERTARIAN]	l ih b er t eh r iy ah n
+2	[LIBERTARIANISM]	l ih b ah t eh r ih ah n ih z m
+2	[LIBERTARIANISMS]	l ay b r eh t r iy ah n ih z ah m
+2	[LIBERTARIANS]	l ih b er t eh r iy ah n z
+2	[LIBERTIES]	l ih b er t iy z
+2	[LIBERTINAGE]	l ih b er ih t ey t
+2	[LIBERTINAGES]	l ih b er t ey ih ng z
+2	[LIBERTINE]	l ih b er t iy n
+2	[LIBERTINES]	l ih b er t iy n z
+2	[LIBERTINISM]	l ay b r eh t ih n ih z ah m
+2	[LIBERTINISMS]	l ih b er t ih n ih z ah m
+2	[LIBERTY]	l ih b er t iy
+2	[LIBIDINAL]	l ah b ih d ah n ah l
+2	[LIBIDINALLY]	l ay b ih d ah n ah l iy
+2	[LIBIDINOUS]	l ih b ih d ih n ah s
+2	[LIBIDINOUSLY]	l ih b ih n d ah s iy
+2	[LIBIDINOUSNESS]	l ih b ih d ah n ah s ah n z
+2	[LIBIDO]	l ah b iy d ow
+2	[LIBIDOS]	l ih b iy d ow z
+2	[LIBLAB]	l ih b ah l
+2	[LIBLABS]	l ih b ah l z
+2	[LIBRA]	l iy b r aa
+2	[LIBRAE]	l ay b r ey
+2	[LIBRARIAN]	l ay b r eh r iy ah n
+2	[LIBRARIANS]	l ay b r eh r iy ah n z
+2	[LIBRARIANSHIP]	l ay b r eh r r iy ah n sh ih p
+2	[LIBRARIANSHIPS]	l ay b r eh r iy sh ah n z
+2	[LIBRARIES]	l ay b r eh r iy z
+2	[LIBRARY]	l ay b r eh r iy
+2	[LIBRAS]	l iy b r ah z
+2	[LIBRATE]	l ay b r ey t
+2	[LIBRATED]	l ay b r ey t ah d
+2	[LIBRATES]	l ay b r ey t s
+2	[LIBRATING]	l ay b r ey t ih ng
+2	[LIBRATION]	l ay b r ey sh ah n
+2	[LIBRATIONAL]	l ay b r ey sh ah n ah l
+2	[LIBRATIONS]	l ay b r ey sh ah n z
+2	[LIBRATORY]	l ay b r ah t ao r iy
+2	[LIBRETTI]	l ih b r eh t iy
+2	[LIBRETTIST]	l ah b r eh t ah s t
+2	[LIBRETTISTS]	l ih b r eh t ih s t s
+2	[LIBRETTO]	l ah b r eh t ow
+2	[LIBRETTOS]	l ih b r eh t ow
+2	[LIBRI]	l ih b r iy
+2	[LIBRIFORM]	l ih b r ih f ao m er
+2	[LIBS]	l ih b z
+2	[LICE]	l ay s
+2	[LICENCE]	l ay s ah n s
+2	[LICENCED]	l ay s n s t
+2	[LICENCEE]	l ay s ah n s
+2	[LICENCEES]	l ay s ah n s ah z
+2	[LICENCER]	l ay s ah n s er
+2	[LICENCERS]	l ay s ah n s er z
+2	[LICENCES]	l ay s ah n s ih z
+2	[LICENCING]	l ay s n s ih ng
+2	[LICENSABLE]	l ay s ah n b ah s
+2	[LICENSE]	l ay s ah n s
+2	[LICENSED]	l ay s ah n s t
+2	[LICENSEE]	l ay s ah n s iy
+2	[LICENSEES]	l ay s ah n s iy z
+2	[LICENSER]	l ay s ah n s er
+2	[LICENSERS]	l ay s ah n s er z
+2	[LICENSES]	l ay s ah n s ih z
+2	[LICENSING]	l ay s ah n s ih ng
+2	[LICENSOR]	l ay s ah n s er
+2	[LICENSORS]	l ay s ah n s er z
+2	[LICENSURE]	l ay s ah n ch er
+2	[LICENSURES]	l ay s ah n s er z
+2	[LICENTE]	l ay s ah n t
+2	[LICENTIATE]	l ay s eh n sh iy ah t
+2	[LICENTIATES]	l ay s eh n sh ih ah t s
+2	[LICENTIOUS]	l ay s eh n ch ah s
+2	[LICENTIOUSLY]	l ay s eh n sh ah s l ih
+2	[LICENTIOUSNESS]	l ay s eh n sh ah s n ah s
+2	[LICH]	l ih ch
+2	[LICHEE]	l ay ch iy
+2	[LICHEES]	l ay ch iy z
+2	[LICHEN]	l ay k ah n
+2	[LICHENED]	l ih k ah n d
+2	[LICHENIN]	l ih k ah n ih n
+2	[LICHENING]	l ay k ah n ih ng
+2	[LICHENINS]	l ih k ah n ah n z
+2	[LICHENOLOGICAL]	l ay k ah n ah l aa jh ih k ah l
+2	[LICHENOLOGIES]	l ay k ah n aa jh ah l iy z
+2	[LICHENOLOGIST]	l ay k ah n aa jh ah l ah s t
+2	[LICHENOLOGISTS]	l ay k ah n aa jh ah l ah s t s
+2	[LICHENOLOGY]	l ay k ah n aa jh ah l iy
+2	[LICHENOSE]	l ih k ah n ow s
+2	[LICHENOUS]	l ih k ah n ah s
+2	[LICHENS]	l ay k ah n z
+2	[LICHES]	l ih ch ih z
+2	[LICHGATE]	l ih ch g ey t
+2	[LICHGATES]	l ih ch g ey t s
+2	[LICHI]	l ay ch iy
+2	[LICHIS]	l ay ch iy z
+2	[LICHT]	l ih k t
+2	[LICHTED]	l ih k t ah d
+2	[LICHTING]	l ih k t ih ng
+2	[LICHTLY]	l ih k t l iy
+2	[LICHTS]	l ih k t s
+2	[LICIT]	l ih s ih t
+2	[LICITLY]	l ih s ih t l iy
+2	[LICITNESS]	l ih s ih t n ah s
+2	[LICITNESSES]	l ih s ih t n ah s ah z
+2	[LICK]	l ih k
+2	[LICKED]	l ih k t
+2	[LICKER]	l ih k er
+2	[LICKERISH]	l ih k er ih sh
+2	[LICKERISHLY]	l ih k er ih sh l iy
+2	[LICKERISHNESS]	l ih k er ih sh n ah s
+2	[LICKERISHNESSES]	l ih k er ih sh n ah s
+2	[LICKERS]	l ih k er z
+2	[LICKING]	l ih k ih ng
+2	[LICKINGS]	l ih k ih ng z
+2	[LICKS]	l ih k s
+2	[LICKSPIT]	l ih k s p t
+2	[LICKSPITS]	l ih k s p t ah t s
+2	[LICKSPITTLE]	l ih k s p ih t l
+2	[LICKSPITTLES]	l ih k s p ih t ah l z
+2	[LICORICE]	l ih k er ih sh
+2	[LICORICES]	l ay k r ah s ih z
+2	[LICTOR]	l ih k t ah
+2	[LICTORIAN]	l ih k t ao r iy ah n
+2	[LICTORS]	l ih k t er z
+2	[LID]	l ih d
+2	[LIDAR]	l ay d aa r
+2	[LIDARS]	l ay d er z
+2	[LIDDED]	l ih d ih d
+2	[LIDDING]	l ih d ih ng
+2	[LIDLESS]	l ih d l ih s
+2	[LIDO]	l iy d ow
+2	[LIDOCAINE]	l ih d ah k ey n
+2	[LIDOCAINES]	l ih d ow k ay n z
+2	[LIDOS]	l iy d ow z
+2	[LIDS]	l ih d z
+2	[LIE]	l ay
+2	[LIEBFRAUMILCH]	l iy b f r ah m ih sh
+2	[LIEBFRAUMILCHS]	l iy b f r ey m ih k s
+2	[LIED]	l ay d
+2	[LIEDER]	l iy d er
+2	[LIEF]	l iy f
+2	[LIEFER]	l iy f er
+2	[LIEFEST]	l iy f ah s t
+2	[LIEFLY]	l iy f l iy
+2	[LIEGE]	l iy jh
+2	[LIEGEMAN]	l iy jh m ah n
+2	[LIEGEMEN]	l iy jh m eh n
+2	[LIEGES]	l iy jh ih z
+2	[LIEN]	l iy n
+2	[LIENABLE]	l iy n ah b ah l
+2	[LIENAL]	l ay ah n ah l
+2	[LIENS]	l iy n z
+2	[LIENTERIES]	l eh n t er iy z
+2	[LIENTERY]	l ih n er t iy
+2	[LIER]	l ay ah
+2	[LIERNE]	l iy er n
+2	[LIERNES]	l ih r n z
+2	[LIERS]	l iy er z
+2	[LIES]	l ay z
+2	[LIEU]	l uw
+2	[LIEUS]	l uw ah s
+2	[LIEUTENANCIES]	l eh f t eh n ah n s ih z
+2	[LIEUTENANCY]	l eh f t eh n ah n s ih
+2	[LIEUTENANT]	l uw t eh n ah n t
+2	[LIEUTENANTS]	l uw t eh n ah n t s
+2	[LIEVE]	l iy v
+2	[LIEVER]	l iy v ah
+2	[LIEVEST]	l iy v ah s t
+2	[LIFE]	l ay f
+2	[LIFEBELT]	l ay f b eh l t
+2	[LIFEBELTS]	l ay f b eh l t s
+2	[LIFEBLOOD]	l ay f b l ah d
+2	[LIFEBLOODS]	l ay f b l ah d
+2	[LIFEBOAT]	l ay f b ow t
+2	[LIFEBOATS]	l ay f b ow t s
+2	[LIFEBUOY]	l ay f b oy
+2	[LIFEBUOYS]	l ay f b oy z
+2	[LIFECARE]	l ay f k eh r
+2	[LIFECARES]	l ay f k ey k er z
+2	[LIFEFUL]	l ay f f uh l
+2	[LIFEGUARD]	l ay f g aa r d
+2	[LIFEGUARDED]	l ay f g aa r d ih d
+2	[LIFEGUARDING]	l ay f g aa r jh ih ng
+2	[LIFEGUARDINGS]	l ay f g aa r jh ih ng z
+2	[LIFEGUARDS]	l ay f g aa r d z
+2	[LIFELESS]	l ay f l ah s
+2	[LIFELESSLY]	l ay f l ah s l ih
+2	[LIFELESSNESS]	l ay f l ah s n ah s
+2	[LIFELESSNESSES]	l ay f l ih s eh n s ih z
+2	[LIFELIKE]	l ay f l ay k
+2	[LIFELIKENESS]	l ay f l ay k ah n z
+2	[LIFELIKENESSES]	l ay f l ih k ah n s ah z
+2	[LIFELINE]	l ay f l ay n
+2	[LIFELINES]	l ay f l ay n z
+2	[LIFELONG]	l ay f l ao ng
+2	[LIFEMANSHIP]	l ay f m ae n sh ih p
+2	[LIFEMANSHIPS]	l ay f m ae n sh ih p s
+2	[LIFER]	l ay f er
+2	[LIFERS]	l ay f er z
+2	[LIFESAVER]	l ay f s ey v er
+2	[LIFESAVERS]	l ay f s ey v er z
+2	[LIFESAVING]	l ay f s ey v ih ng
+2	[LIFESAVINGS]	l ay f s ey v ih ng z
+2	[LIFESPAN]	l ay f s p ae n
+2	[LIFESPANS]	l ay f s p ae n z
+2	[LIFESTYLE]	l ay f s t ay l
+2	[LIFESTYLES]	l ay f s t ay l z
+2	[LIFETIME]	l ay f t ay m
+2	[LIFETIMES]	l ay f t ay m z
+2	[LIFEWAY]	l ay f w ey
+2	[LIFEWAYS]	l ay f w ey z
+2	[LIFEWORK]	l ay f w er k
+2	[LIFEWORKS]	l ay f w er k s
+2	[LIFEWORLD]	l ay f w er l d
+2	[LIFEWORLDS]	l ay f w er l d z
+2	[LIFT]	l ih f t
+2	[LIFTABLE]	l ih f t ah b ah l
+2	[LIFTED]	l ih f t ah d
+2	[LIFTER]	l ih f t er
+2	[LIFTERS]	l ih f t er z
+2	[LIFTGATE]	l ih f t g ey t
+2	[LIFTGATES]	l ih f t g ey t s
+2	[LIFTING]	l ih f t ih ng
+2	[LIFTMAN]	l ih f t m ae n
+2	[LIFTMEN]	l ih f t m eh n
+2	[LIFTOFF]	l ih f t ao f
+2	[LIFTOFFS]	l ih f t ao f s
+2	[LIFTS]	l ih f t s
+2	[LIGAMENT]	l ih g ah m ah n t
+2	[LIGAMENTARY]	l ay g ah m eh n t iy er
+2	[LIGAMENTOUS]	l ih g ah m eh n t ah s
+2	[LIGAMENTS]	l ih g ah m ah n t s
+2	[LIGAN]	l ay g ah n
+2	[LIGAND]	l ih g ah n d
+2	[LIGANDS]	l ih g ah n d z
+2	[LIGANS]	l ay g ah n z
+2	[LIGASE]	l ih g ey z
+2	[LIGASES]	l ay g ey s ih z
+2	[LIGATE]	l ih g ey t
+2	[LIGATED]	l ay g ah t ih d
+2	[LIGATES]	l ay g ah t s
+2	[LIGATING]	l ay g t ih ng
+2	[LIGATION]	l ay g ey sh ah n
+2	[LIGATIONS]	l ay g ey sh ah n z
+2	[LIGATIVE]	l ih g ah t ih v
+2	[LIGATURE]	l ih g ah ch er
+2	[LIGATURED]	l ay g ah t er jh
+2	[LIGATURES]	l ih g ah ch er z
+2	[LIGATURING]	l ih g ah t y uw ih ng
+2	[LIGER]	l ay g er
+2	[LIGERS]	l ay g er z
+2	[LIGHT]	l ay t
+2	[LIGHTBULB]	l ay t b ah l b
+2	[LIGHTBULBS]	l ay t b ah l b z
+2	[LIGHTED]	l ay t ah d
+2	[LIGHTEN]	l ay t ah n
+2	[LIGHTENED]	l ay t ah n d
+2	[LIGHTENER]	l ay t ah n er
+2	[LIGHTENERS]	l ay t ah n er z
+2	[LIGHTENING]	l ay t ah n ih ng
+2	[LIGHTENINGS]	l ay t ah n ih ng z
+2	[LIGHTENS]	l ay t ah n z
+2	[LIGHTER]	l ay t er
+2	[LIGHTERAGE]	l ay t ah r ih jh
+2	[LIGHTERAGES]	l ay t er ey jh ih z
+2	[LIGHTERED]	l ay t ah d
+2	[LIGHTERING]	l ay t ah r ih ng
+2	[LIGHTERS]	l ay t er z
+2	[LIGHTEST]	l ay t ah s t
+2	[LIGHTFACE]	l ay t f ey s
+2	[LIGHTFACED]	l ay t f ae s t ih d
+2	[LIGHTFACES]	l ay t f ey s ih z
+2	[LIGHTFAST]	l ay t f ae s t
+2	[LIGHTFASTNESS]	l ay t f ae s t n ah s
+2	[LIGHTFASTNESSES]	l ay t f ae s t n ah s
+2	[LIGHTFUL]	l ay t f ah l
+2	[LIGHTHEARTED]	l ay t hh aa r t ih d
+2	[LIGHTHEARTEDLY]	l ay t er hh eh t l d
+2	[LIGHTHOUSE]	l ay t hh aw s
+2	[LIGHTHOUSES]	l ay t hh aw s ih z
+2	[LIGHTING]	l ay t ih ng
+2	[LIGHTINGS]	l ay t ih ng z
+2	[LIGHTISH]	l ay t ih sh
+2	[LIGHTKEEPER]	l ay t k iy p er
+2	[LIGHTKEEPERS]	l ay t k iy p er z
+2	[LIGHTLESS]	l ay t l eh s
+2	[LIGHTLY]	l ay t l iy
+2	[LIGHTNESS]	l ay t n ah s
+2	[LIGHTNESSES]	l ay t n s ah z
+2	[LIGHTNING]	l ay t n ih ng
+2	[LIGHTNINGED]	l ay t n ih jh ih ng
+2	[LIGHTNINGS]	l ay t n ih ng z
+2	[LIGHTPLANE]	l ay t p l ey n
+2	[LIGHTPLANES]	l ay t p l ey n z
+2	[LIGHTPROOF]	l ih t er p uw f
+2	[LIGHTS]	l ay t s
+2	[LIGHTSHIP]	l ay t sh ih p
+2	[LIGHTSHIPS]	l ay t sh ih p s
+2	[LIGHTSOME]	l ay t s ah m
+2	[LIGHTSOMELY]	l ay t s ah m l ih
+2	[LIGHTSOMENESS]	l ay t s ah m n ah s
+2	[LIGHTSOMENESSES]	l ay t ah s m ah n s iy n z
+2	[LIGHTSPEED]	l ay t s p iy d
+2	[LIGHTSPEEDS]	l ay t s p iy d
+2	[LIGHTTIGHT]	l ay t ah t
+2	[LIGHTWAVE]	l ay t w ey v
+2	[LIGHTWEIGHT]	l ay t w ey t
+2	[LIGHTWEIGHTS]	l ay t w ey t s
+2	[LIGHTWOOD]	l ay t w uh d
+2	[LIGHTWOODS]	l ay t w uh d z
+2	[LIGNALOES]	l ih n g ey l y ow z
+2	[LIGNAN]	l ih g n ah n
+2	[LIGNANS]	l ih g n ah n z
+2	[LIGNEOUS]	l ih g n ih ah s
+2	[LIGNIFICATION]	l ih g n ah f ah k ey sh ah n
+2	[LIGNIFICATIONS]	l ih g n ah f ah k ey sh ah n z
+2	[LIGNIFIED]	l ih g n ah f ay d
+2	[LIGNIFIES]	l ih g n ah f ay z
+2	[LIGNIFY]	l ih g n ih f ay
+2	[LIGNIFYING]	l ih g n ih f ay ih ng
+2	[LIGNIN]	l ih g n ih n
+2	[LIGNINS]	l ih g n ih n z
+2	[LIGNITE]	l ih g n ay t
+2	[LIGNITES]	l ih g n ay t s
+2	[LIGNITIC]	l ih g n ih t ih k
+2	[LIGNOCELLULOSE]	l ay n ah s l ow ch eh z
+2	[LIGNOCELLULOSES]	l ih g n ah s uw l ah s l iy z
+2	[LIGNOCELLULOSIC]	l ay n ah s l aa ch ah s ah s
+2	[LIGNOSULFONATE]	l ay g n ah s uw p ah l w ey t
+2	[LIGNOSULFONATES]	l ay g n ah s uw p ah l ey sh uw p ah n t
+2	[LIGROIN]	l ih g r oy n
+2	[LIGROINE]	l ay g r ow n iy
+2	[LIGROINES]	l ih g r iy n ih z
+2	[LIGROINS]	l ih g r ah n z
+2	[LIGULA]	l ih g y uh l ah
+2	[LIGULAE]	l ih g y ah l
+2	[LIGULAR]	l ih g y uh l ah
+2	[LIGULAS]	l ih g ah l ah s
+2	[LIGULATE]	l ih g y ah l ey t
+2	[LIGULATED]	l ay g ah l ey t ih d
+2	[LIGULE]	l ay g ah l
+2	[LIGULES]	l ay g ah l z
+2	[LIGULOID]	l ih g w ah l d
+2	[LIGURE]	l ay g er
+2	[LIGURES]	l ih g er z
+2	[LIGUSTRUM]	l ay g s t r ah m
+2	[LIGUSTRUMS]	l ay g s t r ah m z
+2	[LIKABILITIES]	l ay k ah b ih l ah t iy z
+2	[LIKABILITY]	l ay k ah b ih l ah t iy
+2	[LIKABLE]	l ay k ah b ah l
+2	[LIKABLENESS]	l ay k ah b l ah n s ah z
+2	[LIKABLENESSES]	l ay k ah b l ah n s ah z
+2	[LIKABLY]	l ay k ah b l iy
+2	[LIKE]	l ay k
+2	[LIKEABILITIES]	l ay k ah b ih l ah t iy z
+2	[LIKEABILITY]	l ay ah k ay b ih l ih t iy
+2	[LIKEABLE]	l ay k ah b ah l
+2	[LIKEABLENESS]	l ay k ah b l iy n s ah z
+2	[LIKEABLENESSES]	l ay k ah b l iy n s ah z
+2	[LIKEABLY]	l ay k ah b l iy
+2	[LIKED]	l ay k t
+2	[LIKELIER]	l ay k l iy er
+2	[LIKELIEST]	l ay k l iy ah s t
+2	[LIKELIHOOD]	l ay k l iy hh uh d
+2	[LIKELIHOODS]	l ay k l iy hh uh d z
+2	[LIKELINESS]	l ay k l iy n ah s
+2	[LIKELINESSES]	l ay k l iy n ah s
+2	[LIKELY]	l ay k l iy
+2	[LIKEN]	l ay k ah n
+2	[LIKENED]	l ay k ah n d
+2	[LIKENESS]	l ay k n ah s
+2	[LIKENESSES]	l ay k n ah s ih z
+2	[LIKENING]	l ay k ah n ih ng
+2	[LIKENS]	l ay k ah n z
+2	[LIKER]	l ay k er
+2	[LIKERS]	l ay k er z
+2	[LIKES]	l ay k s
+2	[LIKEST]	l ay k ah s t
+2	[LIKEWISE]	l ay k w ay z
+2	[LIKING]	l ay k ih ng
+2	[LIKINGS]	l ay k ih ng z
+2	[LIKUTA]	l ih k uw t ah
+2	[LILAC]	l ay l ae k
+2	[LILACS]	l ay l ae k s
+2	[LILANGENI]	l ih l ae ng g ey n iy
+2	[LILANGENIS]	l ih l ah n jh iy n z
+2	[LILIACEOUS]	l ih l iy ah s eh s
+2	[LILIED]	l ay l d
+2	[LILIES]	l ih l iy z
+2	[LILLIPUT]	l ih l ih p ah t
+2	[LILLIPUTIAN]	l ih l ah p y uw sh ah n
+2	[LILLIPUTIANS]	l ih l ih p y uw sh n z
+2	[LILLIPUTS]	l ih l ah p ah t s
+2	[LILO]	l ay l ow
+2	[LILOS]	l ay l ow s
+2	[LILT]	l ih l t
+2	[LILTED]	l ih l t ih d
+2	[LILTING]	l ih l t ih ng
+2	[LILTINGLY]	l ih l t ih ng l iy
+2	[LILTINGNESS]	l ih l t ih n jh ih n z
+2	[LILTINGNESSES]	l ih l t ih n jh ah n z ih z
+2	[LILTS]	l ih l t s
+2	[LILY]	l ih l iy
+2	[LILYLIKE]	l ih l ih k ey l
+2	[LIMA]	l ay m ah
+2	[LIMACINE]	l ay m ah s iy n
+2	[LIMACON]	l ay m ah k aa n
+2	[LIMACONS]	l ay m ah k aa n z
+2	[LIMAN]	l ay m ah n
+2	[LIMANS]	l ay m ah n z
+2	[LIMAS]	l ay m ah z
+2	[LIMB]	l ih m
+2	[LIMBA]	l ih m b ah
+2	[LIMBAS]	l ih m b ah s
+2	[LIMBATE]	l ih m b ey t
+2	[LIMBECK]	l ih m b eh k
+2	[LIMBECKS]	l ih m b eh k s
+2	[LIMBED]	l ih m d
+2	[LIMBER]	l ih m b er
+2	[LIMBERED]	l ih m b ah d
+2	[LIMBERER]	l ih m b er er
+2	[LIMBEREST]	l ih m b er ah s t
+2	[LIMBERING]	l ih m b ah r ih ng
+2	[LIMBERLY]	l ih m b er l iy
+2	[LIMBERNESS]	l ih m b er n ah s
+2	[LIMBERNESSES]	l ih m b er n ah s
+2	[LIMBERS]	l ih m b er z
+2	[LIMBI]	l ih m b iy
+2	[LIMBIC]	l ih m b ih k
+2	[LIMBIER]	l ih m b iy er
+2	[LIMBIEST]	l ih m b iy ah s t
+2	[LIMBING]	l ih m ih ng
+2	[LIMBLESS]	l ih m l ah s
+2	[LIMBO]	l ih m b ow
+2	[LIMBOED]	l ih m b ow d
+2	[LIMBOES]	l ih m b ow z
+2	[LIMBOING]	l ih m b iy ih ng
+2	[LIMBOS]	l ih m b ow z
+2	[LIMBS]	l ih m z
+2	[LIMBUS]	l ih m b ah s
+2	[LIMBUSES]	l ih m b ah s ih z
+2	[LIMBY]	l ih m iy
+2	[LIME]	l ay m
+2	[LIMEADE]	l ay m ey d
+2	[LIMEADES]	l ih m ah d iy z
+2	[LIMED]	l ay m d
+2	[LIMEKILN]	l ay m k ih l n
+2	[LIMEKILNS]	l ay m k ih l n z
+2	[LIMELESS]	l ay m l ah s
+2	[LIMELIGHT]	l ay m l ay t
+2	[LIMELIGHTED]	l ay m ah l t ay t ih d
+2	[LIMELIGHTING]	l ay m ih l t ih ng
+2	[LIMELIGHTS]	l ay m l ay t s
+2	[LIMEN]	l ay m eh n
+2	[LIMENS]	l ay m ah n z
+2	[LIMERICK]	l ih m er ih k
+2	[LIMERICKS]	l ih m er ih k s
+2	[LIMES]	l ay m z
+2	[LIMESTONE]	l ay m s t ow n
+2	[LIMESTONES]	l ay m s t ow n z
+2	[LIMEWASH]	l ih m ah w aa sh
+2	[LIMEWASHES]	l ay m ah w ih s
+2	[LIMEWATER]	l ih m ah w ao t er
+2	[LIMEWATERS]	l ih m iy w ao t er z
+2	[LIMEY]	l ay m iy
+2	[LIMEYS]	l ay m ih z
+2	[LIMIER]	l ih m iy er
+2	[LIMIEST]	l ih m iy ah s t
+2	[LIMINA]	l ih m iy n ah
+2	[LIMINAL]	l ih m ah n l
+2	[LIMINALITIES]	l ih m ah n ae l ah t iy z
+2	[LIMINALITY]	l ih m ah n ae l ah t iy
+2	[LIMINESS]	l ih m ah n z
+2	[LIMINESSES]	l ih m ah n ah s ih z
+2	[LIMING]	l ay m ih ng
+2	[LIMIT]	l ih m ah t
+2	[LIMITABLE]	l ih m ah t ah b ah l
+2	[LIMITARY]	l ih m ih t ah r iy
+2	[LIMITATION]	l ih m ih t ey sh ah n
+2	[LIMITATIONAL]	l ih m ah t ah t ey sh ah n
+2	[LIMITATIONS]	l ih m ih t ey sh ah n z
+2	[LIMITATIVE]	l ih m ah t ah t ih v
+2	[LIMITED]	l ih m ah t ah d
+2	[LIMITEDLY]	l ih m ah t ah d l iy
+2	[LIMITEDNESS]	l ih m ah t ah d n ah s
+2	[LIMITEDNESSES]	l ih m ah t eh d n ah s
+2	[LIMITEDS]	l ih m ah t ah d z
+2	[LIMITER]	l ih m ah t er
+2	[LIMITERS]	l ih m ah t er z
+2	[LIMITES]	l ih m ah t s
+2	[LIMITING]	l ih m ah t ih ng
+2	[LIMITINGLY]	l ih m ah t ah l ih ng
+2	[LIMITLESS]	l ih m ah t l ah s
+2	[LIMITLESSLY]	l ih m ah t l ah s l iy
+2	[LIMITLESSNESS]	l ih m ah t l eh s t s
+2	[LIMITLESSNESSES]	l ih m ah t l eh s n ah s
+2	[LIMITROPHE]	l ih m ih t r ow f
+2	[LIMITS]	l ih m ah t s
+2	[LIMMER]	l ih m er
+2	[LIMMERS]	l ih m er z
+2	[LIMN]	l ih m
+2	[LIMNED]	l ih m d
+2	[LIMNER]	l ih m n er
+2	[LIMNERS]	l ih m n er z
+2	[LIMNETIC]	l ih m n eh t ih k
+2	[LIMNIC]	l ih m n ih k
+2	[LIMNING]	l ih m ih ng
+2	[LIMNOLOGIC]	l ih m n ao l d ih jh
+2	[LIMNOLOGICAL]	l ih m n ah l aa jh ih k ah l
+2	[LIMNOLOGIES]	l ih m n ah l oy d z
+2	[LIMNOLOGIST]	l ih m n ah l oy t ah s
+2	[LIMNOLOGISTS]	l ih m n ah l oy t ih d z
+2	[LIMNOLOGY]	l ih m n aa l ah jh iy
+2	[LIMNS]	l ih m z
+2	[LIMO]	l ih m ow
+2	[LIMONENE]	l ih m ah n iy n
+2	[LIMONENES]	l ih m ah n iy n z
+2	[LIMONITE]	l ay m ah n ay t
+2	[LIMONITES]	l ay m ah n ih t s
+2	[LIMONITIC]	l ay m ah n ih t ih k
+2	[LIMONIUM]	l ih m aa n iy ah m
+2	[LIMONIUMS]	l ih m ah n ah m z
+2	[LIMOS]	l ih m ow z
+2	[LIMOUSINE]	l ih m ah z iy n
+2	[LIMOUSINES]	l ih m ah z iy n z
+2	[LIMP]	l ih m p
+2	[LIMPA]	l ih m p ah
+2	[LIMPAS]	l ih m p ah z
+2	[LIMPED]	l ih m p t
+2	[LIMPER]	l ih m p er
+2	[LIMPERS]	l ih m p er z
+2	[LIMPEST]	l ih m p ah s t
+2	[LIMPET]	l ih m p ih t
+2	[LIMPETS]	l ih m p ah t s
+2	[LIMPID]	l ih m p ih d
+2	[LIMPIDITIES]	l ih m p ah d ih t ih t iy z
+2	[LIMPIDITY]	l ih m p ih d ih t ih
+2	[LIMPIDLY]	l ih m p ih d l ih
+2	[LIMPIDNESS]	l ih m p ih d n ah s
+2	[LIMPIDNESSES]	l ih m p ih d n ah s
+2	[LIMPING]	l ih m p ih ng
+2	[LIMPINGLY]	l ih m p ih ng l iy
+2	[LIMPKIN]	l ih m p k ih n
+2	[LIMPKINS]	l ih m p k ih n z
+2	[LIMPLY]	l ih m p l ih
+2	[LIMPNESS]	l ih m p n ah s
+2	[LIMPNESSES]	l ih m p n ah s ih z
+2	[LIMPS]	l ih m p s
+2	[LIMPSEY]	l ih m p s iy
+2	[LIMPSIER]	l ih m p s iy er
+2	[LIMPSIEST]	l ih m p s iy ah s t
+2	[LIMPSY]	l ih m p s iy
+2	[LIMULI]	l ih m y uw l iy
+2	[LIMULOID]	l ih m y ah w ah l d
+2	[LIMULOIDS]	l ih m y uw l ey d z
+2	[LIMULUS]	l ih m y ah w ah l z
+2	[LIMY]	l ay m iy
+2	[LIN]	l ih n
+2	[LINABLE]	l ay n ah b ah l
+2	[LINAC]	l ih n ae k
+2	[LINACS]	l ay n ah k s
+2	[LINAGE]	l ay n ih jh
+2	[LINAGES]	l ay n ah jh ah z
+2	[LINALOL]	l ih n ah l aa
+2	[LINALOLS]	l ih n ah l ao s
+2	[LINALOOL]	l ih n ae l ow aa l
+2	[LINALOOLS]	l ih n ah l ao s
+2	[LINCHPIN]	l ih n ch p ih n
+2	[LINCHPINS]	l ih n ch p ih n z
+2	[LINCOMYCIN]	l ih ng k ah m ah n s
+2	[LINCOMYCINS]	l ih ng k ah m ah s n
+2	[LINCTUS]	l ih ng k t ah s
+2	[LINCTUSES]	l ih ng k ch uw z ih z
+2	[LINDANE]	l ih n d ey n
+2	[LINDANES]	l ih n d ey n z
+2	[LINDEN]	l ih n d ah n
+2	[LINDENS]	l ih n d ah n z
+2	[LINDIED]	l ih n d iy d
+2	[LINDIES]	l ih n d iy z
+2	[LINDY]	l ih n d iy
+2	[LINDYING]	l ih n d ay ih ng
+2	[LINE]	l ay n
+2	[LINEABLE]	l ay n iy ah b ah l
+2	[LINEAGE]	l ih n iy ah jh
+2	[LINEAGES]	l ih n iy ih jh ih z
+2	[LINEAL]	l ih n iy ah l
+2	[LINEALITIES]	l ih n iy ah l ey t iy z
+2	[LINEALITY]	l ay n ah l ey ih t iy
+2	[LINEALLY]	l ih n ih ah l ih
+2	[LINEAMENT]	l ih n iy ah m ah n t
+2	[LINEAMENTAL]	l ih n ih m eh n t ah m
+2	[LINEAMENTS]	l ih n ih ah m ah n t s
+2	[LINEAR]	l ih n iy er
+2	[LINEARISE]	l ih n iy eh r z
+2	[LINEARISED]	l ih n iy ah s r ay d z
+2	[LINEARISES]	l ih n iy eh r ih s
+2	[LINEARISING]	l ih n iy z r ih ng
+2	[LINEARITIES]	l ih n iy eh r ah t iy z
+2	[LINEARITY]	l ih n iy ae r ah t iy
+2	[LINEARIZATION]	l ih n iy ah z er ey sh ah n
+2	[LINEARIZATIONS]	l ih n iy ah z r ay ah t ah s
+2	[LINEARIZE]	l ih n iy r ay z
+2	[LINEARIZED]	l ih n iy z r ay d z
+2	[LINEARIZES]	l ih n iy er ay z ih z
+2	[LINEARIZING]	l ih n iy z r ay ih ng z
+2	[LINEARLY]	l ih n iy er l iy
+2	[LINEATE]	l ih n iy ah t
+2	[LINEATED]	l ih n iy ey t ah d
+2	[LINEATION]	l ih n iy ey sh ah n
+2	[LINEATIONS]	l ih n iy ey sh ah n z
+2	[LINEBACKER]	l ay n b ae k er
+2	[LINEBACKERS]	l ay n b ae k er z
+2	[LINEBACKING]	l ay n b ae k ih ng
+2	[LINEBACKINGS]	l ay n b ae k ih ng z
+2	[LINEBRED]	l ay n b r eh d
+2	[LINEBREEDING]	l ay n b r iy d ih ng
+2	[LINEBREEDINGS]	l ay n b r iy d ih z
+2	[LINECASTER]	l ih n ih k s ey t er
+2	[LINECASTERS]	l ih n ih k s ey t er z
+2	[LINECASTING]	l ih n ih k s ey t ih ng
+2	[LINECASTINGS]	l ih n ih k s ey t s
+2	[LINECUT]	l ay n ih k ah t
+2	[LINECUTS]	l ay n ah k ah t s
+2	[LINED]	l ay n d
+2	[LINELESS]	l ay n l ah s
+2	[LINELIKE]	l ay n l ay k
+2	[LINEMAN]	l ay n m ah n
+2	[LINEMATE]	l ay n m ah t
+2	[LINEMATES]	l ay n ah m ae t s
+2	[LINEMEN]	l ay n m ah n
+2	[LINEN]	l ih n ah n
+2	[LINENFOLD]	l ih n ih n f ah l d
+2	[LINENFOLDS]	l ay n f ah n d ah l z
+2	[LINENS]	l ih n ah n z
+2	[LINENY]	l ay n n iy
+2	[LINEOLATE]	l ih n iy ah l ey t
+2	[LINER]	l ay n er
+2	[LINERBOARD]	l ay n er b ao r d
+2	[LINERBOARDS]	l ih n er b ao r d z
+2	[LINERLESS]	l ih n er l ah s
+2	[LINERS]	l ay n er z
+2	[LINES]	l ay n z
+2	[LINESCORE]	l ay n s eh k
+2	[LINESCORES]	l ay n s eh k er z
+2	[LINESMAN]	l ay n z m ah n
+2	[LINESMEN]	l ay n z m ah n
+2	[LINEUP]	l ay n ah p
+2	[LINEUPS]	l ay n ah p s
+2	[LINEY]	l ay n iy
+2	[LING]	l ih ng
+2	[LINGA]	l ih ng g ah
+2	[LINGAM]	l ih ng g ah m
+2	[LINGAMS]	l ih ng g ah m z
+2	[LINGAS]	l ih ng g ah z
+2	[LINGBERRIES]	l ih ng b er iy z
+2	[LINGBERRY]	l ih ng b eh r iy
+2	[LINGCOD]	l ih ng k ah d
+2	[LINGCODS]	l ih ng k ah d z
+2	[LINGER]	l ih ng g er
+2	[LINGERED]	l ih ng g er d
+2	[LINGERER]	l ih ng g ah r ah r
+2	[LINGERERS]	l ih ng g ah r ah z
+2	[LINGERIE]	l aa n zh er ey
+2	[LINGERIES]	l ih ng g er iy z
+2	[LINGERING]	l ih ng g er ih ng
+2	[LINGERINGLY]	l ih ng g ah r ih ng l ih
+2	[LINGERS]	l ih ng g er z
+2	[LINGIER]	l ih ng g iy er
+2	[LINGIEST]	l ih ng g iy ah s t
+2	[LINGO]	l ih ng g ow
+2	[LINGOES]	l ih ng g ow z
+2	[LINGONBERRIES]	l ih ng g ah n b eh r iy z
+2	[LINGONBERRY]	l ih ng g ah n b r iy
+2	[LINGOS]	l ih ng g ow z
+2	[LINGS]	l ih ng z
+2	[LINGUA]	l ih ng g w ah
+2	[LINGUAE]	l ih ng g w ey
+2	[LINGUAL]	l ih ng g w ah l
+2	[LINGUALLY]	l ih ng g w ah l iy
+2	[LINGUALS]	l ih ng g w ah l z
+2	[LINGUICA]	l ih ng g w iy s ah
+2	[LINGUICAS]	l ih ng g w aa k ah s
+2	[LINGUIFORM]	l ih ng g ih f w er m
+2	[LINGUINE]	l ih ng g w iy n iy
+2	[LINGUINES]	l ih ng g w iy n ih s
+2	[LINGUINI]	l ih ng g w iy n iy
+2	[LINGUINIS]	l ih ng g w iy n iy z
+2	[LINGUISA]	l ih ng g w iy s ah
+2	[LINGUISAS]	l ih ng g w iy s ah s
+2	[LINGUIST]	l ih ng g w ih s t
+2	[LINGUISTIC]	l ih ng g w ih s t ih k
+2	[LINGUISTICAL]	l ih ng g w ih s t ih k ah l
+2	[LINGUISTICALLY]	l ih ng g w ih s t ih k l iy
+2	[LINGUISTICIAN]	l ih ng g w ih s t ih sh ah n
+2	[LINGUISTICIANS]	l ih ng g w ih s t ih sh ah n z
+2	[LINGUISTICS]	l ih ng g w ih s t ih k s
+2	[LINGUISTS]	l ih ng g w ih s t s
+2	[LINGULA]	l ih ng g y ah l ah
+2	[LINGULAE]	l ih ng g y ah l
+2	[LINGULAR]	l ih ng g y ah l er
+2	[LINGULATE]	l ih ng g y ah l ey t
+2	[LINGY]	l ih ng g iy
+2	[LINHAY]	l ih n iy
+2	[LINHAYS]	l ih n hh ey z
+2	[LINIER]	l ih n iy er
+2	[LINIEST]	l ih n iy ah s t
+2	[LINIMENT]	l ih n ah m ah n t
+2	[LINIMENTS]	l ih n ih m ah n t s
+2	[LININ]	l ay n ah n
+2	[LINING]	l ay n ih ng
+2	[LININGS]	l ay n ih ng z
+2	[LININS]	l ay n ah n z
+2	[LINK]	l ih ng k
+2	[LINKABLE]	l ih ng k ah b ah l
+2	[LINKAGE]	l ih ng k ah jh
+2	[LINKAGES]	l ih ng k ih jh ih z
+2	[LINKBOY]	l ih n k b oy
+2	[LINKBOYS]	l ih n k b oy z
+2	[LINKED]	l ih ng k t
+2	[LINKER]	l ih ng k er
+2	[LINKERS]	l ih ng k er z
+2	[LINKING]	l ih ng k ih ng
+2	[LINKMAN]	l ih ng k m ae n
+2	[LINKMEN]	l ih ng k m eh n
+2	[LINKS]	l ih ng k s
+2	[LINKSLAND]	l ih ng k l ah n s d
+2	[LINKSLANDS]	l ih ng k l ah n s t
+2	[LINKSMAN]	l ih ng k s m ah n
+2	[LINKSMEN]	l ih ng k s m ah n
+2	[LINKUP]	l ih ng k ah p
+2	[LINKUPS]	l ih ng k ah p s
+2	[LINKWORK]	l ih ng k w er k
+2	[LINKWORKS]	l ih ng k w er k s
+2	[LINKY]	l ih ng k iy
+2	[LINN]	l ih n
+2	[LINNET]	l ih n ih t
+2	[LINNETS]	l ih n ih t s
+2	[LINNEY]	l ih n iy
+2	[LINNEYS]	l ih n iy z
+2	[LINNIES]	l ih n iy z
+2	[LINNS]	l ih n z
+2	[LINNY]	l ih n iy
+2	[LINO]	l iy n ow
+2	[LINOCUT]	l ay n ow k ah t
+2	[LINOCUTS]	l ay n ow k ah t s
+2	[LINOCUTTING]	l ay n ah k y uw t ih t g
+2	[LINOCUTTINGS]	l ay n ah k y uw t ih t s
+2	[LINOLEATE]	l ay n ow l ey t iy
+2	[LINOLEATES]	l ay n ow l ey p ah s t
+2	[LINOLEUM]	l ah n ow l iy ah m
+2	[LINOLEUMED]	l ay n ow m oy l d ah m
+2	[LINOLEUMS]	l ay n ah l ih z ah m
+2	[LINOS]	l ay n ow z
+2	[LINOTYPE]	l ih n ow t ay p
+2	[LINOTYPED]	l ay n ah t p ay d
+2	[LINOTYPER]	l ay n ah t p ay p er
+2	[LINOTYPERS]	l ay n ah t ih p s
+2	[LINOTYPES]	l ay n ow t ay p s
+2	[LINOTYPING]	l ay n ah p t ih ng
+2	[LINS]	l ih n z
+2	[LINSANG]	l ih n s ah ng
+2	[LINSANGS]	l ih n s ah ng z
+2	[LINSEED]	l ih n s iy d
+2	[LINSEEDS]	l ih n s iy d z
+2	[LINSEY]	l ih n z iy
+2	[LINSEYS]	l ih n z iy z
+2	[LINSTOCK]	l ih n s t ah k
+2	[LINSTOCKS]	l ih n s t ah k s
+2	[LINT]	l ih n t
+2	[LINTED]	l ih n t ah d
+2	[LINTEL]	l ih n t ah l
+2	[LINTELED]	l ih n t ah l d
+2	[LINTELLED]	l ih n t ah l d
+2	[LINTELS]	l ih n t l z
+2	[LINTER]	l ih n t er
+2	[LINTERS]	l ih n t er z
+2	[LINTIER]	l ih n t iy er
+2	[LINTIEST]	l ih n t iy ah s t
+2	[LINTING]	l ih n t ih ng
+2	[LINTLESS]	l ih n t l ah s
+2	[LINTOL]	l ih n t ah l
+2	[LINTOLS]	l ih n t ah l z
+2	[LINTS]	l ih n t s
+2	[LINTWHITE]	l ih n t w ih t
+2	[LINTWHITES]	l ih n t w ih t s
+2	[LINTY]	l ih n t iy
+2	[LINUM]	l ih n ah m
+2	[LINUMS]	l ih n ah m z
+2	[LINURON]	l ih n er ah n
+2	[LINURONS]	l ih n uh r ah n z
+2	[LINY]	l ay n iy
+2	[LION]	l ay ah n
+2	[LIONESS]	l ay ah n ih s
+2	[LIONESSES]	l ay ah n eh s ah z
+2	[LIONFISH]	l ay ah n f ih sh
+2	[LIONFISHES]	l ay ah n f ay s ih z
+2	[LIONHEARTED]	l ay ah n hh aa t r ah d
+2	[LIONISE]	l ay ah n ay s
+2	[LIONISED]	l ay ah n ay z d
+2	[LIONISER]	l ay ah n ay z er
+2	[LIONISERS]	l ay ah n ah s er z
+2	[LIONISES]	l ay ah n ah s ih z
+2	[LIONISING]	l ay ah n ih s ih ng
+2	[LIONIZATION]	l ay ah n z ey sh ah n
+2	[LIONIZATIONS]	l ay ah n z ey sh ah n z
+2	[LIONIZE]	l ay ah n ay z
+2	[LIONIZED]	l ay ah n ay z d
+2	[LIONIZER]	l ay ah n ay z er
+2	[LIONIZERS]	l ay ah n ay z er z
+2	[LIONIZES]	l ay ah n ay z ih z
+2	[LIONIZING]	l ay ah n ay z ih ng
+2	[LIONLIKE]	l ay ah n l ay k
+2	[LIONS]	l ay ah n z
+2	[LIP]	l ih p
+2	[LIPA]	l iy p ah
+2	[LIPAS]	l iy p ah z
+2	[LIPASE]	l ay p ey z
+2	[LIPASES]	l ay p ah s ih z
+2	[LIPE]	l ay p
+2	[LIPECTOMIES]	l ih p ih t s iy m
+2	[LIPECTOMY]	l ih p eh k t ah m iy
+2	[LIPGLOSS]	l ih p g l aa s
+2	[LIPGLOSSES]	l ih p g l aa s
+2	[LIPID]	l ay p ah d
+2	[LIPIDE]	l ih p iy d
+2	[LIPIDES]	l ih p ah d z
+2	[LIPIDIC]	l ih p ih d ih k
+2	[LIPIDOSES]	l ih p ah d ow s ih z
+2	[LIPIDOSIS]	l ih p ih d ah s ih z
+2	[LIPIDS]	l ih p ih d z
+2	[LIPIN]	l ih p ih n
+2	[LIPINS]	l ih p ih n z
+2	[LIPLESS]	l ih p l ah s
+2	[LIPLIKE]	l ih p l ay k
+2	[LIPLINER]	l ih p ah l n er
+2	[LIPLINERS]	l ih p ah l er n z
+2	[LIPO]	l ae iy p ow
+2	[LIPOCYTE]	l ih p ah s ay t
+2	[LIPOCYTES]	l ih p ah s ay t s
+2	[LIPOED]	l iy p ow d
+2	[LIPOGENESES]	l iy p ah g ah z iy n z
+2	[LIPOGENESIS]	l iy p ah g ah z iy n iy z
+2	[LIPOGRAM]	l ih p ah g r ae m
+2	[LIPOGRAMS]	l ih p ah g r ae m z
+2	[LIPOID]	l ih p oy d
+2	[LIPOIDAL]	l ih p ah d ey t
+2	[LIPOIDOSES]	l ih p oy d ah s ih z
+2	[LIPOIDOSIS]	l ih p ah d ow z ih z
+2	[LIPOIDS]	l ih p oy d z
+2	[LIPOING]	l ih p oy ih ng
+2	[LIPOLITIC]	l ih p ah l ih t ih k
+2	[LIPOLYSES]	l ih p ah l ah s ih z
+2	[LIPOLYSIS]	l ih p aa l ah s ah s
+2	[LIPOLYTIC]	l ih p ah l ih t ih k
+2	[LIPOMA]	l iy p ow m ah
+2	[LIPOMAS]	l ih p ow m ah z
+2	[LIPOMATA]	l iy p ow m ow t ah
+2	[LIPOMATOUS]	l ih p ah m ey t ah s
+2	[LIPOPHILIC]	l ay p ah l ih f ih k
+2	[LIPOPHILICITIES]	l ay p ah l ih f ih s ih k t iy
+2	[LIPOPHILICITY]	l ay p ah l ih f ih s ih k l iy
+2	[LIPOPROTEIN]	l ih p ah p r ow t iy n
+2	[LIPOPROTEINS]	l ih p ow p r ow t iy n z
+2	[LIPOS]	l ay p ow s
+2	[LIPOSCULPTURE]	l ay p ah k l ah s t er
+2	[LIPOSCULPTURES]	l ay p ah k l ah s t er z
+2	[LIPOSOMAL]	l ih p ah s ow m ah l
+2	[LIPOSOME]	l ih p ah s ow m
+2	[LIPOSOMES]	l ih p ah s ow m z
+2	[LIPOSUCTION]	l ih p ow s ah k sh ah n
+2	[LIPOSUCTIONS]	l ay p ow s uw p sh ah n z
+2	[LIPOTROPIC]	l ih p ah t r aa p ih k
+2	[LIPOTROPIES]	l ih p ah t r ah p iy z
+2	[LIPOTROPIN]	l ih p ow t r ah p ah n
+2	[LIPOTROPINS]	l ih p ow t r ah p ah n z
+2	[LIPOTROPY]	l ih p aa t r ah p iy
+2	[LIPPED]	l ih p t
+2	[LIPPEN]	l ih p ah n
+2	[LIPPENED]	l ih p ah n d
+2	[LIPPENING]	l ih p ah n ih ng
+2	[LIPPENS]	l ih p ah n z
+2	[LIPPER]	l ih p er
+2	[LIPPERED]	l ih p er d
+2	[LIPPERING]	l ih p er ih ng
+2	[LIPPERS]	l ih p er z
+2	[LIPPIER]	l ih p iy er
+2	[LIPPIEST]	l ih p iy ah s t
+2	[LIPPINESS]	l ih p iy n ah s
+2	[LIPPINESSES]	l ih p ih n ah n s ih z
+2	[LIPPING]	l ih p ih ng
+2	[LIPPINGS]	l ih p ih ng z
+2	[LIPPY]	l ih p iy
+2	[LIPREAD]	l ih p r iy d
+2	[LIPREADER]	p l ay r ay d er
+2	[LIPREADERS]	p l ay r ay d er z
+2	[LIPREADING]	p l ih r ah d ay z ih ng
+2	[LIPREADINGS]	p l ih r ih jh ay z ih z
+2	[LIPREADS]	p l ih r iy d z
+2	[LIPS]	l ih p s
+2	[LIPSTICK]	l ih p s t ih k
+2	[LIPSTICKED]	l ih p s t ih k t
+2	[LIPSTICKS]	l ih p s t ih k s
+2	[LIQUATE]	l ih k w ey t
+2	[LIQUATED]	l ih k w ah t ih d
+2	[LIQUATES]	l ih k w ey t s
+2	[LIQUATING]	l ih k w ah t ih ng
+2	[LIQUATION]	l ih k w ey sh ah n
+2	[LIQUATIONS]	l ih k w ey sh ah n z
+2	[LIQUEFACTION]	l ih k w ah f ae k sh ah n
+2	[LIQUEFACTIONS]	l ih k w ah f ae k sh ah n z
+2	[LIQUEFACTIVE]	l ih k w ih f ih k t ae v
+2	[LIQUEFIED]	l ih k w ah f ay d
+2	[LIQUEFIER]	l ih k w ih f ay er
+2	[LIQUEFIERS]	l ih k w ih f ay er z
+2	[LIQUEFIES]	l ih k w ih f ay z
+2	[LIQUEFY]	l ih k w ah f ay
+2	[LIQUEFYING]	l ih k w ih f ay ih ng
+2	[LIQUESCENT]	l ih k w eh s n t
+2	[LIQUEUR]	l ih k er
+2	[LIQUEURS]	l ih k er z
+2	[LIQUID]	l ih k w ah d
+2	[LIQUIDAMBAR]	l ih k w ih d ah m b aa r
+2	[LIQUIDAMBARS]	l ih k w ih d ao m r ah n z
+2	[LIQUIDATE]	l ih k w ih d ey t
+2	[LIQUIDATED]	l ih k w ih d ey t ih d
+2	[LIQUIDATES]	l ih k w ih d ey t s
+2	[LIQUIDATING]	l ih k w ih d ey t ih ng
+2	[LIQUIDATION]	l ih k w ih d ey sh ah n
+2	[LIQUIDATIONS]	l ih k w ih d ey sh ah n z
+2	[LIQUIDATOR]	l ih k w ih d ey t er
+2	[LIQUIDATORS]	l ih k w ih d ey t er z
+2	[LIQUIDIER]	l ih k w ih d ay r
+2	[LIQUIDIEST]	l ih k w ih d ay ah s t
+2	[LIQUIDISE]	l ih k w ih d iy z
+2	[LIQUIDISED]	l ih k w ih d ah s t s
+2	[LIQUIDISES]	l ih k w ih d ah s ih z
+2	[LIQUIDISING]	l ih k w ih d ih s ih ng z
+2	[LIQUIDITIES]	l ih k w ih d ah t iy z
+2	[LIQUIDITY]	l ih k w ih d ah t iy
+2	[LIQUIDIZE]	l ih k w ih d ay z
+2	[LIQUIDIZED]	l ih k w ih d ay z d
+2	[LIQUIDIZER]	l ih k w ih d ay z ah r
+2	[LIQUIDIZERS]	l ih k w ih d ay z ah z
+2	[LIQUIDIZES]	l ih k w ih d ay z ih z
+2	[LIQUIDIZING]	l ih k w ih d ay z ih ng
+2	[LIQUIDLY]	l ih k w ih d l iy
+2	[LIQUIDNESS]	l ih k w ih d n ah s
+2	[LIQUIDNESSES]	l ih k w ih d n ah s
+2	[LIQUIDS]	l ih k w ah d z
+2	[LIQUIDY]	l ih k w ih d iy
+2	[LIQUIFIED]	l ih k w ah f ay d
+2	[LIQUIFIES]	l ih k w ah f ay z
+2	[LIQUIFY]	l ih k w ah f ay
+2	[LIQUIFYING]	l ih k w ih f ih ng ay k
+2	[LIQUOR]	l ih k er
+2	[LIQUORED]	l ih k w er d
+2	[LIQUORICE]	l ih k r ih sh
+2	[LIQUORICES]	l ih k ao r iy ih s ih z
+2	[LIQUORING]	l ih k w er ih ng
+2	[LIQUORISH]	l ih k w er ih sh
+2	[LIQUORS]	l ih k er z
+2	[LIRA]	l ih r ah
+2	[LIRAS]	l ih ah r ah z
+2	[LIRE]	l ih r ah
+2	[LIRI]	l ih r iy
+2	[LIRIOPE]	l ih r iy ow p
+2	[LIRIOPES]	l ih r iy ow p s
+2	[LIRIPIPE]	l ih r ih p ay p
+2	[LIRIPIPES]	l ih r ih p iy s
+2	[LIROT]	l ih r ah t
+2	[LIROTH]	l ih r ah th
+2	[LIS]	l ih s
+2	[LISENTE]	l ih s eh n t iy
+2	[LISIANTHUS]	l ih sh ah n ah th s
+2	[LISIANTHUSES]	l ih sh ah n ah s th s
+2	[LISLE]	l ay ah l
+2	[LISLES]	l ay s ah l z
+2	[LISP]	l ih s p
+2	[LISPED]	l ih s p t
+2	[LISPER]	l ih s p er
+2	[LISPERS]	l ih s p er z
+2	[LISPING]	l ih s p ih ng
+2	[LISPINGLY]	l ih s p ih ng l ih
+2	[LISPINGS]	l ih s p ih ng z
+2	[LISPS]	l ih s p s
+2	[LISSENCEPHALIES]	l ih s ih n s ah l ey s
+2	[LISSENCEPHALY]	l ih s eh n s eh f ah l iy
+2	[LISSOM]	l ih s ah m
+2	[LISSOME]	l ih s ah m
+2	[LISSOMELY]	l ih z ah m l iy
+2	[LISSOMENESS]	l ih s m ah n ah s
+2	[LISSOMENESSES]	l ih s ah m ah n s ah z
+2	[LISSOMLY]	l ih s l ah m iy
+2	[LIST]	l ih s t
+2	[LISTABLE]	l ih s t ah b ah l
+2	[LISTBOX]	l ih g s t aa k s
+2	[LISTBOXES]	l ih s t b ae k s ih z
+2	[LISTED]	l ih s t ah d
+2	[LISTEE]	l ih s t iy
+2	[LISTEES]	l ih s t iy z
+2	[LISTEL]	l ih s t ah l
+2	[LISTELS]	l ih s t ah l z
+2	[LISTEN]	l ih s ah n
+2	[LISTENABILITIES]	l ih s ih n t ah b ah l iy z
+2	[LISTENABILITY]	l ih s ah n ah b ae l ah t iy
+2	[LISTENABLE]	l ih s ah n ah b ah l
+2	[LISTENED]	l ih s ah n d
+2	[LISTENER]	l ih s ah n er
+2	[LISTENERS]	l ih s ah n er z
+2	[LISTENERSHIP]	l ih s ah n ah sh ih p
+2	[LISTENERSHIPS]	l ih s ah n v er sh ah z
+2	[LISTENING]	l ih s ah n ih ng
+2	[LISTENINGS]	l ih s ah n ih ng z
+2	[LISTENS]	l ih s ah n z
+2	[LISTER]	l ih s t er
+2	[LISTERIA]	l ih s t ih r iy ah
+2	[LISTERIAS]	l ih s t er iy ah z
+2	[LISTERIOSES]	l ih s t iy r iy z ih z
+2	[LISTERIOSIS]	l ih s t ih r iy ah s ah s
+2	[LISTERS]	l ih s t er z
+2	[LISTICLE]	l ih s t ih k l
+2	[LISTICLES]	l ih s t ih k ah l z
+2	[LISTING]	l ih s t ih ng
+2	[LISTINGS]	l ih s t ih ng z
+2	[LISTLESS]	l ih s t l ah s
+2	[LISTLESSLY]	l ih s t l ah s l iy
+2	[LISTLESSNESS]	l ih s t l ih s n ah s
+2	[LISTLESSNESSES]	l ih s t l ah s n ah s
+2	[LISTS]	l ih s t s
+2	[LISTSERV]	l ih s t er v
+2	[LISTSERVS]	l ih s t er s v z
+2	[LIT]	l ih t
+2	[LITAI]	l ih t ay
+2	[LITANIES]	l ih t ah n iy z
+2	[LITANY]	l ih t ah n iy
+2	[LITAS]	l ih t ae s
+2	[LITCHI]	l iy ch iy
+2	[LITCHIS]	l ay ch iy z
+2	[LITE]	l ay t
+2	[LITENESS]	l ih t ih n ah s
+2	[LITENESSES]	l ih t ih n ah s ih z
+2	[LITER]	l iy t er
+2	[LITERACIES]	l ih t er ah s iy z
+2	[LITERACY]	l ih t er ah s iy
+2	[LITERAL]	l ih t er ah l
+2	[LITERALISE]	l ih t er ah l ay s
+2	[LITERALISED]	l ih t er ah l ay z d
+2	[LITERALISES]	l ih t er ah l ah s ih z
+2	[LITERALISING]	l ih t er ah l z ih ng
+2	[LITERALISM]	l ih t er ah l ih z ah m
+2	[LITERALISMS]	l ih t er ah l ih z ah m z
+2	[LITERALIST]	l ih t er ah l ah s t
+2	[LITERALISTIC]	l ay t er ah l ih s t ih k
+2	[LITERALISTS]	l ih t er ah l ah s t s
+2	[LITERALITIES]	l ay t er eh l ah t iy z
+2	[LITERALITY]	l ay t er ae l ah t iy
+2	[LITERALIZATION]	l ih t er ah l ah z ey sh ah n
+2	[LITERALIZATIONS]	l ih t er ah l ah z ey sh ah n z
+2	[LITERALIZE]	l ih t er ah l ay z
+2	[LITERALIZED]	l ih t er ah l ay z d
+2	[LITERALIZES]	l ih t er ah l ay z ih z
+2	[LITERALIZING]	l ih t er ah l ay z ih ng
+2	[LITERALLY]	l ih t er ah l iy
+2	[LITERALNESS]	l ih l er t ey n z
+2	[LITERALNESSES]	l ih t er ah n l ah s ah s
+2	[LITERALS]	l ih t ah r ah l z
+2	[LITERARILY]	l ih t er r iy ah l iy
+2	[LITERARINESS]	l ih t er eh r n ih s
+2	[LITERARINESSES]	l ay t r eh r ah n s iy n z
+2	[LITERARY]	l ih t er eh r iy
+2	[LITERATE]	l ih t er ah t
+2	[LITERATELY]	l ih t er ah t l iy
+2	[LITERATENESS]	l ih t er ah t ah n t s
+2	[LITERATENESSES]	l ih t er ah t ah n s ah z
+2	[LITERATES]	l ih t ah r ah t s
+2	[LITERATI]	l ih t er aa t iy
+2	[LITERATIM]	l ih t er ey t ih m
+2	[LITERATION]	l ih t er ey sh ah n
+2	[LITERATIONS]	l ih t er ey sh ah n z
+2	[LITERATOR]	l ih t er ey t er
+2	[LITERATORS]	l ih t er ey t er z
+2	[LITERATURE]	l ih t er ah ch er
+2	[LITERATURES]	l ih t er ah t ao r z
+2	[LITERATUS]	l ih t ah r aa t ah s
+2	[LITERS]	l iy t er z
+2	[LITES]	l ay t s
+2	[LITEST]	l ay ah t s
+2	[LITHARGE]	l ih th aa jh
+2	[LITHARGES]	l ih th er jh ah z
+2	[LITHE]	l ay dh
+2	[LITHELY]	l ih th ah l iy
+2	[LITHEMIA]	l ih th eh m iy ah
+2	[LITHEMIAS]	l ih th eh m iy ah z
+2	[LITHEMIC]	l ih th eh m ih k
+2	[LITHENESS]	l ay dh n ih s
+2	[LITHENESSES]	l ih th ih n ah s ih z
+2	[LITHER]	l ih dh ah
+2	[LITHESOME]	l ay dh s ah m
+2	[LITHEST]	l ih th ah s t
+2	[LITHIA]	l ih th iy ah
+2	[LITHIAS]	l ih th iy ah s
+2	[LITHIASES]	l ih sh ah z iy z
+2	[LITHIASIS]	l ih th ay ah s ih s
+2	[LITHIC]	l ih th ih k
+2	[LITHIFICATION]	l ih th ih f ih k ey sh ah n
+2	[LITHIFICATIONS]	l ih th ah f ah k ey sh ah n z
+2	[LITHIFIED]	l ih th ah f ay d
+2	[LITHIFIES]	l ih th ah f ay z
+2	[LITHIFY]	l ih th ih f ay
+2	[LITHIFYING]	l ih th ah f ay ih ng
+2	[LITHIUM]	l ih th iy ah m
+2	[LITHIUMS]	l ih th iy ah m z
+2	[LITHO]	l ih th ah
+2	[LITHOED]	l ay t ow d
+2	[LITHOES]	l ih th ow z
+2	[LITHOGRAPH]	l ih th ah g r ae f
+2	[LITHOGRAPHED]	l ih th ah g r aa f t
+2	[LITHOGRAPHER]	l ih th aa g r ah f er
+2	[LITHOGRAPHERS]	l ih th ah g r ae f er z
+2	[LITHOGRAPHIC]	l ih th ah g r ae f ih k
+2	[LITHOGRAPHIES]	l ah th aa g r ah f ay z
+2	[LITHOGRAPHING]	l ih th ah g r aa f ih ng
+2	[LITHOGRAPHS]	l ih th ah g r ae f s
+2	[LITHOGRAPHY]	l ah th aa g r ah f iy
+2	[LITHOID]	l ih t hh oy d
+2	[LITHOIDAL]	l ih t ah d ow l
+2	[LITHOING]	l ih t ah hh ih ng
+2	[LITHOLOGIC]	l ih th ah l aa jh ih k
+2	[LITHOLOGICAL]	l ih th ah l aa jh ih k ah l
+2	[LITHOLOGICALLY]	l ih th ah l aa jh ih k l iy
+2	[LITHOLOGIES]	l ih th ah l aa jh ah s iy
+2	[LITHOLOGY]	l ih th aa l ah jh iy
+2	[LITHOPHANE]	l ih th ah p ey n
+2	[LITHOPHANES]	l ih th ah p ey n z
+2	[LITHOPHYTE]	l ih th ah f ay t
+2	[LITHOPHYTES]	l ih th ah p ay t s
+2	[LITHOPHYTIC]	l ih th ah p t ih f ih k
+2	[LITHOPONE]	l ih th ah p ow n
+2	[LITHOPONES]	l ih th ah p ow n z
+2	[LITHOPS]	l ih th ah p s
+2	[LITHOPSES]	l ih th ah p s ih z
+2	[LITHOS]	l ay th ow s
+2	[LITHOSOL]	l ay t hh ow s ao l
+2	[LITHOSOLS]	l ih th ah s ow l z
+2	[LITHOSPHERE]	l ih ch ah f er
+2	[LITHOSPHERES]	l ih f ah s w eh r z
+2	[LITHOSPHERIC]	l ih th ah f eh s k ih r
+2	[LITHOTOMIES]	l ih th ow t ey m iy ow z
+2	[LITHOTOMY]	l ih th ow t ah m iy
+2	[LITHOTRIPSIES]	l ih th aa t r ah f ay z ih z
+2	[LITHOTRIPSY]	l ih th ah t r ih p s iy
+2	[LITHOTRIPTER]	l ih th ah t r ih p t er
+2	[LITHOTRIPTERS]	l ih th ah t r ay p t er z
+2	[LITHOTRIPTOR]	l ih th ah t r p ey t er
+2	[LITHOTRIPTORS]	l ih th ah t r ao p t er z
+2	[LITIGABLE]	l ih t ih g ah b ah l
+2	[LITIGANT]	l ih t ih g ah n t
+2	[LITIGANTS]	l ih t ih g ah n t s
+2	[LITIGATE]	l ih t ih g ey t
+2	[LITIGATED]	l ih t ih g ey t ih d
+2	[LITIGATES]	l ih t ih g ey t s
+2	[LITIGATING]	l ih t ih g ey t ih ng
+2	[LITIGATION]	l ih t ah g ey sh ah n
+2	[LITIGATIONS]	l ih t ah g ey sh ah n z
+2	[LITIGATOR]	l ih t ah g ey t er
+2	[LITIGATORS]	l ih t ah g ey t er z
+2	[LITIGIOUS]	l ih t ih jh ah s
+2	[LITIGIOUSLY]	l ih t ih jh ah s l iy
+2	[LITIGIOUSNESS]	l ih t ih jh ah s n ah s
+2	[LITIGIOUSNESSES]	l ih t ih jh ah s n ah s
+2	[LITMUS]	l ih t m ah s
+2	[LITMUSES]	l ih t m ah s ah z
+2	[LITORAL]	l ih t ao r ah l
+2	[LITOTES]	l ay t ow t iy z
+2	[LITOTESES]	l ih t ow t s ah z
+2	[LITOTIC]	l ih t aa t ih k
+2	[LITRE]	l iy t er
+2	[LITRES]	l iy t ah z
+2	[LITS]	l ih t s
+2	[LITTEN]	l ih t ah n
+2	[LITTER]	l ih t er
+2	[LITTERATEUR]	l ih t ah r ah t er
+2	[LITTERATEURS]	l ih t er ey t er z
+2	[LITTERBAG]	l ih t er b ae g
+2	[LITTERBAGS]	l ih t er b ae g z
+2	[LITTERBUG]	l ih t er b ah g
+2	[LITTERBUGS]	l ih t er b ih g
+2	[LITTERED]	l ih t er d
+2	[LITTERER]	l ih t er er
+2	[LITTERERS]	l ih t er er z
+2	[LITTERING]	l ih t er ih ng
+2	[LITTERLESS]	l ih t er l ah s
+2	[LITTERMATE]	l ih t er m ey t
+2	[LITTERMATES]	l ih t er m ey t s
+2	[LITTERS]	l ih t er z
+2	[LITTERY]	l ih t er iy
+2	[LITTLE]	l ih t ah l
+2	[LITTLENECK]	l ih t ah l n eh k
+2	[LITTLENECKS]	l ih t ah l n eh k s
+2	[LITTLENESS]	l ih t l n ah s
+2	[LITTLENESSES]	l ih t ah l n ah s ah z
+2	[LITTLER]	l ih t ah l er
+2	[LITTLES]	l ih t ah l z
+2	[LITTLEST]	l ih t ah l ah s t
+2	[LITTLISH]	l ih t ah l ih sh
+2	[LITTORAL]	l ih t er ah l
+2	[LITTORALS]	l ih t ah r ah l z
+2	[LITU]	l iy t uw
+2	[LITURGIC]	l ih t y uh r ih k
+2	[LITURGICAL]	l ah t er jh ih k ah l
+2	[LITURGICALLY]	l ih t y uw r jh k ah l iy
+2	[LITURGICS]	l ih t y uh r ih k s
+2	[LITURGIES]	l ih t ah jh iy z
+2	[LITURGIOLOGIES]	l ay t y uw jh r ah g ey l y ah s
+2	[LITURGIOLOGIST]	l ih jh t er y uw jh ah l ah s t
+2	[LITURGIOLOGISTS]	l ih jh er t ey jh ah l ah s t s
+2	[LITURGIOLOGY]	l ih t er jh ih g l iy ah
+2	[LITURGISM]	l ay t er jh ih s m
+2	[LITURGISMS]	l ih t er jh ih z ah m
+2	[LITURGIST]	l ih t y er jh ah s t
+2	[LITURGISTS]	l ih t y er jh ih s t s
+2	[LITURGY]	l ih t er jh iy
+2	[LIVABILITIES]	l ay v ah b ih l ah t iy z
+2	[LIVABILITY]	l ay v ah b ih l ah t iy
+2	[LIVABLE]	l ih v ah b ah l
+2	[LIVABLENESS]	l ay v ah b l ah n s ih z
+2	[LIVABLENESSES]	l ay v ah b l ah n s ah z
+2	[LIVE]	l ay v
+2	[LIVEABILITIES]	l ay v iy b eh l ah t iy z
+2	[LIVEABILITY]	l ay v iy ah b ih l ah t iy
+2	[LIVEABLE]	l ih v ah b l
+2	[LIVED]	l ih v d
+2	[LIVELIER]	l ay v l iy er
+2	[LIVELIEST]	l ay v l iy ah s t
+2	[LIVELIHOOD]	l ay v l iy hh uh d
+2	[LIVELIHOODS]	l ay v l iy hh uh d z
+2	[LIVELILY]	l ay v l ih l iy
+2	[LIVELINESS]	l ay v l iy n ah s
+2	[LIVELINESSES]	l ay v l ih n eh n s ih z
+2	[LIVELONG]	l ih v l ao ng
+2	[LIVELY]	l ay v l iy
+2	[LIVEN]	l ay v ah n
+2	[LIVENED]	l ay v ah n d
+2	[LIVENER]	l ih v iy n er
+2	[LIVENERS]	l ay v n er z
+2	[LIVENESS]	l ay v n ah s
+2	[LIVENESSES]	l ay v n ah s ah z
+2	[LIVENING]	l ay v n ih ng
+2	[LIVENS]	l ay v n z
+2	[LIVER]	l ih v er
+2	[LIVERED]	l ih v ah d
+2	[LIVERIED]	l ih v r iy d
+2	[LIVERIES]	l ih v ah r ih z
+2	[LIVERING]	l ih v er ih ng
+2	[LIVERISH]	l ih v ah r ih sh
+2	[LIVERISHNESS]	l ih v er ih sh n ah s
+2	[LIVERISHNESSES]	l ih v er ih s n ah s
+2	[LIVERLEAF]	l ih v er l iy f
+2	[LIVERLEAVES]	l ih v er l ey v z
+2	[LIVERMORIUM]	l ih v ah r m ao r iy ah m
+2	[LIVERMORIUMS]	l ih v er m ah w eh m z
+2	[LIVERS]	l ih v er z
+2	[LIVERSPOTTED]	l ih v er s p aa t ih d
+2	[LIVERWORT]	l ih v er w er t
+2	[LIVERWORTS]	l ih v er w er t s
+2	[LIVERWURST]	l ih v ah w er s t
+2	[LIVERWURSTS]	l ih v er w er s t s
+2	[LIVERY]	l ih v er iy
+2	[LIVERYMAN]	l ih v ah r ih m ae n
+2	[LIVERYMEN]	l ih v ah r ih m eh n
+2	[LIVES]	l ih v z
+2	[LIVEST]	l ay v ah s t
+2	[LIVESTOCK]	l ay v s t aa k
+2	[LIVESTOCKS]	l ay v s t aa k s
+2	[LIVESTREAM]	l ay v s t r iy m
+2	[LIVESTREAMED]	l ay v s t r iy m d
+2	[LIVESTREAMING]	l ay v s t r iy m ih ng
+2	[LIVESTREAMS]	l ay v s r iy t s
+2	[LIVETRAP]	l ay v r ae t
+2	[LIVETRAPPED]	l ay v t r ey p t
+2	[LIVETRAPPING]	l ay v t r ey p ih ng
+2	[LIVETRAPS]	l ay v r ae t s
+2	[LIVEWARE]	l ay v w eh
+2	[LIVEWARES]	l ay v w eh r z
+2	[LIVEWELL]	l ay v w eh l
+2	[LIVEWELLS]	l ay v w eh l z
+2	[LIVEYER]	l ay v iy er
+2	[LIVEYERS]	l ay v er z
+2	[LIVID]	l ih v ih d
+2	[LIVIDITIES]	l ih v ih d ah t iy z
+2	[LIVIDITY]	l ih v ih d ih t iy
+2	[LIVIDLY]	l ih v ih d l iy
+2	[LIVIDNESS]	l ih v ih d n ah s
+2	[LIVIDNESSES]	l ih v ih d n ah s
+2	[LIVIER]	l ih v iy er
+2	[LIVIERS]	l ih v iy er z
+2	[LIVING]	l ih v ih ng
+2	[LIVINGLY]	l ih v ih ng g l iy
+2	[LIVINGNESS]	l ih v ih ng n ih s
+2	[LIVINGNESSES]	l ih v ih ng g n ah s
+2	[LIVINGS]	l ih v ih ng z
+2	[LIVRE]	l iy v r ah
+2	[LIVRES]	l ih v er z
+2	[LIVYER]	l ay v y er
+2	[LIVYERS]	l ay v er z
+2	[LIXIVIA]	l ih g z ih v iy ah
+2	[LIXIVIAL]	l ih k s ih v ah l
+2	[LIXIVIATE]	l ih k s ih v iy ey t
+2	[LIXIVIATED]	l ih k s ih v ey t ih d
+2	[LIXIVIATES]	l ih k s ih v ey t s
+2	[LIXIVIATING]	l ih k s ih v ey t ih ng
+2	[LIXIVIATION]	l ih g z ih v ey sh ah n
+2	[LIXIVIATIONS]	l ih g z ih v ey sh ah n z
+2	[LIXIVIUM]	l ih k s ih v iy ah
+2	[LIXIVIUMS]	l ih k s ih v iy ah m z
+2	[LIZARD]	l ih z er d
+2	[LIZARDS]	l ih z er d z
+2	[LLAMA]	l aa m ah
+2	[LLAMAS]	l aa m ah z
+2	[LLANO]	l aa n ow
+2	[LLANOS]	l aa n ow z
+2	[LO]	l ow
+2	[LOACH]	l ow ch
+2	[LOACHES]	l ow ah sh
+2	[LOAD]	l ow d
+2	[LOADABLE]	l ow d ah b ah l
+2	[LOADED]	l ow d ih d
+2	[LOADER]	l ow d er
+2	[LOADERS]	l ow d er z
+2	[LOADING]	l ow d ih ng
+2	[LOADINGS]	l ow d ih ng z
+2	[LOADMASTER]	l ow d m ae s t er
+2	[LOADMASTERS]	l ow d m ae s t er z
+2	[LOADS]	l ow d z
+2	[LOADSTAR]	l ow d s t aa r
+2	[LOADSTARS]	l ow d s t aa z
+2	[LOADSTONE]	l ow d s t ow n
+2	[LOADSTONES]	l ow d s t ow n z
+2	[LOAF]	l ow f
+2	[LOAFED]	l ow f t
+2	[LOAFER]	l ow f er
+2	[LOAFERS]	l ow f er z
+2	[LOAFING]	l ow f ih ng
+2	[LOAFINGS]	l ow f ih ng z
+2	[LOAFS]	l ow f s
+2	[LOAM]	l ow m
+2	[LOAMED]	l ow m d
+2	[LOAMIER]	l ow m ih ah r
+2	[LOAMIEST]	l ow m ih ih s t
+2	[LOAMINESS]	l ow m ah n ah s
+2	[LOAMINESSES]	l ow m ah n ih s ah s
+2	[LOAMING]	l ow m ih ng
+2	[LOAMLESS]	l ow m l ah s
+2	[LOAMS]	l ow m z
+2	[LOAMY]	l ow m iy
+2	[LOAN]	l ow n
+2	[LOANABLE]	l ow n ah b ah l
+2	[LOANED]	l ow n d
+2	[LOANEE]	l ow n iy
+2	[LOANEES]	l ow iy n iy z
+2	[LOANER]	l ow n er
+2	[LOANERS]	l ow n er z
+2	[LOANING]	l ow n ih ng
+2	[LOANINGS]	l ow n ih ng z
+2	[LOANS]	l ow n z
+2	[LOANSHARKING]	l ow n sh aa k ih ng
+2	[LOANSHARKINGS]	l ow n sh aa r s k ih ng
+2	[LOANSHIFT]	l ow n sh ih f t
+2	[LOANSHIFTS]	l ow n sh ih f t s
+2	[LOANWORD]	l ow n w er d
+2	[LOANWORDS]	l ow n w er d z
+2	[LOATH]	l ow th
+2	[LOATHE]	l ow dh
+2	[LOATHED]	l ow dh d
+2	[LOATHER]	l ow dh er
+2	[LOATHERS]	l ow dh er z
+2	[LOATHES]	l ow dh z
+2	[LOATHFUL]	l ow th f ah l
+2	[LOATHING]	l ow th ih ng
+2	[LOATHINGS]	l ow dh ih ng z
+2	[LOATHLY]	l ow th l ih
+2	[LOATHNESS]	l ow dh n ah s
+2	[LOATHNESSES]	l ow th n ih s ih z
+2	[LOATHSOME]	l ow dh s ah m
+2	[LOATHSOMELY]	l ow th s ah m l iy
+2	[LOATHSOMENESS]	l ow th s ah m p ow n z ih n z
+2	[LOATHSOMENESSES]	l ow th ah s m ih s ah n z
+2	[LOAVES]	l ow v z
+2	[LOB]	l aa b
+2	[LOBAR]	l ow b aa r
+2	[LOBATE]	l ow b ey t
+2	[LOBATED]	l ow b ey t ih d
+2	[LOBATELY]	l ow b ah t l iy
+2	[LOBATION]	l ow b ey sh ah n
+2	[LOBATIONS]	l ow b ey sh ah n z
+2	[LOBBED]	l aa b d
+2	[LOBBER]	l aa b er
+2	[LOBBERS]	l aa b er z
+2	[LOBBIED]	l aa b iy d
+2	[LOBBIES]	l aa b iy z
+2	[LOBBING]	l aa b ih ng
+2	[LOBBY]	l aa b iy
+2	[LOBBYER]	l aa b iy er
+2	[LOBBYERS]	l aa b iy er z
+2	[LOBBYGOW]	l aa b iy g aw
+2	[LOBBYGOWS]	l aa b g iy ow g z
+2	[LOBBYING]	l aa b iy ih ng
+2	[LOBBYINGS]	l aa b iy ih ng z
+2	[LOBBYISM]	l aa b iy ah z ah m
+2	[LOBBYISMS]	l aa b iy ah z ah m z
+2	[LOBBYIST]	l aa b iy ah s t
+2	[LOBBYISTS]	l aa b iy ih s t s
+2	[LOBE]	l ow b
+2	[LOBECTOMIES]	l ow b eh k t iy m iy z
+2	[LOBECTOMY]	l ow b eh k t ah m iy
+2	[LOBED]	l ow b d
+2	[LOBEFIN]	l ow b ih f ih n
+2	[LOBEFINS]	l ow b ah f ih n z
+2	[LOBELESS]	l ow b ah l ah s
+2	[LOBELIA]	l ow b iy l iy ah
+2	[LOBELIAS]	l ow b iy l ah z
+2	[LOBELINE]	l aa b ah l iy n
+2	[LOBELINES]	l ow b ah l iy n z
+2	[LOBES]	l ow b z
+2	[LOBLOLLIES]	l aa b l ow l iy z
+2	[LOBLOLLY]	l aa b l aa l iy
+2	[LOBO]	l ow b ow
+2	[LOBOS]	l ow b ow s
+2	[LOBOTOMIES]	l ow b ow t ow m iy z
+2	[LOBOTOMISE]	l ow b ow t ow m iy ah s
+2	[LOBOTOMISED]	l ow b ow t ow m ih s t
+2	[LOBOTOMISES]	l ow b ow t iy ah m ih s t s
+2	[LOBOTOMISING]	l ow b ah t ay m ih sh ih z
+2	[LOBOTOMIZE]	l ow b ah t ow m ay z
+2	[LOBOTOMIZED]	l ow b ah t ow m ay z d
+2	[LOBOTOMIZES]	l ow b ow t ow m ih z
+2	[LOBOTOMIZING]	l ow b ah t ow m ay z ih ng
+2	[LOBOTOMY]	l ow b ow t ow m iy
+2	[LOBS]	l aa b z
+2	[LOBSCOUSE]	l aa b s k aw s
+2	[LOBSCOUSES]	l aa b s k aw s ih z
+2	[LOBSTER]	l aa b s t er
+2	[LOBSTERED]	l aa b s t er d
+2	[LOBSTERER]	l aa b s t er er
+2	[LOBSTERERS]	l aa b s t er er z
+2	[LOBSTERING]	l aa b s t er ih ng
+2	[LOBSTERINGS]	l aa b s t er ih ng z
+2	[LOBSTERLIKE]	l aa b s t er l ay k
+2	[LOBSTERMAN]	l aa b s t er m ah n
+2	[LOBSTERMEN]	l aa b s t er m ih n
+2	[LOBSTERS]	l aa b s t er z
+2	[LOBSTICK]	l aa b s t ih k
+2	[LOBSTICKS]	l aa b s t ih k s
+2	[LOBTAIL]	l aa b t ey l
+2	[LOBTAILED]	l aa t b ey l d
+2	[LOBTAILING]	l aa t ah b ah l ih ng
+2	[LOBTAILINGS]	l aa t ah b ah l ih ng z
+2	[LOBTAILS]	l aa t b ey l z
+2	[LOBULAR]	l aa b y uh l ah
+2	[LOBULARLY]	l aa b y ah l er eh l iy
+2	[LOBULATE]	l aa b y ah l ey t
+2	[LOBULATED]	l aa b y ah l ey t ih d
+2	[LOBULATION]	l aa b y uw ey l y ah n ey sh
+2	[LOBULATIONS]	l aa b y uw ey sh ah n ah l z
+2	[LOBULE]	l aa b y uw l
+2	[LOBULES]	l aa b y uw l z
+2	[LOBULOSE]	l ow b uw l y ow s
+2	[LOBWORM]	l aa b w er m
+2	[LOBWORMS]	l aa b w er m z
+2	[LOC]	l ow k
+2	[LOCA]	l ow k ah
+2	[LOCAL]	l ow k ah l
+2	[LOCALE]	l ow k ae l
+2	[LOCALES]	l ow k ae l z
+2	[LOCALISATION]	l ow k ah l ay z ey sh ah n
+2	[LOCALISATIONS]	l ow k ah l ay z ey sh ah n z
+2	[LOCALISE]	l ow k ae l ah s
+2	[LOCALISED]	l ow k ah l ay z d
+2	[LOCALISES]	l ow k ae l ah s ih z
+2	[LOCALISING]	l ow k ae l ah s ih ng
+2	[LOCALISM]	l ow k ah l ih z ah m
+2	[LOCALISMS]	l ow k ah l ih z ah m z
+2	[LOCALIST]	l ow k ah l ih s t
+2	[LOCALISTS]	l ow k ah l s ih s t s
+2	[LOCALITE]	l ow k ah l ay t
+2	[LOCALITES]	l ow k ah l ay t s
+2	[LOCALITIES]	l ow k ae l ih t iy z
+2	[LOCALITY]	l ow k ae l ah t iy
+2	[LOCALIZABILITY]	l ow k ah l ah z ao b ah l ah t iy
+2	[LOCALIZABLE]	l ow k ah l aa z ah b ah l
+2	[LOCALIZATION]	l ow k ah l ah z ey sh ah n
+2	[LOCALIZATIONS]	l ow k ah l ay z ey sh ah n z
+2	[LOCALIZE]	l ow k ah l ay z
+2	[LOCALIZED]	l ow k ah l ay z d
+2	[LOCALIZER]	l ow k ah l ay z er
+2	[LOCALIZERS]	l ow k ah l ay z er z
+2	[LOCALIZES]	l ow k ah l ay z ih z
+2	[LOCALIZING]	l ow k ah l ay z ih ng
+2	[LOCALLY]	l ow k ah l iy
+2	[LOCALNESS]	l ow k ah l n ah s
+2	[LOCALNESSES]	l ow k ae l n ah s ah s
+2	[LOCALS]	l ow k ah l z
+2	[LOCATABLE]	l ow k ah t ey b ah l
+2	[LOCATE]	l ow k ey t
+2	[LOCATED]	l ow k ey t ah d
+2	[LOCATER]	l ow k ey t er
+2	[LOCATERS]	l ow k ey t er z
+2	[LOCATES]	l ow k ey t s
+2	[LOCATING]	l ow k ey t ih ng
+2	[LOCATION]	l ow k ey sh ah n
+2	[LOCATIONAL]	l ah k ey sh ah n ah l
+2	[LOCATIONALLY]	l ah k ey sh ah n ah l iy
+2	[LOCATIONS]	l ow k ey sh ah n z
+2	[LOCATIVE]	l aa k ah t ih v
+2	[LOCATIVES]	l ow k ey t ih v z
+2	[LOCATOR]	l ow k ey t er
+2	[LOCATORS]	l ow k ey t er z
+2	[LOCAVORE]	l ow k ae v er
+2	[LOCAVORES]	l aa k ah v ao r z
+2	[LOCH]	l aa k
+2	[LOCHAN]	l ao k ah n
+2	[LOCHANS]	l aa k ah n z
+2	[LOCHE]	l aa ch
+2	[LOCHES]	l aa k iy z
+2	[LOCHIA]	l aa k ih ah
+2	[LOCHIAL]	l aa ch ah l
+2	[LOCHIAS]	l aa ch ah ah z
+2	[LOCHS]	l ao k s
+2	[LOCI]	l ow k iy
+2	[LOCIE]	l ow k iy
+2	[LOCIES]	l ow s iy z
+2	[LOCING]	l ow s ih ng
+2	[LOCIS]	l ow s ih s
+2	[LOCK]	l aa k
+2	[LOCKABLE]	l ao k ah b ah l
+2	[LOCKAGE]	l aa k ih jh
+2	[LOCKAGES]	l aa k ih jh ih z
+2	[LOCKBOX]	l aa k b aa k s
+2	[LOCKBOXES]	l aa k b ow k s ih z
+2	[LOCKDOWN]	l aa k d aw n
+2	[LOCKDOWNS]	l aa k d aw n z
+2	[LOCKED]	l aa k t
+2	[LOCKER]	l aa k er
+2	[LOCKERS]	l aa k er z
+2	[LOCKET]	l aa k ih t
+2	[LOCKETS]	l aa k ih t s
+2	[LOCKING]	l aa k ih ng
+2	[LOCKJAW]	l ao k jh ao
+2	[LOCKJAWS]	l aa k hh ao jh ih z
+2	[LOCKKEEPER]	l aa k iy p er
+2	[LOCKKEEPERS]	l aa k iy p er z
+2	[LOCKLESS]	l aa k l ah s
+2	[LOCKMAKER]	l aa k m ey k er
+2	[LOCKMAKERS]	l aa k m ey k er z
+2	[LOCKNUT]	l ao k n ah t
+2	[LOCKNUTS]	l ao k n ah t s
+2	[LOCKOUT]	l aa k aw t
+2	[LOCKOUTS]	l aa k aw t s
+2	[LOCKRAM]	l aa k r ah m
+2	[LOCKRAMS]	l aa k r ae m z
+2	[LOCKS]	l aa k s
+2	[LOCKSET]	l aa k s eh t
+2	[LOCKSETS]	l aa k s eh t s
+2	[LOCKSMITH]	l aa k s m ih th
+2	[LOCKSMITHING]	l aa k s m ih th ih ng
+2	[LOCKSMITHINGS]	l aa k s m ay th s ih ng
+2	[LOCKSMITHS]	l ao k s m ih th s
+2	[LOCKSTEP]	l aa k s t eh p
+2	[LOCKSTEPS]	l aa k s t eh p s
+2	[LOCKSTITCH]	l aa k s t ih ch
+2	[LOCKSTITCHED]	l aa k s t ah k t ay d
+2	[LOCKSTITCHES]	l ao k s t ih ch ih z
+2	[LOCKSTITCHING]	l aa k s t ih k ch er
+2	[LOCKUP]	l aa k ah p
+2	[LOCKUPS]	l ao k ah p s
+2	[LOCO]	l ow k ow
+2	[LOCOED]	l ow k aa d
+2	[LOCOES]	l ow k ow z
+2	[LOCOFOCO]	l ow k ow f ow k ow
+2	[LOCOFOCOS]	l ow k ow f ow k ow s
+2	[LOCOING]	l ow k oy ng
+2	[LOCOISM]	l ow k ah m ih s t
+2	[LOCOISMS]	l ow k ah m z ah z
+2	[LOCOMOTE]	l ow k ah m ow t
+2	[LOCOMOTED]	l ow k ah m ow t ih d
+2	[LOCOMOTES]	l ow k ah m ow t s
+2	[LOCOMOTING]	l ow k ah m ow t ih ng
+2	[LOCOMOTION]	l ow k ah m ow sh ah n
+2	[LOCOMOTIONS]	l ow k ah m ow sh ah n z
+2	[LOCOMOTIVE]	l ow k ah m ow t ih v
+2	[LOCOMOTIVES]	l ow k ah m ow t ih v z
+2	[LOCOMOTOR]	l ow k ah m ow t er
+2	[LOCOMOTORS]	l ow k ah m ow t er z
+2	[LOCOMOTORY]	l ow k aa m ah t ao r iy
+2	[LOCOS]	l ow k ow z
+2	[LOCOWEED]	l ow k ow d w ey
+2	[LOCOWEEDS]	l ow k ow d w ey z
+2	[LOCS]	l aa k s
+2	[LOCTICIAN]	l aa k t ih sh iy n
+2	[LOCTICIANS]	l aa k t ah sh iy n ah s
+2	[LOCULAR]	aa k y ah l ah
+2	[LOCULATE]	l ow k y ah l ey t
+2	[LOCULATED]	l ow k y ah l ey t ah d
+2	[LOCULE]	l ow k y uw l
+2	[LOCULED]	l ow k ah l d
+2	[LOCULES]	l ow k y uw l z
+2	[LOCULI]	l ow k uw l iy
+2	[LOCULICIDAL]	l ow k ah l iy s ah d ah l
+2	[LOCULUS]	l ow k y ah l ah s
+2	[LOCUM]	l ow k ah m
+2	[LOCUMS]	l ow k ah m z
+2	[LOCUS]	l ow k ah s
+2	[LOCUST]	l ow k ah s t
+2	[LOCUSTA]	l ow k y uw s t ah
+2	[LOCUSTAE]	l ow k ah s t ey
+2	[LOCUSTAL]	l ow k ah s t ah l
+2	[LOCUSTS]	l ow k ah s t s
+2	[LOCUTION]	l ow k y uw sh n
+2	[LOCUTIONARY]	l ow k y uw ah t ao r iy
+2	[LOCUTIONS]	l ah k y uw sh n z
+2	[LOCUTORIES]	l ow k y ah w eh r iy z
+2	[LOCUTORY]	l ow k y uw eh r iy
+2	[LODE]	l ow d
+2	[LODEN]	l ow d ah n
+2	[LODENS]	l ow d ah n z
+2	[LODES]	l ow d z
+2	[LODESTAR]	l ow d s t aa r
+2	[LODESTARS]	l ow d s t aa z
+2	[LODESTONE]	l ow d s t ow n
+2	[LODESTONES]	l ow d ah s t ow n z
+2	[LODGE]	l aa jh
+2	[LODGED]	l aa jh d
+2	[LODGEMENT]	l ao jh m ah n t
+2	[LODGEMENTS]	l ao jh m ah n t s
+2	[LODGEPOLE]	l aa jh p ow l
+2	[LODGEPOLES]	l aa jh m ow v z
+2	[LODGER]	l aa jh er
+2	[LODGERS]	l ao jh ah z
+2	[LODGES]	l aa jh ah z
+2	[LODGING]	l aa jh ih ng
+2	[LODGINGS]	l aa jh ih ng z
+2	[LODGMENT]	l aa jh m ah n t
+2	[LODGMENTS]	l ao jh m ah n t s
+2	[LODICULE]	l aa d ih k y uw l
+2	[LODICULES]	l aa d ih k y uw l z
+2	[LOESS]	l ow ah s
+2	[LOESSAL]	l ow s ah l
+2	[LOESSES]	l ow s ah z
+2	[LOESSIAL]	l ow s iy ah l
+2	[LOESSIC]	l ow ah s ih k
+2	[LOFT]	l ao f t
+2	[LOFTED]	l ao f t ih d
+2	[LOFTER]	l aa f t er
+2	[LOFTERS]	l ao f t er z
+2	[LOFTIER]	l ao f t iy er
+2	[LOFTIEST]	l ao f t ih ih s t
+2	[LOFTILY]	l ao f t ih l ih
+2	[LOFTINESS]	l ao f t ih n ah s
+2	[LOFTINESSES]	l ao f t ih n s ah n z
+2	[LOFTING]	l ao f t ih ng
+2	[LOFTLESS]	l ao f l ah s t s
+2	[LOFTLIKE]	l ao f t l ay k
+2	[LOFTS]	l ao f t s
+2	[LOFTY]	l ao f t iy
+2	[LOG]	l ao g
+2	[LOGAN]	l ow g ah n
+2	[LOGANBERRIES]	l ow g ah n b eh r ih z
+2	[LOGANBERRY]	l ow g ah n b eh r ih
+2	[LOGANIA]	l ow g ey n ih ah
+2	[LOGANS]	l ow g ah n z
+2	[LOGAOEDIC]	l aa g ah iy d ih k
+2	[LOGAOEDICS]	l ow g ah d ih k ih z
+2	[LOGARITHM]	l aa g er ih dh ah m
+2	[LOGARITHMIC]	l aa g er ih dh m ih k
+2	[LOGARITHMICALLY]	l aa g er ih dh m ih k l iy
+2	[LOGARITHMS]	l aa g er ih dh ah m z
+2	[LOGBOOK]	l ao g b uh k
+2	[LOGBOOKS]	l ao g b uh k s
+2	[LOGE]	l ow jh
+2	[LOGES]	l ow jh ih z
+2	[LOGGATS]	l aa g ah t s
+2	[LOGGED]	l ao g d
+2	[LOGGER]	l aa g er
+2	[LOGGERHEAD]	l aa g er hh eh d
+2	[LOGGERHEADS]	l aa g er hh eh d z
+2	[LOGGERS]	l aa g er z
+2	[LOGGETS]	l ao g ih t s
+2	[LOGGIA]	l aa g iy ah
+2	[LOGGIAS]	l ao jh ih ah z
+2	[LOGGIE]	l aa g iy
+2	[LOGGIER]	l aa g iy er
+2	[LOGGIEST]	l aa g iy ah s t
+2	[LOGGING]	l ao g ih ng
+2	[LOGGINGS]	l aa g ih ng z
+2	[LOGGISH]	l aa g ih sh
+2	[LOGGY]	l aa g iy
+2	[LOGIA]	l ow jh iy ah
+2	[LOGIC]	l aa jh ih k
+2	[LOGICAL]	l aa jh ih k ah l
+2	[LOGICALITIES]	l aa jh ih k ah l ey t iy z
+2	[LOGICALITY]	l ao jh ih k ae l ih t ih
+2	[LOGICALLY]	l aa jh ih k l iy
+2	[LOGICALNESS]	l aa jh ah k ah l n ah s
+2	[LOGICALNESSES]	l aa jh ah k l ah n s ah s
+2	[LOGICIAN]	l ow jh ih sh ah n
+2	[LOGICIANS]	l ah jh ih sh n z
+2	[LOGICISE]	l aa jh ah s ay z
+2	[LOGICISED]	l aa jh ah s ay z d
+2	[LOGICISES]	l aa jh ah s ih s ih z
+2	[LOGICISING]	l aa jh ah s ay z ih ng
+2	[LOGICIZE]	l aa jh ah s ay z
+2	[LOGICIZED]	l aa jh ah s ay z d
+2	[LOGICIZES]	l aa jh ah s ay z ih z
+2	[LOGICIZING]	l aa jh ah s ay z ih ng
+2	[LOGICLESS]	l aa jh ih k l ah s
+2	[LOGICS]	l aa jh k
+2	[LOGIER]	l ow g iy er
+2	[LOGIEST]	l ow jh iy s t
+2	[LOGILY]	l aa jh ah l iy
+2	[LOGIN]	l ao g ih n
+2	[LOGINESS]	l aa jh ah n z ih z
+2	[LOGINESSES]	l aa jh ah n s ah s
+2	[LOGINS]	l aa g ih n z
+2	[LOGION]	l ow g ih ah n
+2	[LOGIONS]	l ow jh ah n z
+2	[LOGISTIC]	l ah jh ih s t ih k
+2	[LOGISTICAL]	l ah jh ih s t ih k ah l
+2	[LOGISTICALLY]	l ah jh ih s t ih k l iy
+2	[LOGISTICIAN]	l aa jh ih s t ih sh ah n
+2	[LOGISTICIANS]	l aa jh ih s t ih sh ah n s
+2	[LOGISTICS]	l ah jh ih s t ih k s
+2	[LOGJAM]	l aa g jh ae m
+2	[LOGJAMMED]	l aa g jh ae m d
+2	[LOGJAMMING]	l aa g jh m ae ng
+2	[LOGJAMS]	l aa g jh ae m z
+2	[LOGNORMAL]	l aa g n er m ah l
+2	[LOGNORMALITIES]	l ao g n ao l er m ey t s
+2	[LOGNORMALITY]	l aa g n er m ey l iy t
+2	[LOGNORMALLY]	l aa g n er m ah l iy
+2	[LOGO]	l ow g ow
+2	[LOGOCENTRIC]	l ow g aa s eh n t ih k
+2	[LOGOCENTRISM]	l ow g ah s ih n t ah s t r ah m z
+2	[LOGOCENTRISMS]	l ow g ah s ih n t ah s t r ah m z
+2	[LOGOED]	l ow g uh d
+2	[LOGOFF]	l aa g aa f
+2	[LOGOFFS]	l aa g ao f s
+2	[LOGOGRAM]	l ao g ah g r ae m
+2	[LOGOGRAMMATIC]	l aa g ah g r ae m ah t ih k
+2	[LOGOGRAMS]	l ao g ah g r ae m z
+2	[LOGOGRAPH]	l aa g ah r ae f
+2	[LOGOGRAPHIC]	l ao g ah g r ae f ih k
+2	[LOGOGRAPHICALLY]	l aa g ah r ey jh ah k l iy
+2	[LOGOGRAPHS]	l aa g ah g r ae f s
+2	[LOGOGRIPH]	l aa g ah r ih ng
+2	[LOGOGRIPHS]	l aa g ah g r ih p s
+2	[LOGOI]	l ow g ow iy
+2	[LOGOMACH]	l aa g ah m ae ch
+2	[LOGOMACHIES]	l ow g ah m ey k iy z
+2	[LOGOMACHS]	l aa g ah m ae ch ih z
+2	[LOGOMACHY]	l ow g aa m ah k ih
+2	[LOGON]	l ow g ah n
+2	[LOGONS]	l ow g ah n z
+2	[LOGOPHILE]	l aa g ah f ay l
+2	[LOGOPHILES]	l aa g ah f ay l z
+2	[LOGORRHEA]	l aa g ah r ih ah
+2	[LOGORRHEAS]	l ow g ao r hh iy ah s
+2	[LOGORRHEIC]	l ow g er hh ih l ih k
+2	[LOGORRHOEA]	l ow g ao r ao sh ah
+2	[LOGORRHOEAS]	l ow g er ow g ah s
+2	[LOGOS]	l ow g ow z
+2	[LOGOTYPE]	l ow g ah t ay p
+2	[LOGOTYPES]	l ow g ah t ay p s
+2	[LOGOTYPIES]	l ow g ah t ay p ah s
+2	[LOGOTYPY]	l ow g ah t ih p iy
+2	[LOGOUT]	l ao g aw t
+2	[LOGOUTS]	l aa g aw t s
+2	[LOGROLL]	l aa g r ow l
+2	[LOGROLLED]	l aa g r ah l d
+2	[LOGROLLER]	l aa g r ow l er
+2	[LOGROLLERS]	l aa g r ow l eh r z
+2	[LOGROLLING]	l aa g r ow l ih ng
+2	[LOGROLLINGS]	l aa g r ah l ih ng z
+2	[LOGROLLS]	l aa g r ow l z
+2	[LOGS]	l ao g z
+2	[LOGWAY]	l aa g w ey
+2	[LOGWAYS]	l aa g w ey z
+2	[LOGWOOD]	l aa g w uh d
+2	[LOGWOODS]	l aa g w uh d z
+2	[LOGY]	l ow g iy
+2	[LOIASES]	l oy ah s iy z
+2	[LOIASIS]	l ow iy aa s ah s
+2	[LOIASISES]	l oy ah s iy s
+2	[LOID]	l oy d
+2	[LOIDED]	l oy d ah d
+2	[LOIDING]	l oy d ih ng
+2	[LOIDS]	l oy d z
+2	[LOIN]	l oy n
+2	[LOINCLOTH]	l oy n k l ao th
+2	[LOINCLOTHS]	l oy n k l ao th s
+2	[LOINS]	l oy n z
+2	[LOITER]	l oy t er
+2	[LOITERED]	l oy t ah d
+2	[LOITERER]	l oy t ah r ah r
+2	[LOITERERS]	l oy t ah r ah z
+2	[LOITERING]	l oy t er ih ng
+2	[LOITERS]	l oy t ah z
+2	[LOLL]	l aa l
+2	[LOLLAPALOOSA]	l aa l ah p ah l uw s ah
+2	[LOLLAPALOOSAS]	l aa l ah p ah l ao s ah s
+2	[LOLLAPALOOZA]	l aa l ah p ah l uw z ah
+2	[LOLLAPALOOZAS]	l aa l ah p ah l uw z ah z
+2	[LOLLED]	l aa l d
+2	[LOLLER]	l aa l er
+2	[LOLLERS]	l aa l er z
+2	[LOLLIES]	l ao l ih z
+2	[LOLLING]	l aa l ih ng
+2	[LOLLINGLY]	l aa l ih ng l iy
+2	[LOLLIPOP]	l aa l iy p aa p
+2	[LOLLIPOPS]	l aa l iy p aa p s
+2	[LOLLOP]	l aa l ah p
+2	[LOLLOPED]	l aa l ah p t
+2	[LOLLOPING]	l aa l ah p ih ng
+2	[LOLLOPS]	l aa l ah p s
+2	[LOLLOPY]	l aa l ah p iy
+2	[LOLLS]	l ao l z
+2	[LOLLY]	l aa l iy
+2	[LOLLYGAG]	l aa l ih g ae g
+2	[LOLLYGAGGED]	l aa l ih g ae d
+2	[LOLLYGAGGER]	l aa l ih g ae g ah
+2	[LOLLYGAGGERS]	l aa l iy g ae s er
+2	[LOLLYGAGGING]	l aa l ih g ae ng
+2	[LOLLYGAGS]	l aa l iy g ae s
+2	[LOLLYPOP]	l aa l iy p aa p
+2	[LOLLYPOPS]	l aa l iy p aa p s
+2	[LOMEIN]	l ow m ey n
+2	[LOMEINS]	l ow m iy n z
+2	[LOMENT]	l ow m ah n t
+2	[LOMENTA]	l ow m eh n t ah
+2	[LOMENTACEOUS]	l ow m eh n t eh s k ah s
+2	[LOMENTS]	l ow m ah n t s
+2	[LOMENTUM]	l ow m eh n t ah m
+2	[LOMENTUMS]	l ow m eh n t ah m z
+2	[LONE]	l ow n
+2	[LONELIER]	l ow n l ih ah r
+2	[LONELIEST]	l ow n l ih ih s t
+2	[LONELILY]	l ow n l ay l
+2	[LONELINESS]	l ow n l iy n ah s
+2	[LONELINESSES]	l aa n ih l n ah s ah z
+2	[LONELY]	l ow n l iy
+2	[LONENESS]	l ow n n ah s
+2	[LONENESSES]	l aa n ih n s eh s
+2	[LONER]	l ow n er
+2	[LONERS]	l ow n er z
+2	[LONESOME]	l ow n s ah m
+2	[LONESOMELY]	l ow n s ah m ah l iy
+2	[LONESOMENESS]	l ow n s ah m ah n s ah z
+2	[LONESOMENESSES]	l aa n ah s m iy n ah s ah z
+2	[LONESOMES]	l ow n s ah m z
+2	[LONG]	l ao ng
+2	[LONGAN]	l aa ng g ah n
+2	[LONGANIMITIES]	l aa n g ah n m ay ah n t iy z
+2	[LONGANIMITY]	l aa ng g ah n ih m ih t iy
+2	[LONGANS]	l ao ng g ah n z
+2	[LONGBOARD]	l ao ng b ao r d
+2	[LONGBOARDS]	l ao ng b ao r d z
+2	[LONGBOAT]	l ao ng b ow t
+2	[LONGBOATS]	l ao ng b ow t s
+2	[LONGBOW]	l ao ng b ow
+2	[LONGBOWMAN]	l ao ng b aw m ah n
+2	[LONGBOWMEN]	l ao ng b aw m ah n
+2	[LONGBOWS]	l ao ng b aw z
+2	[LONGCLOTH]	l ao ng k l ao th
+2	[LONGCLOTHS]	l ao ng k l ah t s
+2	[LONGE]	l aa n jh
+2	[LONGED]	l ao ng d
+2	[LONGEING]	l ao ng iy n ih ng
+2	[LONGER]	l ao ng g er
+2	[LONGERON]	l aa n zh ah r aa n
+2	[LONGERONS]	l aa ng g er ah n z
+2	[LONGERS]	l ao ng g er z
+2	[LONGES]	l ao ng z
+2	[LONGEST]	l ao ng g ah s t
+2	[LONGEVITIES]	l aa n jh ah v ih t s iy z
+2	[LONGEVITY]	l ao n jh eh v ah t iy
+2	[LONGEVOUS]	l aa n jh iy v ah s
+2	[LONGFORM]	l ao ng f ao r m
+2	[LONGHAIR]	l ao ng hh eh r
+2	[LONGHAIRED]	l ao ng hh eh r d
+2	[LONGHAIRS]	l ao ng hh eh r z
+2	[LONGHAND]	l ao ng hh ae n d
+2	[LONGHANDS]	l ao ng hh ae n d z
+2	[LONGHEAD]	l ao ng hh eh d
+2	[LONGHEADED]	l aa ng hh iy d eh d
+2	[LONGHEADEDNESS]	l ao ng hh iy d eh n ih s
+2	[LONGHEADS]	l ao ng hh iy d z
+2	[LONGHORN]	l ao ng hh ao r n
+2	[LONGHORNS]	l ao ng hh ao r n z
+2	[LONGHOUSE]	l ao ng hh aw s
+2	[LONGHOUSES]	l ao ng hh aw s ih z
+2	[LONGICORN]	l ao ng g ih k ao r n
+2	[LONGICORNS]	l ao ng g ih k ao r n z
+2	[LONGIES]	l ao ng iy z
+2	[LONGING]	l ao ng ih ng
+2	[LONGINGLY]	l ao ng ih ng l iy
+2	[LONGINGS]	l ao ng ih ng z
+2	[LONGISH]	l ao ng ih sh
+2	[LONGITUDE]	l aa n jh ah t uw d
+2	[LONGITUDES]	l aa n jh ah t uw d z
+2	[LONGITUDINAL]	l aa n jh ah t uw d ah n ah l
+2	[LONGITUDINALLY]	l aa ng g ih t y uw d ih n l iy
+2	[LONGJUMP]	l ao ng g ah m p
+2	[LONGJUMPED]	l ao ng g ah m d
+2	[LONGJUMPING]	l ao ng g ah m p ih ng
+2	[LONGJUMPS]	l ao ng g ah m p s
+2	[LONGLEAF]	l ao ng l iy f
+2	[LONGLEAVES]	l ao ng l iy v ih s
+2	[LONGLINE]	l ao ng l ay n
+2	[LONGLINER]	l ao ng l iy n er
+2	[LONGLINERS]	l ao ng l iy n er z
+2	[LONGLINES]	l ao ng l iy n z
+2	[LONGLINING]	l ao ng l iy n ih ng
+2	[LONGLININGS]	l ao ng l ay n ih ng z
+2	[LONGLY]	l ao ng l iy
+2	[LONGNECK]	l ao ng n eh k
+2	[LONGNECKS]	l ao ng n eh k s
+2	[LONGNESS]	l aa ng n ah s
+2	[LONGNESSES]	l ao ng n eh s ih z
+2	[LONGS]	l ao ng z
+2	[LONGSHIP]	l ao ng sh ih p
+2	[LONGSHIPS]	l ao ng sh ih p s
+2	[LONGSHORE]	l ao ng sh ao r
+2	[LONGSHOREMAN]	l aa ng sh ao r m ah n
+2	[LONGSHOREMEN]	l ao ng sh ao r m ih n
+2	[LONGSHORING]	l ao ng sh ao r n ih ng
+2	[LONGSHORINGS]	l ao ng sh ao r ih ng z
+2	[LONGSIGHTED]	l aa ng s ay t ih d
+2	[LONGSIGHTEDNESS]	l aa ng s ay t ih d n ih s
+2	[LONGSOME]	l aa ng s ah m
+2	[LONGSOMELY]	l ow ng z ah l m iy
+2	[LONGSOMENESS]	l ao ng s ah m ah n s ah z
+2	[LONGSOMENESSES]	l ao ng s ah n m iy s ah n z
+2	[LONGSPUR]	l ao ng s p er
+2	[LONGSPURS]	l ao ng s p er z
+2	[LONGTIME]	l ao ng t ay m
+2	[LONGUEUR]	l aa ng ah
+2	[LONGUEURS]	l ao ng g er z
+2	[LONGWAYS]	l ao ng w ey z
+2	[LONGWISE]	l ao ng w ay z
+2	[LONICERA]	l aa n ih s eh r ah
+2	[LONICERAS]	l aa n ih s eh r ah s
+2	[LOO]	l uw
+2	[LOOBIES]	l uw b iy z
+2	[LOOBY]	l uw b iy
+2	[LOOED]	l uw d
+2	[LOOEY]	l uw iy
+2	[LOOEYS]	l uw iy z
+2	[LOOF]	l uw f
+2	[LOOFA]	l uw f ah
+2	[LOOFAH]	l uw f ah
+2	[LOOFAHS]	l uw f ah z
+2	[LOOFAS]	l uw f ah z
+2	[LOOFS]	l uw f s
+2	[LOOGIE]	l uw g iy
+2	[LOOGIES]	l uw g iy z
+2	[LOOIE]	l uw iy
+2	[LOOIES]	l uw iy z
+2	[LOOING]	l uw ih ng
+2	[LOOK]	l uh k
+2	[LOOKALIKE]	l uh k ah l ay k
+2	[LOOKALIKES]	l uh k ah l ay k s
+2	[LOOKDOWN]	l uh k d aw n
+2	[LOOKDOWNS]	l uh k d aw n z
+2	[LOOKED]	l uh k t
+2	[LOOKER]	l uh k er
+2	[LOOKERS]	l uh k er z
+2	[LOOKIE]	l uh k iy
+2	[LOOKING]	l uh k ih ng
+2	[LOOKISM]	l uh k ih z m
+2	[LOOKISMS]	l uh k ih z ah m z
+2	[LOOKIST]	l uh k ih s t
+2	[LOOKISTS]	l uh k ih s t s
+2	[LOOKIT]	l uh k ih t
+2	[LOOKOUT]	l uh k aw t
+2	[LOOKOUTS]	l uh k aw t s
+2	[LOOKS]	l uh k s
+2	[LOOKSISM]	l uh k s ih z ah m
+2	[LOOKSISMS]	l uh k s ih z ah m z
+2	[LOOKUP]	l uh k ah p
+2	[LOOKUPS]	l uh k ah p s
+2	[LOOKY]	l uh k iy
+2	[LOOM]	l uw m
+2	[LOOMED]	l uw m d
+2	[LOOMING]	l uw m ih ng
+2	[LOOMS]	l uw m z
+2	[LOON]	l uw n
+2	[LOONEY]	l uw n iy
+2	[LOONEYS]	l uw n iy z
+2	[LOONIE]	l uw n iy
+2	[LOONIER]	l uw n ih ah r
+2	[LOONIES]	l uw n ih z
+2	[LOONIEST]	l uw n ih ih s t
+2	[LOONILY]	l uw n l iy
+2	[LOONINESS]	l uw n n iy z ih n z
+2	[LOONINESSES]	l uw n ih n s ah n z
+2	[LOONS]	l uw n z
+2	[LOONY]	l uw n iy
+2	[LOOP]	l uw p
+2	[LOOPED]	l uw p t
+2	[LOOPER]	l uw p er
+2	[LOOPERS]	l uw p er z
+2	[LOOPHOLE]	l uw p hh ow l
+2	[LOOPHOLED]	l uw p hh ow l d
+2	[LOOPHOLES]	l uw p hh ow l z
+2	[LOOPHOLING]	l uw p hh ow l ih ng
+2	[LOOPIER]	l uw p iy er
+2	[LOOPIEST]	l uw p iy ah s t
+2	[LOOPILY]	l uw p ih l iy
+2	[LOOPINESS]	l uw p ah n ah s
+2	[LOOPINESSES]	l uw p ah n s iy n z
+2	[LOOPING]	l uw p ih ng
+2	[LOOPS]	l uw p s
+2	[LOOPY]	l uw p iy
+2	[LOOS]	l uw z
+2	[LOOSE]	l uw s
+2	[LOOSED]	l uw s t
+2	[LOOSELY]	l uw s l iy
+2	[LOOSEN]	l uw s ah n
+2	[LOOSENED]	l uw s ah n d
+2	[LOOSENER]	l uw s n ah
+2	[LOOSENERS]	l uw s ah n er z
+2	[LOOSENESS]	l uw s n ah s
+2	[LOOSENESSES]	l uw s ah n s iy z
+2	[LOOSENING]	l uw s ah n ih ng
+2	[LOOSENS]	l uw s ah n z
+2	[LOOSER]	l uw s er
+2	[LOOSES]	l uw s ih z
+2	[LOOSEST]	l uw s ih s t
+2	[LOOSESTRIFE]	l uw s s t r ay f
+2	[LOOSESTRIFES]	l uw s s t r ay f s
+2	[LOOSING]	l uw s ih ng
+2	[LOOT]	l uw t
+2	[LOOTED]	l uw t ah d
+2	[LOOTER]	l uw t er
+2	[LOOTERS]	l uw t er z
+2	[LOOTING]	l uw t ih ng
+2	[LOOTINGS]	l uw t ih ng z
+2	[LOOTS]	l uw t s
+2	[LOP]	l aa p
+2	[LOPE]	l ow p
+2	[LOPED]	l ow p t
+2	[LOPER]	l ow p er
+2	[LOPERS]	l ow p er z
+2	[LOPES]	l ow p s
+2	[LOPHOPHORATE]	l aa f ah p ao r t iy
+2	[LOPHOPHORATES]	l aa p hh ah f ao r t s
+2	[LOPHOPHORE]	l aa f ah p ao r
+2	[LOPHOPHORES]	l aa f ah p ao r z
+2	[LOPINAVIR]	l ow p ih n ah v ih r
+2	[LOPINAVIRS]	l ah p ih n er ih s
+2	[LOPING]	l ow p ih ng
+2	[LOPINGLY]	l ow p ih ng l iy
+2	[LOPPED]	l aa p t
+2	[LOPPER]	l aa p er
+2	[LOPPERED]	l aa p er d
+2	[LOPPERING]	l aa p er ih ng
+2	[LOPPERS]	l aa p er z
+2	[LOPPET]	l ow p eh t
+2	[LOPPETS]	l aa p ah t s
+2	[LOPPIER]	l aa p iy er
+2	[LOPPIEST]	l aa p iy ah s t
+2	[LOPPING]	l aa p ih ng
+2	[LOPPY]	l aa p iy
+2	[LOPS]	l aa p s
+2	[LOPSIDED]	l aa p s ay d ih d
+2	[LOPSIDEDLY]	l ah p s ih d ah d l iy
+2	[LOPSIDEDNESS]	l aa p s ih d ey n z ih z
+2	[LOPSIDEDNESSES]	l ah p s ih d z ah n z
+2	[LOPSTICK]	l aa p s t ih k
+2	[LOPSTICKS]	l aa p s t ih k s
+2	[LOQUACIOUS]	l ow k w ey sh ah s
+2	[LOQUACIOUSLY]	l ah k w ey sh ah s l ih
+2	[LOQUACIOUSNESS]	l ah k w ey sh ah s n ah s
+2	[LOQUACITIES]	l aa k ah w ih sh ah t s
+2	[LOQUACITY]	l ow k w ae s ih t iy
+2	[LOQUAT]	l ow k w aa t
+2	[LOQUATS]	l ow k w ao t s
+2	[LOQUITUR]	l aa k w ih t er
+2	[LOR]	l ao r
+2	[LORAL]	l ao r ah l
+2	[LORAN]	l ao r ae n
+2	[LORANS]	l ao r ah n z
+2	[LORAZEPAM]	l ao r ey z ih p ae m
+2	[LORAZEPAMS]	l ao r ey s m ah p s
+2	[LORD]	l ao r d
+2	[LORDED]	l ao d ih d
+2	[LORDING]	l ao d ih ng
+2	[LORDINGS]	l ao r d ih ng z
+2	[LORDLESS]	l ao d l ah s
+2	[LORDLIER]	l ao d l ih ah r
+2	[LORDLIEST]	l ao d l ih ih s t
+2	[LORDLIKE]	l ao r d l ay k
+2	[LORDLINESS]	l ao d l ih n ah s
+2	[LORDLINESSES]	l ao r d l ih n s ah n z
+2	[LORDLING]	l ao d l ih ng
+2	[LORDLINGS]	l ao r d l ih ng z
+2	[LORDLY]	l ao r d l iy
+2	[LORDOMA]	l ao r d ow m ah
+2	[LORDOMAS]	l ao r d ow m ah z
+2	[LORDOSES]	l ao r d ow s ih z
+2	[LORDOSIS]	l ao r d ow s ah s
+2	[LORDOTIC]	l ao r d ao t ih k
+2	[LORDS]	l ao r d z
+2	[LORDSHIP]	l ao r d sh ih p
+2	[LORDSHIPS]	l ao d sh ih p s
+2	[LORE]	l ao r
+2	[LOREAL]	l ao r ey l
+2	[LORES]	l ao r eh s
+2	[LORGNETTE]	l ao r n y eh t
+2	[LORGNETTES]	l ao r n y eh t s
+2	[LORGNON]	l ao r ng g ah n
+2	[LORGNONS]	l ao r n y ah n z
+2	[LORICA]	l ao r iy k ah
+2	[LORICAE]	l ao r ih k ah
+2	[LORICAS]	l ao r ih k ah z
+2	[LORICATE]	l aa r ih k ey t
+2	[LORICATED]	l ao r ih k ey t ih d
+2	[LORICATES]	l ao r ih k ey t s
+2	[LORIES]	l ao r iy z
+2	[LORIKEET]	l aa r ih k iy t
+2	[LORIKEETS]	l ao r ih k ey t s
+2	[LORIMER]	l ao r ih m er
+2	[LORIMERS]	l ao r ah m er z
+2	[LORINER]	l ao r ah n er
+2	[LORINERS]	l ao r iy n er z
+2	[LORIS]	l ao r ih s
+2	[LORISES]	l ao r ih s ih z
+2	[LORN]	l ao n
+2	[LORNER]	l ao r n er
+2	[LORNEST]	l ao r n ah s t
+2	[LORNNESS]	l ao r n ah s
+2	[LORNNESSES]	l ao r n eh s ih z
+2	[LORRIES]	l ao r iy z
+2	[LORRY]	l ao r iy
+2	[LORY]	l ao r iy
+2	[LOSABLE]	l ow s ah b ah l
+2	[LOSABLENESS]	l ow s ah b l ah n s ah z
+2	[LOSABLENESSES]	l ow s ey b l ah n s ah z
+2	[LOSARTAN]	l ow s aa r t ae n
+2	[LOSARTANS]	l aa s er t ah n z
+2	[LOSE]	l uw z
+2	[LOSEL]	l ow z ah l
+2	[LOSELS]	l ow s ah l z
+2	[LOSER]	l uw z er
+2	[LOSERS]	l uw z er z
+2	[LOSES]	l uw z ah z
+2	[LOSING]	l uw z ih ng
+2	[LOSINGEST]	l ow s ih n jh ah s t
+2	[LOSINGLY]	l ao s ih ng l iy
+2	[LOSINGS]	l ow z ih ng z
+2	[LOSS]	l ao s
+2	[LOSSES]	l ao s ah z
+2	[LOSSLESS]	l aa s l ah s
+2	[LOSSY]	l aa s iy
+2	[LOST]	l ao s t
+2	[LOSTNESS]	l aa s n t ah s
+2	[LOSTNESSES]	l ao s t n ah s ah z
+2	[LOT]	l aa t
+2	[LOTA]	l ow t ah
+2	[LOTAH]	l ow t ah
+2	[LOTAHS]	l ow t ah sh
+2	[LOTAS]	l ow t ah z
+2	[LOTH]	l aa th
+2	[LOTHARIO]	l ow th eh ah r iy ow
+2	[LOTHARIOS]	l ow th aa r iy ow s
+2	[LOTHSOME]	l ow t s hh ah m
+2	[LOTI]	l ow t ay
+2	[LOTIC]	l ow t ih k
+2	[LOTION]	l ow sh ah n
+2	[LOTIONS]	l ow sh ah n z
+2	[LOTO]	l ow t ow
+2	[LOTOS]	l ow t ow z
+2	[LOTOSES]	l ow t ah s ah z
+2	[LOTS]	l aa t s
+2	[LOTSA]	l ow t s ah
+2	[LOTTA]	l aa t ah
+2	[LOTTE]	l aa t
+2	[LOTTED]	l aa t ih d
+2	[LOTTER]	l aa t er
+2	[LOTTERIES]	l aa t er iy z
+2	[LOTTERS]	l aa t er z
+2	[LOTTERY]	l aa t er iy
+2	[LOTTES]	l aa t s
+2	[LOTTING]	l aa t ih ng
+2	[LOTTO]	l aa t ow
+2	[LOTTOS]	l ow t ow z
+2	[LOTUS]	l ow t ah s
+2	[LOTUSES]	l ow t ah s ih z
+2	[LOTUSLAND]	l aw t ah s l ah n d
+2	[LOTUSLANDS]	l ow t ah l s ah n d z
+2	[LOUCHE]	l uw sh
+2	[LOUD]	l aw d
+2	[LOUDEN]	l aw d ah n
+2	[LOUDENED]	l aw d ah n d
+2	[LOUDENING]	l aw d ah n ih ng
+2	[LOUDENS]	l aw d ah n z
+2	[LOUDER]	l aw d er
+2	[LOUDEST]	l aw d ah s t
+2	[LOUDHAILER]	l aw d hh ey l er
+2	[LOUDHAILERS]	l aw d hh ay l er z
+2	[LOUDISH]	l aw d ih sh
+2	[LOUDLIER]	l aw d l iy er
+2	[LOUDLIEST]	l aw d l ay ah s t
+2	[LOUDLY]	l aw d l iy
+2	[LOUDMOUTH]	l aw d m aw th
+2	[LOUDMOUTHED]	l aw d m ah th d ah m
+2	[LOUDMOUTHS]	l aw d m ah th s
+2	[LOUDNESS]	l aw d n ah s
+2	[LOUDNESSES]	l aw d n ah s ih z
+2	[LOUDSPEAKER]	l aw d s p iy k er
+2	[LOUDSPEAKERS]	l aw d s p iy k er z
+2	[LOUGH]	l aw
+2	[LOUGHS]	l ao k s
+2	[LOUIE]	l uw iy
+2	[LOUIES]	l uw iy z
+2	[LOUIS]	l uw ih s
+2	[LOUMA]	l uw m ah
+2	[LOUMAS]	l uw m ah s
+2	[LOUNGE]	l aw n jh
+2	[LOUNGECORE]	l aw n g ih k ao r
+2	[LOUNGECORES]	l aw n jh eh k er z
+2	[LOUNGED]	l aw n jh d
+2	[LOUNGER]	l aw n jh ah r
+2	[LOUNGERS]	l aw n jh ah z
+2	[LOUNGES]	l aw n jh ih z
+2	[LOUNGEWEAR]	l aw n g w ey
+2	[LOUNGEWEARS]	l aw n g w eh r z
+2	[LOUNGEY]	l aw n jh iy
+2	[LOUNGIER]	l aw n jh iy er
+2	[LOUNGIEST]	l aw n jh iy ah s t
+2	[LOUNGING]	l aw n jh ih ng
+2	[LOUNGY]	l aw n jh iy
+2	[LOUP]	l uw p
+2	[LOUPE]	l uw p
+2	[LOUPED]	l uw p t
+2	[LOUPEN]	l uw p ah n
+2	[LOUPES]	l uw p s
+2	[LOUPING]	l uw p ih ng
+2	[LOUPS]	l uw p s
+2	[LOUR]	l aw r
+2	[LOURED]	l aw ah d
+2	[LOURING]	l aw ah r ih ng
+2	[LOURS]	l aw ah z
+2	[LOURY]	l uw r iy
+2	[LOUSE]	l aw s
+2	[LOUSED]	l aw z d
+2	[LOUSES]	l aw s ah z
+2	[LOUSEWORT]	l aw s w er t
+2	[LOUSEWORTS]	l aw s w er t s
+2	[LOUSIER]	l aw z ih ah r
+2	[LOUSIEST]	l aw z ih ih s t
+2	[LOUSILY]	l aw z ih l iy
+2	[LOUSINESS]	l aw z iy n ah s
+2	[LOUSINESSES]	l aw s ah n ah s
+2	[LOUSING]	l uw s ih ng
+2	[LOUSY]	l aw z iy
+2	[LOUT]	l aw t
+2	[LOUTED]	l aw t ih d
+2	[LOUTING]	l aw t ih ng
+2	[LOUTISH]	l aw t ih sh
+2	[LOUTISHLY]	l aw t ih sh l iy
+2	[LOUTISHNESS]	l aw t ih sh n ah s
+2	[LOUTISHNESSES]	l aw t ih sh n ah s
+2	[LOUTS]	l aw t s
+2	[LOUVER]	l uw v ah
+2	[LOUVERED]	l uw v ah d
+2	[LOUVERS]	l uw v er z
+2	[LOUVRE]	l uw v r ah
+2	[LOUVRED]	l uw v r d
+2	[LOUVRES]	l uw v er z
+2	[LOVABILITIES]	l ow v ah b ah l ay t ih s
+2	[LOVABILITY]	l ow v ah b ih l ah t iy
+2	[LOVABLE]	l ah v ah b ah l
+2	[LOVABLENESS]	l ow v ah l b iy n z
+2	[LOVABLENESSES]	l ah v ah l b iy n s ah z
+2	[LOVABLY]	l ah v ah l iy
+2	[LOVAGE]	l ah v ah jh
+2	[LOVAGES]	l aa v ah jh ah z
+2	[LOVASTATIN]	l ow v ae s t ah t ih n
+2	[LOVASTATINS]	l ow v ah s t ey t ih n z
+2	[LOVAT]	l ah v ae t
+2	[LOVATS]	l ow v ae t s
+2	[LOVE]	l ah v
+2	[LOVEABLE]	l ah v ah b ah l
+2	[LOVEABLY]	l ah v ah b l iy
+2	[LOVEBIRD]	l ay v b er d
+2	[LOVEBIRDS]	l ay v b er d z
+2	[LOVEBUG]	l ah v b ah g
+2	[LOVEBUGS]	l ah v b ah g z
+2	[LOVED]	l ah v d
+2	[LOVEFEST]	l ah v f eh s t
+2	[LOVEFESTS]	l ah v f eh s t s
+2	[LOVELESS]	l ah v l ah s
+2	[LOVELESSLY]	l ah v l eh s l iy
+2	[LOVELESSNESS]	l ah v l eh s n ih s
+2	[LOVELESSNESSES]	l ah v l eh s ah n z
+2	[LOVELIER]	l ah v l iy ah
+2	[LOVELIES]	l ah v l iy z
+2	[LOVELIEST]	l ah v l ih ih s t
+2	[LOVELILY]	l ah v l ih l iy
+2	[LOVELINESS]	l ah v l iy n ah s
+2	[LOVELINESSES]	l ah v l iy n ah s ah z
+2	[LOVELOCK]	l ah v l aa k
+2	[LOVELOCKS]	l ah v l ah k s
+2	[LOVELORN]	l ah v l ao r n
+2	[LOVELORNNESS]	l ah v l er n ah s
+2	[LOVELORNNESSES]	l ah v l ah n r eh s ah n z
+2	[LOVELY]	l ah v l iy
+2	[LOVEMAKER]	l ah v m ey k er
+2	[LOVEMAKERS]	l ah v m ey k er z
+2	[LOVEMAKING]	l ah v m ey k ih ng
+2	[LOVEMAKINGS]	l ah v m ey k ih ng z
+2	[LOVER]	l ah v er
+2	[LOVERLY]	l ah v er l iy
+2	[LOVERS]	l ah v er z
+2	[LOVES]	l ah v z
+2	[LOVESEAT]	l ah v s iy t
+2	[LOVESEATS]	l ah v iy z ey t s
+2	[LOVESICK]	l ay v s ih k n ah s
+2	[LOVESICKNESS]	l ay v s ih k n ah s
+2	[LOVESICKNESSES]	l ay v s ih k n ah s ih z
+2	[LOVESOME]	l ah v s ah m
+2	[LOVESTRUCK]	l ah v s t r ah k
+2	[LOVEVINE]	l ah v ah v ay n
+2	[LOVEVINES]	l ah v ah v ih n z
+2	[LOVEY]	l ah v iy
+2	[LOVEYS]	l ah v iy z
+2	[LOVIER]	l ah v iy er
+2	[LOVIEST]	l ow v iy ah s t
+2	[LOVING]	l ah v ih ng
+2	[LOVINGLY]	l ah v ih ng l iy
+2	[LOVINGNESS]	l ah v ih ng g ah n z
+2	[LOVINGNESSES]	l ah v ih ng g n ah s
+2	[LOVINGS]	l ah v ih ng z
+2	[LOW]	l ow
+2	[LOWBALL]	l aw b ah l
+2	[LOWBALLED]	l aw b aa l d
+2	[LOWBALLING]	l aw b ah l ih ng
+2	[LOWBALLINGS]	l aw b ah l ih ng z
+2	[LOWBALLS]	l aw b ah l z
+2	[LOWBORN]	l ow b ao r n
+2	[LOWBOY]	l ow b oy
+2	[LOWBOYS]	l ow b oy z
+2	[LOWBRED]	l ow b r eh d
+2	[LOWBROW]	l ow b r aw
+2	[LOWBROWED]	l ow b r aw d
+2	[LOWBROWS]	l ow b r aw z
+2	[LOWBUSH]	l ow b ah sh
+2	[LOWBUSHES]	l ow b ah sh ih z
+2	[LOWDOWN]	l ow d aw n
+2	[LOWDOWNS]	l ow d aw n z
+2	[LOWE]	l ow
+2	[LOWED]	l ow d
+2	[LOWER]	l ow er
+2	[LOWERCASE]	l ow er k ey s
+2	[LOWERCASED]	l ow er k ey s t
+2	[LOWERCASES]	l ow er k ey s ih z
+2	[LOWERCASING]	l ow er k ah s ih ng
+2	[LOWERED]	l ow er d
+2	[LOWERING]	l ow er ih ng
+2	[LOWERMOST]	l ow ah m ow s t
+2	[LOWERS]	l ow er z
+2	[LOWERY]	l aw er iy
+2	[LOWES]	l ow z
+2	[LOWEST]	l ow ah s t
+2	[LOWING]	l ow ih ng
+2	[LOWINGS]	l ow ih ng z
+2	[LOWISH]	l ow ih sh
+2	[LOWLAND]	l ow l ae n d
+2	[LOWLANDER]	l ow l ah n d ah r
+2	[LOWLANDERS]	l ow l ah n d ah z
+2	[LOWLANDS]	l ow l ae n d z
+2	[LOWLIER]	l ow l ih ah r
+2	[LOWLIEST]	l ow l ih ih s t
+2	[LOWLIFE]	l ow l ay f
+2	[LOWLIFER]	l ow l ay f er
+2	[LOWLIFERS]	l ow l ay f er z
+2	[LOWLIFES]	l ow l ay f s
+2	[LOWLIGHT]	l ow l ay t
+2	[LOWLIGHTS]	l ow l ay t s
+2	[LOWLIHEAD]	l aw l iy hh eh d
+2	[LOWLIHEADS]	l aw l iy hh eh d z
+2	[LOWLILY]	l ow l ay l
+2	[LOWLINESS]	l ow l ih n ah s
+2	[LOWLINESSES]	l aw l ih n ah s ih z
+2	[LOWLIVES]	l ow l ay v z
+2	[LOWLY]	l ow l iy
+2	[LOWN]	l aw n
+2	[LOWNESS]	l ow n eh s
+2	[LOWNESSES]	l aw n ih s ih z
+2	[LOWPASS]	l ow p ae s
+2	[LOWRIDER]	l aw r ay d er
+2	[LOWRIDERS]	l aw r ay d er z
+2	[LOWS]	l ow z
+2	[LOWSE]	l ow z
+2	[LOX]	l aa k s
+2	[LOXED]	l aa k s t
+2	[LOXES]	l aa k s ah z
+2	[LOXING]	l aa k s ih ng
+2	[LOXODROME]	l aa k s ah d r ow m
+2	[LOXODROMES]	l aa k s ah d ao r m ow z
+2	[LOYAL]	l oy ah l
+2	[LOYALER]	l oy ah l er
+2	[LOYALEST]	l oy ah l ah s t
+2	[LOYALISM]	l oy ah l ih z ah m
+2	[LOYALISMS]	l oy ah l ih z ah m z
+2	[LOYALIST]	l oy ah l ih s t
+2	[LOYALISTS]	l oy ah l ih s t s
+2	[LOYALLY]	l oy ah l iy
+2	[LOYALTIES]	l oy ah l t iy z
+2	[LOYALTY]	l oy ah l t iy
+2	[LOZENGE]	l ao z ah n jh
+2	[LOZENGES]	l ao z ah n jh ah z
+2	[LUAU]	l uw aw
+2	[LUAUS]	l uw ah s
+2	[LUBBER]	l ah b er
+2	[LUBBERLINESS]	l ah b l er iy n s
+2	[LUBBERLINESSES]	l ah b l er ah n s ah z
+2	[LUBBERLY]	l ah b ah l ih
+2	[LUBBERS]	l ah b er z
+2	[LUBE]	l uw b
+2	[LUBED]	l uw b d
+2	[LUBES]	l uw b z
+2	[LUBING]	l uw b ih ng
+2	[LUBRIC]	l uw b r ih k
+2	[LUBRICAL]	l uw b r ah k ah l
+2	[LUBRICANT]	l uw b r ah k ah n t
+2	[LUBRICANTS]	l uw b r ah k ah n t s
+2	[LUBRICATE]	l uw b r ih k ey t
+2	[LUBRICATED]	l uw b r ah k ey t ih d
+2	[LUBRICATES]	l uw b r ih k ey t s
+2	[LUBRICATING]	l uw b r ah k ey t ih ng
+2	[LUBRICATION]	l uw b r ih k ey sh ah n
+2	[LUBRICATIONS]	l uw b r ih k ey sh n z
+2	[LUBRICATIVE]	l uw b r ah k ey t ih v
+2	[LUBRICATOR]	l uw b r ah k ey t er
+2	[LUBRICATORS]	l uw b r ah k ey t er z
+2	[LUBRICIOUS]	l uw b r ih sh ah s
+2	[LUBRICIOUSLY]	l ah b r iy sh ah s l iy
+2	[LUBRICITIES]	l ah b r ih s ah t iy z
+2	[LUBRICITY]	l uw b r ih s ih t iy
+2	[LUBRICOUS]	l uw b r ih k ah s
+2	[LUCARNE]	l uw k aa r n
+2	[LUCARNES]	l uw k aa r n z
+2	[LUCE]	l uw s
+2	[LUCENCE]	l uw s ah n s
+2	[LUCENCES]	l uw s ah n s ih z
+2	[LUCENCIES]	l uw s ah n s iy z
+2	[LUCENCY]	l uw s ah n s iy
+2	[LUCENT]	l uw s ih n t
+2	[LUCENTLY]	l uw s ah n t l iy
+2	[LUCERN]	l uw s er n
+2	[LUCERNE]	l uw s er n
+2	[LUCERNES]	l uw s er n z
+2	[LUCERNS]	l uw s er n z
+2	[LUCES]	l uw s ah z
+2	[LUCID]	l uw s ah d
+2	[LUCIDER]	l uw s ah d er
+2	[LUCIDEST]	l uw s ih d ah s t
+2	[LUCIDITIES]	l uw s ih d ah t iy z
+2	[LUCIDITY]	l uw s ih d ih t iy
+2	[LUCIDLY]	l uw s ih d l iy
+2	[LUCIDNESS]	l uw s ih d n ah s
+2	[LUCIDNESSES]	l uw s ih n d ah s ah z
+2	[LUCIFER]	l uw s ah f er
+2	[LUCIFERASE]	l uw s ay f eh r ah s
+2	[LUCIFERASES]	l uw s ay f ah s er z
+2	[LUCIFERIN]	l uw s ih f ih r n er
+2	[LUCIFERINS]	l uw s ih f ih r ah n z
+2	[LUCIFEROUS]	l uw s ih f er ah s
+2	[LUCIFERS]	l uw s ih f ah z
+2	[LUCITE]	l uw s ay t
+2	[LUCITES]	l uw s ih t s
+2	[LUCK]	l ah k
+2	[LUCKED]	l ah k t
+2	[LUCKIE]	l ah k iy
+2	[LUCKIER]	l ah k iy er
+2	[LUCKIES]	l ah k iy z
+2	[LUCKIEST]	l ah k iy ah s t
+2	[LUCKILY]	l ah k ah l iy
+2	[LUCKINESS]	l ah k iy n ah s
+2	[LUCKINESSES]	l ah k ih n s ah s
+2	[LUCKING]	l ah k ih ng
+2	[LUCKLESS]	l ah k l ah s
+2	[LUCKLESSLY]	l ah k l ah s l iy
+2	[LUCKLESSNESS]	l ah k l ah s n ah s
+2	[LUCKLESSNESSES]	l ah k l ah s n ah s
+2	[LUCKS]	l ah k s
+2	[LUCKY]	l ah k iy
+2	[LUCRATIVE]	l uw k r ah t ih v
+2	[LUCRATIVELY]	k l uw k r ah t ih v l iy
+2	[LUCRATIVENESS]	l uw k r ah t ih v n ah s
+2	[LUCRATIVENESSES]	l uw k r ey t s v ih n ih s t s
+2	[LUCRE]	l uw k ah
+2	[LUCRES]	l uw k er z
+2	[LUCUBRATE]	l uw k y ah b r ey t
+2	[LUCUBRATED]	l uw k ah r b ey t ah d
+2	[LUCUBRATES]	l uw k ah r ah t s
+2	[LUCUBRATING]	l uw k ah r b ey t ih ng
+2	[LUCUBRATION]	l uw k er ey sh ah b
+2	[LUCUBRATIONS]	l uw k er ey sh ah n z
+2	[LUCULENT]	l uw k y ah l ah n t
+2	[LUCULENTLY]	l uw k y ah n t l iy t
+2	[LUD]	l ah d
+2	[LUDE]	l uw d
+2	[LUDES]	l uw d z
+2	[LUDIC]	l uw d ih k
+2	[LUDICALLY]	l uw d ah k ah l iy
+2	[LUDICROUS]	l uw d ah k r ah s
+2	[LUDICROUSLY]	l uw d ah k r ah s l iy
+2	[LUDICROUSNESS]	l uw d ah k r ah s n ah s
+2	[LUDICROUSNESSES]	l ah d ih k s ah r ah s n ah s
+2	[LUDO]	l uw d ow
+2	[LUDOS]	l uw d ow z
+2	[LUDS]	l ah d z
+2	[LUES]	l uw iy z
+2	[LUESES]	l uw s ah z
+2	[LUETIC]	l uw eh t ih k
+2	[LUETICS]	l uw t ih k s
+2	[LUFF]	l ah f
+2	[LUFFA]	l ah f ah
+2	[LUFFAS]	l ah f ah s
+2	[LUFFED]	l ah f t
+2	[LUFFING]	l ah f ih ng
+2	[LUFFS]	l ah f s
+2	[LUFTMENSCH]	l ah m f t n ah sh
+2	[LUFTMENSCHEN]	l ah f m eh n sh ah n
+2	[LUG]	l ah g
+2	[LUGE]	l uw jh
+2	[LUGED]	l uw zh d
+2	[LUGEING]	l ah g ih ng
+2	[LUGER]	l uw g er
+2	[LUGERS]	l uw g er z
+2	[LUGES]	l uw zh ah z
+2	[LUGGAGE]	l ah g ah jh
+2	[LUGGAGES]	l ah g ah jh ih z
+2	[LUGGED]	l ah g d
+2	[LUGGER]	l ah g ah r
+2	[LUGGERS]	l ah g ah z
+2	[LUGGIE]	l ah g iy
+2	[LUGGIES]	l ah g iy z
+2	[LUGGING]	l ah g ih ng
+2	[LUGING]	l uw zh ih ng
+2	[LUGS]	l ah g z
+2	[LUGSAIL]	l ah g s ey l
+2	[LUGSAILS]	l ah g s ey l z
+2	[LUGUBRIOUS]	l uw g y uw b r iy ah s
+2	[LUGUBRIOUSLY]	l ah g uw b r ih ah s l ih
+2	[LUGUBRIOUSNESS]	l ah g uw b r ih ah s n ah s
+2	[LUGWORM]	l ah g w er m
+2	[LUGWORMS]	l ah g w er m z
+2	[LUKEWARM]	l uw k w ao r m
+2	[LUKEWARMLY]	l uw k w ao m l ih
+2	[LUKEWARMNESS]	l uw k w ao m n ah s
+2	[LUKEWARMNESSES]	l uw k w er n ah m s w ih z
+2	[LULL]	l ah l
+2	[LULLABIED]	l ah l ah b iy d
+2	[LULLABIES]	l ah l ah b ay z
+2	[LULLABY]	l ah l ah b ay
+2	[LULLABYING]	l ah l ah b ay ih ng
+2	[LULLED]	l ah l d
+2	[LULLER]	l ah l er
+2	[LULLERS]	l ah l er z
+2	[LULLING]	l ah l ih ng
+2	[LULLINGLY]	l ah l ih ng l iy
+2	[LULLS]	l ah l z
+2	[LULU]	l uw l uw
+2	[LULUS]	l uw l ah s
+2	[LUM]	l ah m
+2	[LUMA]	l uw m ah
+2	[LUMAS]	l uw m ah z
+2	[LUMBAGO]	l ah m b ey g ow
+2	[LUMBAGOS]	l ah m b aa g ow s
+2	[LUMBAR]	l ah m b aa r
+2	[LUMBARS]	l ah m b aa r z
+2	[LUMBER]	l ah m b er
+2	[LUMBERED]	l ah m b ah d
+2	[LUMBERER]	l ah m b er er
+2	[LUMBERERS]	l ah m b er er z
+2	[LUMBERING]	l ah m b er ih ng
+2	[LUMBERINGLY]	l ah m b er ih ng l iy
+2	[LUMBERINGS]	l ah m b er ih ng z
+2	[LUMBERJACK]	l ah m b er jh ae k
+2	[LUMBERJACKET]	l ah m b er g ey k t ih k
+2	[LUMBERJACKETS]	l ah m b er g ey k t s
+2	[LUMBERJACKS]	l ah m b ah jh ae k s
+2	[LUMBERLY]	l ah m b er l iy
+2	[LUMBERMAN]	l ah m b er m ah n
+2	[LUMBERMEN]	l ah m b ah m eh n
+2	[LUMBERS]	l ay m b ah z
+2	[LUMBERYARD]	l ah m b er y aa r d
+2	[LUMBERYARDS]	l ah m b er y aa r d z
+2	[LUMBOSACRAL]	l ah m b ow s ah b r ah l
+2	[LUMBRICAL]	l ah m b r ih k ah l
+2	[LUMBRICALS]	l ah m b r ih k ah l z
+2	[LUMEN]	l uw m ah n
+2	[LUMENAL]	l uw m ah n ah l
+2	[LUMENS]	l uw m ah n z
+2	[LUMINA]	l uw m ih n ah
+2	[LUMINAIRE]	l uw m ah n eh r
+2	[LUMINAIRES]	l uw m ah n eh r z
+2	[LUMINAL]	l uw m ah n ah l
+2	[LUMINANCE]	l uw m ah n ah n s
+2	[LUMINANCES]	l uw m ah n ah n s ih z
+2	[LUMINARIA]	l uw m iy n eh r iy ah
+2	[LUMINARIAS]	l uw m iy n ih r iy ah z
+2	[LUMINARIES]	l uw m ah n eh r iy z
+2	[LUMINARY]	l uw m ah n eh r iy
+2	[LUMINESCE]	l uw m ih n eh s
+2	[LUMINESCED]	l uw m ah n eh s t ih d
+2	[LUMINESCENCE]	l uw m ah n eh s ah n s
+2	[LUMINESCENCES]	l uw m ih n eh s n s eh s
+2	[LUMINESCENT]	l uw m ah n eh s ah n t
+2	[LUMINESCES]	l uw m ah n iy s ah s
+2	[LUMINESCING]	l uw m ah n s ay z ih ng
+2	[LUMINIFEROUS]	l uw m ah n ih f er ah s
+2	[LUMINISM]	l uw m ah n ih z ah m
+2	[LUMINISMS]	l uw m ah n ih z ah m z
+2	[LUMINIST]	l uw m ah n ah s t
+2	[LUMINISTS]	l uw m ah n ah s t s
+2	[LUMINOSITIES]	l uw m ah n ah z ow t iy z
+2	[LUMINOSITY]	l uw m ih n ao s ih t ih
+2	[LUMINOUS]	l uw m ah n ah s
+2	[LUMINOUSLY]	l uw m ah n ah s l iy
+2	[LUMINOUSNESS]	l uw m ah n ah s n ih s
+2	[LUMINOUSNESSES]	l uw m ah n aa n s ah s
+2	[LUMMOX]	l ah m ah k s
+2	[LUMMOXES]	l ah m aa k s ih z
+2	[LUMP]	l ah m p
+2	[LUMPECTOMIES]	l ah m p eh k t ah m iy z
+2	[LUMPECTOMY]	l ah m p eh k t ah m iy
+2	[LUMPED]	l ah m p t
+2	[LUMPEN]	l ah m p ah n
+2	[LUMPENS]	l ah m p ah n z
+2	[LUMPER]	l ah m p er
+2	[LUMPERS]	l ah m p er z
+2	[LUMPFISH]	l ay m p f ih sh
+2	[LUMPFISHES]	l ah m p f ay z ih ng z
+2	[LUMPIA]	l uw m p iy ah
+2	[LUMPIAS]	l ah m p iy ah s
+2	[LUMPIER]	l ah m p ih ah r
+2	[LUMPIEST]	l ah m p ih ih s t
+2	[LUMPILY]	l ah m p ih l iy
+2	[LUMPINESS]	l ah m p iy n ah s
+2	[LUMPINESSES]	l ah m p ah n ah s n ah s
+2	[LUMPING]	l ah m p ih ng
+2	[LUMPINGLY]	l ah m p ih ng l iy
+2	[LUMPISH]	l ah m p ih sh
+2	[LUMPISHLY]	l ah m p ah sh l iy
+2	[LUMPISHNESS]	l ah m p ah n s ah z
+2	[LUMPISHNESSES]	l ah m p ah s n ah s
+2	[LUMPS]	l ah m p s
+2	[LUMPSUCKER]	l ah m p s k ao r p
+2	[LUMPSUCKERS]	l ah m p s k ao r p s
+2	[LUMPY]	l ah m p iy
+2	[LUMS]	l ah m z
+2	[LUN]	l ah n
+2	[LUNA]	l uw n ah
+2	[LUNACIES]	l uw n ah s ih z
+2	[LUNACY]	l uw n ah s iy
+2	[LUNAR]	l uw n er
+2	[LUNARIAN]	l uw n eh ah r iy ah n
+2	[LUNARIANS]	l uw n aa r iy ah n z
+2	[LUNARS]	l uw n er z
+2	[LUNAS]	l uw n ah z
+2	[LUNATE]	l uw n ey t
+2	[LUNATED]	l uw n ah t ih d
+2	[LUNATELY]	l uw n ah t l iy
+2	[LUNATES]	l uw n ah t s
+2	[LUNATIC]	l uw n ah t ih k
+2	[LUNATICS]	l uw n ah t ih k s
+2	[LUNATION]	l uw n ey sh ah n
+2	[LUNATIONS]	l uw n ey sh ah n z
+2	[LUNCH]	l ah n ch
+2	[LUNCHBOX]	l ah n ch b aa k s
+2	[LUNCHBOXES]	l ah ng k b ae k s
+2	[LUNCHED]	l ah n ch t
+2	[LUNCHEON]	l ah n ch ah n
+2	[LUNCHEONETTE]	l ah n ch ih n eh t
+2	[LUNCHEONETTES]	l ah n ch ih n eh t s
+2	[LUNCHEONS]	l ah n ch ah n z
+2	[LUNCHER]	l ah n ch er
+2	[LUNCHERS]	l ah n ch er z
+2	[LUNCHES]	l ah n ch ih z
+2	[LUNCHING]	l ah n ch ih ng
+2	[LUNCHMEAT]	l ah n ch m iy t
+2	[LUNCHMEATS]	l ah n ch m iy t s
+2	[LUNCHROOM]	l ah n ch r uw m
+2	[LUNCHROOMS]	l ah n ch r uw m z
+2	[LUNCHTIME]	l ah n ch t ay m
+2	[LUNCHTIMES]	l ah n ch t ay m z
+2	[LUNE]	l uw n
+2	[LUNES]	l uw n z
+2	[LUNET]	l uw n ah t
+2	[LUNETS]	l uw n ah t s
+2	[LUNETTE]	l uw n eh t
+2	[LUNETTES]	l uw n eh t s
+2	[LUNG]	l ah ng
+2	[LUNGAN]	l ah ng g ah n
+2	[LUNGANS]	l ah ng g ah n z
+2	[LUNGE]	l ah n jh
+2	[LUNGED]	l ah n jh d
+2	[LUNGEE]	l ah n jh iy
+2	[LUNGEES]	l ah ng g iy z
+2	[LUNGEING]	l ah n jh ih ng
+2	[LUNGER]	l ah ng er
+2	[LUNGERS]	l ah ng er z
+2	[LUNGES]	l ah n jh ih z
+2	[LUNGFISH]	l ah ng f ih sh
+2	[LUNGFISHES]	l ah ng f ih sh ih z
+2	[LUNGFUL]	l ah ng f ah l
+2	[LUNGFULS]	l ah ng f ah l z
+2	[LUNGI]	l ah ng g iy
+2	[LUNGING]	l ah n jh ih ng
+2	[LUNGIS]	l ah n jh ih s
+2	[LUNGLESS]	l ah ng g ah l z
+2	[LUNGS]	l ah ng z
+2	[LUNGWORM]	l ah ng w er m
+2	[LUNGWORMS]	l ah ng w er m z
+2	[LUNGWORT]	l ah ng w er t
+2	[LUNGWORTS]	l ah ng w er t s
+2	[LUNGYI]	l ah n jh iy
+2	[LUNGYIS]	l ah n jh iy z
+2	[LUNIER]	l ah n iy er
+2	[LUNIES]	l ah n iy z
+2	[LUNIEST]	l uw n iy ah s t
+2	[LUNISOLAR]	l uw n ih s l aa r
+2	[LUNITIDAL]	l uw n ih d eh t ah l
+2	[LUNK]	l ah n k
+2	[LUNKER]	l ah ng k er
+2	[LUNKERS]	l ah ng k er z
+2	[LUNKHEAD]	l ah n k hh eh d
+2	[LUNKHEADED]	l ah ng hh iy eh d
+2	[LUNKHEADS]	l ah ng hh iy d z
+2	[LUNKS]	l ah ng k s
+2	[LUNS]	l ah n z
+2	[LUNT]	l ah n t
+2	[LUNTED]	l ah n t ah d
+2	[LUNTING]	l ah n t ih ng
+2	[LUNTS]	l ah n t s
+2	[LUNULA]	l uw n y uw l ah
+2	[LUNULAE]	l ah n y ah l ey
+2	[LUNULAR]	l uw n y ah l er
+2	[LUNULATE]	l ah n y ah l ey t
+2	[LUNULATED]	l uw n y ah l ey t ih d
+2	[LUNULE]	l uw n y uw l
+2	[LUNULES]	l ah n y ah l z
+2	[LUNY]	l uw n iy
+2	[LUPANAR]	l uw p ey n aa
+2	[LUPANARS]	l uw p ah n aa r z
+2	[LUPIN]	l uw p ah n
+2	[LUPINE]	l uw p ay n
+2	[LUPINES]	l uw p iy n ah s
+2	[LUPINS]	l uw p ih n z
+2	[LUPOID]	l uw p oy d
+2	[LUPOUS]	l uw p ah s
+2	[LUPULIN]	l uw p y ah l ih n
+2	[LUPULINS]	l uw p ah l ih n
+2	[LUPUS]	l uw p ah s
+2	[LUPUSES]	l uw p ah s ih z
+2	[LURCH]	l er ch
+2	[LURCHED]	l er ch t
+2	[LURCHER]	l er ch ah r
+2	[LURCHERS]	l er ch ah z
+2	[LURCHES]	l er ch ih z
+2	[LURCHING]	l er ch ih ng
+2	[LURDAN]	l er d ah n
+2	[LURDANE]	l r ah d m ey n
+2	[LURDANES]	l r uw d m ah n z
+2	[LURDANS]	l er d ah n z
+2	[LURE]	l uh r
+2	[LURED]	l uh r d
+2	[LURER]	l uh r er
+2	[LURERS]	l uh r er z
+2	[LURES]	l uh r z
+2	[LUREX]	l er ih k s
+2	[LUREXES]	l er ah s k s
+2	[LURID]	l uh r ah d
+2	[LURIDLY]	l uh ah r ih d l ih
+2	[LURIDNESS]	l uh ah r ih d n ah s
+2	[LURIDNESSES]	l er ih d n ah s ih z
+2	[LURING]	l uh r ih ng
+2	[LURINGLY]	l er ih ng l iy
+2	[LURK]	l er k
+2	[LURKED]	l er k t
+2	[LURKER]	l er k ah
+2	[LURKERS]	l er k ah z
+2	[LURKING]	l er k ih ng
+2	[LURKINGLY]	l er k ih ng l iy
+2	[LURKS]	l er k s
+2	[LUSCIOUS]	l ah sh ih s
+2	[LUSCIOUSLY]	l ah sh ah s l ih
+2	[LUSCIOUSNESS]	l ah sh ah s n ah s
+2	[LUSCIOUSNESSES]	l uw s iy ey s ah n s ah z
+2	[LUSH]	l ah sh
+2	[LUSHED]	l ah sh t
+2	[LUSHER]	l ah sh er
+2	[LUSHES]	l ah sh ih z
+2	[LUSHEST]	l ah sh ih s t
+2	[LUSHING]	l ah sh ih ng
+2	[LUSHLY]	l ah sh l iy
+2	[LUSHNESS]	l ah sh n ah s
+2	[LUSHNESSES]	l ah sh n ah s ih z
+2	[LUST]	l ah s t
+2	[LUSTED]	l ah s t ih d
+2	[LUSTER]	l ah s t er
+2	[LUSTERED]	l ah s t er d
+2	[LUSTERING]	l ah s t er ih ng
+2	[LUSTERLESS]	l ah s t ah l ah s
+2	[LUSTERS]	l ah s t er z
+2	[LUSTERWARE]	l ah s t er w eh r
+2	[LUSTERWARES]	l ah s t er w er z
+2	[LUSTFUL]	l ah s t f ah l
+2	[LUSTFULLY]	l ah s t f ah l ih
+2	[LUSTFULNESS]	l ah s t f ah n s ah l z
+2	[LUSTFULNESSES]	l ah s t f ah s n ah l z
+2	[LUSTIER]	l ah s t ih ah r
+2	[LUSTIEST]	l ah s t ih ih s t
+2	[LUSTIHOOD]	l ah s t ah f uw d
+2	[LUSTIHOODS]	l ah s t ah f uw d z
+2	[LUSTILY]	l ay s t iy l ih
+2	[LUSTINESS]	l ay s t iy n ah s
+2	[LUSTINESSES]	l ah s t ah n s ah n z
+2	[LUSTING]	l ah s t ih ng
+2	[LUSTRA]	l ah s t r ah
+2	[LUSTRAL]	l ah s t r ah l
+2	[LUSTRATE]	l ah s t r ey t
+2	[LUSTRATED]	l ah s t r ey t ah d
+2	[LUSTRATES]	l ah s t r ey t s
+2	[LUSTRATING]	l ah s t r ey t ih ng
+2	[LUSTRATION]	l ah s t r ey sh ah n
+2	[LUSTRATIONS]	l ah s t r ey sh ah n z
+2	[LUSTRE]	l ah s t er
+2	[LUSTRED]	l ah s t er d
+2	[LUSTRELESS]	l ah s t r ah l z
+2	[LUSTRES]	l ah s t er z
+2	[LUSTREWARE]	l ah s t r w ey
+2	[LUSTREWARES]	l ah s t r w ey er z
+2	[LUSTRINE]	l ah s t r ay n
+2	[LUSTRINES]	l ah s t r iy n z
+2	[LUSTRING]	l ah s t r ih ng
+2	[LUSTRINGS]	l ah s t r ih ng z
+2	[LUSTROUS]	l ah s t r ah s
+2	[LUSTROUSLY]	l ah s t r ah s l iy
+2	[LUSTROUSNESS]	l ah s t r ah s n ah s
+2	[LUSTROUSNESSES]	l ah s t r ah s n ah s
+2	[LUSTRUM]	l ah s t r ah m
+2	[LUSTRUMS]	l ah s t r ah m z
+2	[LUSTS]	l ah s t s
+2	[LUSTY]	l ah s t iy
+2	[LUSUS]	l uw s ah s
+2	[LUSUSES]	l uw s uw s iy z
+2	[LUTANIST]	l uw t ah n ih s t
+2	[LUTANISTS]	l uw t ah n ih s t s
+2	[LUTE]	l uw t
+2	[LUTEA]	l uw t iy ah
+2	[LUTEAL]	l uw t iy ah l
+2	[LUTECIUM]	y uw t iy sh iy ah m
+2	[LUTECIUMS]	l uw t s iy sh ah n z
+2	[LUTED]	l uw t ah d
+2	[LUTEFISK]	l uw t ah f ih s k
+2	[LUTEFISKS]	l uw t f ih s k s
+2	[LUTEIN]	l uw t iy n
+2	[LUTEINIZATION]	l uw t ah n ah z ey sh ah n
+2	[LUTEINIZATIONS]	l uw t ah n ah z ey sh ah n z
+2	[LUTEINIZE]	l uw t ah n ay z
+2	[LUTEINIZED]	l uw t ah n ay z d
+2	[LUTEINIZES]	l uw t ah n ay z ih z
+2	[LUTEINIZING]	l uw t ah n ay z ih ng
+2	[LUTEINS]	l uw t ah n z
+2	[LUTENIST]	l uw t ah n ih s t
+2	[LUTENISTS]	l uw t ah n ih s t s
+2	[LUTEOLIN]	l uw t iy ah l ah n
+2	[LUTEOLINS]	l uw t iy ah l ah n z
+2	[LUTEOTROPHIC]	l uw t ah t r aa p ih k
+2	[LUTEOTROPHIN]	l uw t ah t r aa f ih n
+2	[LUTEOTROPHINS]	l uw t ah t r aa f ih n z
+2	[LUTEOTROPIC]	l uw t ah t r aa p ah k
+2	[LUTEOTROPIN]	l uw t ah t r aa p ih n
+2	[LUTEOTROPINS]	l uw t ah t r ah p ah n z
+2	[LUTEOUS]	l uw t iy ah s
+2	[LUTES]	l uw t s
+2	[LUTESTRING]	l uw t s t r ih ng
+2	[LUTESTRINGS]	l uw t s t r ih ng z
+2	[LUTETIUM]	l y uw t iy sh iy ah m
+2	[LUTETIUMS]	l uw t iy sh ah m z
+2	[LUTEUM]	l uw t uw m
+2	[LUTFISK]	l ah t f ih s k
+2	[LUTFISKS]	l ah t f ih k s
+2	[LUTHERN]	l ah dh er n
+2	[LUTHERNS]	l ah dh er n z
+2	[LUTHIER]	l uw t iy ah
+2	[LUTHIERS]	l ah th iy er z
+2	[LUTING]	l uw t ih ng
+2	[LUTINGS]	l uw t ih ng z
+2	[LUTIST]	l uw t ih s t
+2	[LUTISTS]	l uw t ah s t s
+2	[LUTZ]	l ah t s
+2	[LUTZES]	l ah t z ih z
+2	[LUV]	l ah v
+2	[LUVS]	l ah v z
+2	[LUVVED]	l ah v d
+2	[LUVVIE]	l ah v iy
+2	[LUVVIES]	l ah v iy z
+2	[LUVVING]	l ah v ih ng
+2	[LUVVY]	l ah v iy
+2	[LUX]	l ah k s
+2	[LUXATE]	l ah k s ey t
+2	[LUXATED]	l ah k s t ey t ah d
+2	[LUXATES]	l ah k s ey t s
+2	[LUXATING]	l ah k s ey t ih ng
+2	[LUXATION]	l ah g z ey sh ah n
+2	[LUXATIONS]	l ah g z ey sh ah n z
+2	[LUXE]	l uw k s
+2	[LUXER]	l ah k s er
+2	[LUXES]	l ah k s ah z
+2	[LUXEST]	l ah k s ah s t
+2	[LUXURIANCE]	l ah g zh uh ah r iy ah n s
+2	[LUXURIANCES]	l ah g z uh r iy ah n s ih z
+2	[LUXURIANT]	l ah g zh er iy ah n t
+2	[LUXURIANTLY]	l ah g zh uh ah r ih ah n t l ih
+2	[LUXURIATE]	l ah g zh uh ah r iy ey t
+2	[LUXURIATED]	l ah g zh uh ah r ih ey t ih d
+2	[LUXURIATES]	l ah g zh uh ah r ih ey t s
+2	[LUXURIATING]	l ah g zh uh ah r ih ey t ih ng
+2	[LUXURIES]	l ah g zh er iy z
+2	[LUXURIOUS]	l ah g zh er iy ah s
+2	[LUXURIOUSLY]	l ah g zh uh ah r ih ah s l ih
+2	[LUXURIOUSNESS]	l ah g z er iy ah n s ih z
+2	[LUXURIOUSNESSES]	l ah g z er iy ah n s ah z
+2	[LUXURY]	l ah g zh er iy
+2	[LWEI]	l w iy
+2	[LWEIS]	l w iy s
+2	[LYARD]	l ay er d
+2	[LYART]	l ay ah t er
+2	[LYASE]	l ay ah s
+2	[LYASES]	l ay ah s ah z
+2	[LYCANTHROPE]	l ay k ah n th r ow p
+2	[LYCANTHROPES]	l ih k ah n t r ah f s
+2	[LYCANTHROPIC]	l ay k ae n th r ah p ih k
+2	[LYCANTHROPIES]	l ih k ah n t r ah f ay z
+2	[LYCANTHROPY]	l ay k ae n th r ah p iy
+2	[LYCEA]	l ay s iy ah
+2	[LYCEE]	l ay s iy
+2	[LYCEES]	l ay s iy z
+2	[LYCEUM]	l ay s iy ah m
+2	[LYCEUMS]	l ay s iy ah m z
+2	[LYCH]	l ih ch
+2	[LYCHEE]	l ay ch iy
+2	[LYCHEES]	l ay ch iy z
+2	[LYCHES]	l ay k s
+2	[LYCHGATE]	l ih ch g ey t
+2	[LYCHGATES]	l ih ch g ey t s
+2	[LYCHNIS]	l ih k n ih s
+2	[LYCHNISES]	l ih k n ah s ih z
+2	[LYCOPENE]	l ay k ah p iy n
+2	[LYCOPENES]	l ay k ah p iy n z
+2	[LYCOPOD]	l ay k ao p t
+2	[LYCOPODIUM]	l ay k ah p aa d iy ah m
+2	[LYCOPODIUMS]	l ay k ah p aa d iy ah m z
+2	[LYCOPODS]	l ay k ao p t s
+2	[LYCOPSID]	l ay k ah p s t
+2	[LYCOPSIDS]	l ay k ah p s t ih d z
+2	[LYCRA]	l ay k r ah
+2	[LYCRAS]	l ay k r ah s
+2	[LYDDITE]	l ih d ah t
+2	[LYDDITES]	l ih d ah t s
+2	[LYE]	l ay
+2	[LYES]	l ay z
+2	[LYING]	l ay ih ng
+2	[LYINGLY]	l ay ih ng l iy
+2	[LYINGS]	l ay ih ng z
+2	[LYMPH]	l ih m f
+2	[LYMPHADENITIDES]	l ih m f ah d eh n ah s t iy d
+2	[LYMPHADENITIS]	l ih m f ae d ah n ay t ih s
+2	[LYMPHADENITISES]	l ih m f ah d eh n ah s t iy z
+2	[LYMPHADENOPATHY]	l ih m f ah d eh n ah p ae th iy
+2	[LYMPHANGIOGRAM]	l ay f ah m g ih n iy g r ae m
+2	[LYMPHANGIOGRAMS]	l ay f m ah g n ay ah f ah z
+2	[LYMPHATIC]	l ih m f ae t ih k
+2	[LYMPHATICALLY]	l ih m f ah t eh k ah l iy
+2	[LYMPHATICS]	l ih m f ae t ih k s
+2	[LYMPHEDEMA]	l ih m f eh d iy m ah
+2	[LYMPHEDEMAS]	l ih m f iy d eh m ah z
+2	[LYMPHOBLAST]	l ih m f ah b l ae s t
+2	[LYMPHOBLASTIC]	l ih m f ah b l ae s t ah k
+2	[LYMPHOBLASTS]	l ay m f ah b l ae s t s
+2	[LYMPHOCYTE]	l ih m f ah s ay t
+2	[LYMPHOCYTES]	l ih m f ah s ay t s
+2	[LYMPHOCYTIC]	l ih m f ah s ih t ih k
+2	[LYMPHOCYTOSES]	l ih m f ah s t ow z ah z
+2	[LYMPHOCYTOSIS]	l ih m f ah s t ay s ah s
+2	[LYMPHOGRAM]	l ih f m ah g r ae m
+2	[LYMPHOGRAMS]	l ih f m ah g r ae m z
+2	[LYMPHOGRANULOMA]	l ay f ah m p ao r jh ah n aa r ah
+2	[LYMPHOGRAPHIC]	l ay m f ah g r aa f ih k
+2	[LYMPHOGRAPHIES]	l ih m f g r ah p iy ah s iy
+2	[LYMPHOGRAPHY]	l ay m f ow g r aa f iy
+2	[LYMPHOID]	l ih m f oy d
+2	[LYMPHOKINE]	l ih m f ow k iy n
+2	[LYMPHOKINES]	l ih m f ow k iy n z
+2	[LYMPHOMA]	l ih m f ow m ah
+2	[LYMPHOMAS]	l ih m f ow m ah z
+2	[LYMPHOMATA]	l ih m p ah th aa m ah t ah
+2	[LYMPHOMATOSES]	l ay f m ah t ey m ah s t s
+2	[LYMPHOMATOSIS]	l ih m f ah t ah m ow t ah s
+2	[LYMPHOMATOUS]	l ay m f ah t uw m ah s t
+2	[LYMPHOSARCOMA]	l ih m f ah s aa r m ah s ah
+2	[LYMPHOSARCOMAS]	l ih m f ah s aa r m ah s ah s
+2	[LYMPHOSARCOMATA]	l ih m p ah f ah s t r aa m ah k ah
+2	[LYMPHOUS]	l ih m f ah sh
+2	[LYMPHS]	l ih m f s
+2	[LYNCEAN]	l ih n s iy ah n
+2	[LYNCH]	l ih n ch
+2	[LYNCHED]	l ih n ch t
+2	[LYNCHER]	l ih n ch er
+2	[LYNCHERS]	l ih n ch er z
+2	[LYNCHES]	l ih n ch ih z
+2	[LYNCHING]	l ih n ch ih ng
+2	[LYNCHINGS]	l ih n ch ih ng z
+2	[LYNCHPIN]	l ih n ch p ih n
+2	[LYNCHPINS]	l ih n ch p ih n z
+2	[LYNX]	l ih ng k s
+2	[LYNXES]	l ih ng k s ih z
+2	[LYONNAISE]	l ay ah n ey z
+2	[LYOPHILE]	l ay ah f ay l
+2	[LYOPHILED]	l ay ah f iy l d
+2	[LYOPHILIC]	l ay ah f ih l ih k
+2	[LYOPHILISE]	l ay ah f ay l ah s
+2	[LYOPHILISED]	l ay ah f iy l z ih d
+2	[LYOPHILISES]	l ay ah f ih l ih s ih z
+2	[LYOPHILISING]	l ay ah f ay l ih s ih ng z
+2	[LYOPHILIZATION]	l ay ah f ah l ih z ah w ey n ih s
+2	[LYOPHILIZATIONS]	l ay ah f ah l ih z ah w ah n z ih z
+2	[LYOPHILIZE]	l ay ah f ay l ay z
+2	[LYOPHILIZED]	l ay ah f ay l ay z d
+2	[LYOPHILIZER]	l ay ah f ay l ay z er
+2	[LYOPHILIZERS]	l ay ah f ay l er z ih z
+2	[LYOPHILIZES]	l ay ah f ay l ih s
+2	[LYOPHILIZING]	l ay ah f ay l ih s ih ng z
+2	[LYOPHOBIC]	l ay ow f aa b ah k
+2	[LYRATE]	l ay r ey t
+2	[LYRATED]	l ay r ah t ih d
+2	[LYRATELY]	l ay r ah t l iy
+2	[LYRE]	l ay r
+2	[LYREBIRD]	l ay r ah b er d
+2	[LYREBIRDS]	l ay r ah b er d z
+2	[LYRES]	l ay ah z
+2	[LYRIC]	l ih r ih k
+2	[LYRICAL]	l ih r ih k ah l
+2	[LYRICALLY]	l ih r ih k l iy
+2	[LYRICALNESS]	l ih r ih k ah n ah l z
+2	[LYRICALNESSES]	l ih r ih k l ey n ah s ah z
+2	[LYRICISE]	l ih r ah s ay z
+2	[LYRICISED]	l ih r ah s ay z d
+2	[LYRICISES]	l ih r ah s ay z ih z
+2	[LYRICISING]	l ih r ah s ay z ih ng
+2	[LYRICISM]	l ih r ih s ih z ah m
+2	[LYRICISMS]	l ih r ah s ih z ah m z
+2	[LYRICIST]	l ih r ih s ih s t
+2	[LYRICISTS]	l ih r ih s ih s t s
+2	[LYRICIZE]	l ih r ih s ay z
+2	[LYRICIZED]	l ih r ah s ay z d
+2	[LYRICIZES]	l ih r ih s ay z ih z
+2	[LYRICIZING]	l ih r ih s ay z ih ng
+2	[LYRICON]	l ih r ih k aa n
+2	[LYRICONS]	l ih r ih k aa n z
+2	[LYRICS]	l ih r ih k s
+2	[LYRIFORM]	l ih r ih f ao r m
+2	[LYRISM]	l ih r ih s m
+2	[LYRISMS]	l ih r ih s m z
+2	[LYRIST]	l ih r ih s t
+2	[LYRISTS]	l ih r ih s t s
+2	[LYSATE]	l ay s ey t
+2	[LYSATES]	l ay s ey t s
+2	[LYSE]	l ay z
+2	[LYSED]	l ay s t
+2	[LYSERGIC]	l ay s er jh ih k
+2	[LYSES]	l ay s ah z
+2	[LYSIMETER]	l ih z ah m ey t er
+2	[LYSIMETERS]	l ih s ah m ey t er z
+2	[LYSIMETRIC]	l ay z ah m ih t r ih k
+2	[LYSIN]	l ay s ih n
+2	[LYSINE]	l ay s iy n
+2	[LYSINES]	l ay s iy n z
+2	[LYSING]	l ay s ih ng
+2	[LYSINS]	l ay s ah n z
+2	[LYSIS]	l ay s ih s
+2	[LYSOGEN]	l ay s ah g ah n
+2	[LYSOGENIC]	l ay s ah jh eh n ih k
+2	[LYSOGENICITIES]	l ay s ah jh ih n ih s t iy
+2	[LYSOGENICITY]	l ay s ah jh ah n ih s t ih k
+2	[LYSOGENIES]	l ay s ah jh iy n iy z
+2	[LYSOGENISE]	l ay s ah jh iy n ah s
+2	[LYSOGENISED]	l ay s ah jh ah n ah s t iy z
+2	[LYSOGENISES]	l ay s ah jh ih n ah s ih z
+2	[LYSOGENISING]	l ay s ah g ah n ih s ih ng
+2	[LYSOGENIZATION]	l ay s ah jh ah n s ey sh ah n
+2	[LYSOGENIZATIONS]	l ay s ah g ah n ey sh ah n z
+2	[LYSOGENIZE]	l ay s ah g ey n ah s ay z
+2	[LYSOGENIZED]	l ay s ah g ah n ay z d
+2	[LYSOGENIZES]	l ay s ah g ey n ah s ay z
+2	[LYSOGENIZING]	l ay s ah g ah n ay z d
+2	[LYSOGENS]	l ay s ah g ah n z
+2	[LYSOGENY]	l ay s ah jh iy n iy
+2	[LYSOLECITHIN]	l ay s ah l ih s ih n dh iy
+2	[LYSOLECITHINS]	l ay s ah l ih s ih n ih s
+2	[LYSOSOMAL]	l ay s ah s ow m
+2	[LYSOSOME]	l ay s ah s ow m
+2	[LYSOSOMES]	l ay s ah s ah m z
+2	[LYSOZYME]	l ay s ah z ay m
+2	[LYSOZYMES]	l ay z ah ay z m
+2	[LYSSA]	l ih s ah
+2	[LYSSAS]	l ay s ah z
+2	[LYTHRUM]	l ay th r ah m
+2	[LYTHRUMS]	l ay th r ah m z
+2	[LYTIC]	l ay t ih k
+2	[LYTICALLY]	l ih t ih k l iy
+2	[LYTTA]	l iy t ah
+2	[LYTTAE]	l ih t ey
+2	[LYTTAS]	l ay t ah s

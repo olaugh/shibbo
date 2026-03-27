@@ -3,4 +3,10 @@ __pycache__/
 *.pyc
 models/*.bin
 models/*.zip
+models/vosk-*/
+models/ENVR-*/
 eval/audio/
+*.dfatmp
+julius/scrabble.dfa.forward
+julius/grammars/**/filelist.txt
+julius/grammars/**/run.jconf

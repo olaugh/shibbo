@@ -1,0 +1,4292 @@
+0	[<s>]	sil
+1	[</s>]	sil
+2	[WAAH]	w aa
+2	[WAB]	w aa b
+2	[WABBLE]	w aa b ah l
+2	[WABBLED]	w aa b ah l d
+2	[WABBLER]	w aa b ah l er
+2	[WABBLERS]	w aa b ah l er z
+2	[WABBLES]	w ao b ah l z
+2	[WABBLIER]	w aa b l iy er
+2	[WABBLIEST]	w aa b ah l ih s t
+2	[WABBLINESS]	w ao b ah l n ah s
+2	[WABBLINESSES]	w aa b ah n l ay z ah n z
+2	[WABBLING]	w aa b ah l ih ng
+2	[WABBLY]	w aa b ah l iy
+2	[WABS]	w aa b z
+2	[WACK]	w ae k
+2	[WACKE]	w ae k
+2	[WACKED]	w ae k t
+2	[WACKER]	w ae k er
+2	[WACKES]	w ao k s
+2	[WACKEST]	w aa k ah s t
+2	[WACKIER]	w ae k iy er
+2	[WACKIEST]	w aa k iy ah s t
+2	[WACKILY]	w ae k ah l iy
+2	[WACKINESS]	w ae k ah n ih s
+2	[WACKINESSES]	w ae k ah n ih s ah z
+2	[WACKO]	w ae k ow
+2	[WACKOES]	w ao k ow z
+2	[WACKOS]	w ae k ow z
+2	[WACKS]	w ae k s
+2	[WACKY]	w ae k iy
+2	[WAD]	w aa d
+2	[WADABLE]	w aa d ah b ah l
+2	[WADDED]	w aa d ih d
+2	[WADDER]	w ae d ah
+2	[WADDERS]	w aa d er z
+2	[WADDIE]	w aa d iy
+2	[WADDIED]	w aa d iy d
+2	[WADDIES]	w aa d iy z
+2	[WADDING]	w aa d ih ng
+2	[WADDINGS]	w aa d ih ng z
+2	[WADDLE]	w aa d ah l
+2	[WADDLED]	w ao d l d
+2	[WADDLER]	w aa d l er
+2	[WADDLERS]	w aa d l er z
+2	[WADDLES]	w ao d l z
+2	[WADDLING]	w ao d l ih ng
+2	[WADDLY]	w aa d l iy
+2	[WADDY]	w aa d iy
+2	[WADDYING]	w aa d iy ih ng
+2	[WADE]	w ey d
+2	[WADEABLE]	w ey d ah b ah l
+2	[WADED]	w ey d ih d
+2	[WADER]	w ey d er
+2	[WADERS]	w ey d er z
+2	[WADES]	w ey d z
+2	[WADI]	w aa d iy
+2	[WADIES]	w aa d iy z
+2	[WADING]	w ey d ih ng
+2	[WADIS]	w ao d ih z
+2	[WADMAAL]	w aa d m aa l
+2	[WADMAALS]	w aa d m ah l z
+2	[WADMAL]	w aa d m ah l
+2	[WADMALS]	w aa d m ah l z
+2	[WADMEL]	w aa d m ah l
+2	[WADMELS]	w aa d m ah l z
+2	[WADMOL]	w aa d m ao l
+2	[WADMOLL]	w aa d m ao l
+2	[WADMOLLS]	w aa d m ow l z
+2	[WADMOLS]	w aa d m ah l z
+2	[WADS]	w aa d z
+2	[WADSET]	w aa d s eh t
+2	[WADSETS]	w aa d s eh t s
+2	[WADSETTED]	w aa d s t eh t
+2	[WADSETTING]	w aa d s t ih ng
+2	[WADY]	w aa d iy
+2	[WAE]	w ey
+2	[WAEFUL]	w ey f ah l
+2	[WAENESS]	w ey n ah s
+2	[WAENESSES]	w ey n z ah s
+2	[WAES]	w ey z
+2	[WAESUCK]	w ey s k ah
+2	[WAESUCKS]	w ey s k ah p s
+2	[WAFER]	w ey f er
+2	[WAFERBOARD]	w ao f er b ao r d
+2	[WAFERBOARDS]	w ao f er b ao r d z
+2	[WAFERED]	w ey f er d
+2	[WAFERING]	w aa f er ih ng
+2	[WAFERS]	w ey f er z
+2	[WAFERY]	w ey f er iy
+2	[WAFF]	w ae f
+2	[WAFFED]	w aa f t
+2	[WAFFIE]	w aa f iy
+2	[WAFFIES]	w aa f iy z
+2	[WAFFING]	w aa f ih ng
+2	[WAFFLE]	w aa f ah l
+2	[WAFFLED]	w aa f ah l d
+2	[WAFFLER]	w aa f l er
+2	[WAFFLERS]	w ao f l er z
+2	[WAFFLES]	w aa f ah l z
+2	[WAFFLESTOMPER]	w aa f s t l ah f er
+2	[WAFFLESTOMPERS]	w aa f s t l ah f s er
+2	[WAFFLIER]	w aa f l iy er
+2	[WAFFLIEST]	w aa f l ah s t
+2	[WAFFLING]	w aa f l ih ng
+2	[WAFFLINGS]	w aa f l ih ng z
+2	[WAFFLY]	w aa f l iy
+2	[WAFFS]	w aa f s
+2	[WAFT]	w aa f t
+2	[WAFTAGE]	w aa f t ih jh
+2	[WAFTAGES]	w aa f t ih jh ih z
+2	[WAFTED]	w aa f t ih d
+2	[WAFTER]	w aa f t ah
+2	[WAFTERS]	w aa f t er z
+2	[WAFTING]	w aa f t ih ng
+2	[WAFTS]	w ao f t s
+2	[WAFTURE]	w aa f ch er
+2	[WAFTURES]	w ao f t ch er z
+2	[WAG]	w ae g
+2	[WAGE]	w ey jh
+2	[WAGED]	w ey jh d
+2	[WAGELESS]	w ae g ah l ah s
+2	[WAGER]	w ey jh er
+2	[WAGERED]	w ey jh er d
+2	[WAGERER]	w ae g er ih r
+2	[WAGERERS]	w ae g er ih r z
+2	[WAGERING]	w ey jh er ih ng
+2	[WAGERINGS]	w ey jh er ih ng z
+2	[WAGERS]	w ey jh er z
+2	[WAGES]	w ey jh ah z
+2	[WAGEWORKER]	w ey g w er k er
+2	[WAGEWORKERS]	w ae g w er k er z
+2	[WAGGED]	w ae g d
+2	[WAGGER]	w ae g er
+2	[WAGGERIES]	w ae g ah r ih z
+2	[WAGGERS]	w ae g er z
+2	[WAGGERY]	w ae g ah r ih
+2	[WAGGING]	w ae g ih ng
+2	[WAGGISH]	w ae g ih sh
+2	[WAGGISHLY]	w ae g ih sh l ih
+2	[WAGGISHNESS]	w ae g ih sh n ah s
+2	[WAGGISHNESSES]	w ae g ih s n ay z ah n z
+2	[WAGGLE]	w ae g ah l
+2	[WAGGLED]	w ae g l d
+2	[WAGGLES]	w ae g l z
+2	[WAGGLIER]	w ae g l iy er
+2	[WAGGLIEST]	w ae g l iy ah s t
+2	[WAGGLING]	w ae g ah l ih ng
+2	[WAGGLY]	w ae g ah l iy
+2	[WAGGON]	w ae g ah n
+2	[WAGGONED]	w ae g ah n d
+2	[WAGGONER]	w ae g ah n er
+2	[WAGGONERS]	w ae g ah n ah z
+2	[WAGGONETTE]	w aa g v aa n t iy
+2	[WAGGONETTES]	w aa g v aa n t ih s
+2	[WAGGONING]	w ae g ah n ih ng
+2	[WAGGONLOAD]	w ae g ah l ah n d
+2	[WAGGONLOADS]	w ae g ah n ah l d z
+2	[WAGGONS]	w ae g ah n z
+2	[WAGING]	w ey jh ih ng
+2	[WAGON]	w ae g ah n
+2	[WAGONAGE]	w ae g ah n ih jh
+2	[WAGONAGES]	w ae g ah n ih jh ih z
+2	[WAGONED]	w ae g ah n d
+2	[WAGONER]	w ae g ah n er
+2	[WAGONERS]	w ae g ah n er z
+2	[WAGONETTE]	w aa g ow n ih t
+2	[WAGONETTES]	w aa g ow n ih t s
+2	[WAGONING]	w ae g ah n ih ng
+2	[WAGONLOAD]	w ae g ah n ah l d
+2	[WAGONLOADS]	w ae g ah n ah l d z
+2	[WAGONS]	w ae g ah n z
+2	[WAGS]	w ae g z
+2	[WAGSOME]	w ae g s ah m
+2	[WAGTAIL]	w ae g t ey l
+2	[WAGTAILS]	w ae g t ey l z
+2	[WAGYU]	w ae g y uw
+2	[WAHCONDA]	w aa k aa n d ah
+2	[WAHCONDAS]	w aa k ah n d ah z
+2	[WAHINE]	w ah hh iy n iy
+2	[WAHINES]	w ah hh iy n iy z
+2	[WAHOO]	w ah hh uw
+2	[WAHOOS]	w aa hh uh s
+2	[WAIF]	w ey f
+2	[WAIFED]	w ey f t
+2	[WAIFING]	w ey f ih ng
+2	[WAIFISH]	w ey f ih sh
+2	[WAIFLIKE]	w ey f l ay k
+2	[WAIFS]	w ey f s
+2	[WAIL]	w ey l
+2	[WAILED]	w ey l d
+2	[WAILER]	w ey l ah
+2	[WAILERS]	w ey l er z
+2	[WAILFUL]	w ey l f ah l
+2	[WAILFULLY]	w ey f l ah s l iy
+2	[WAILING]	w ey l ih ng
+2	[WAILINGLY]	w ey l ih ng l iy
+2	[WAILS]	w ey l z
+2	[WAILSOME]	w ey l s ah m
+2	[WAIN]	w ey n
+2	[WAINS]	w ey n z
+2	[WAINSCOT]	w ey n s k ah t
+2	[WAINSCOTED]	w ey n s k aa t ih d
+2	[WAINSCOTING]	w ey n s k aa t ih ng
+2	[WAINSCOTINGS]	w ey n z k ey t ih ng z
+2	[WAINSCOTS]	w ey n s k aa t s
+2	[WAINSCOTTED]	w ey n s k aa t ih d
+2	[WAINSCOTTING]	w ey n s k ao t ih ng
+2	[WAINSCOTTINGS]	w ey n s k ow t ih ng z
+2	[WAINWRIGHT]	w ey n r ay t
+2	[WAINWRIGHTS]	w ey n r ay t s
+2	[WAIR]	w eh r
+2	[WAIRED]	w eh r d
+2	[WAIRING]	w eh r ih ng
+2	[WAIRS]	w eh r z
+2	[WAIST]	w ey s t
+2	[WAISTBAND]	w ey s t b ae n d
+2	[WAISTBANDS]	w ey s t b ae n d z
+2	[WAISTCOAT]	w ey s k ow t
+2	[WAISTCOATED]	w ey s t k ow t ah d
+2	[WAISTCOATS]	w ey s k ow t s
+2	[WAISTED]	w ey s t ih d
+2	[WAISTER]	w ey s t er
+2	[WAISTERS]	w ey s t er z
+2	[WAISTING]	w ey s t ih ng
+2	[WAISTINGS]	w ey s t ih ng z
+2	[WAISTLESS]	w ey s t l ah s
+2	[WAISTLINE]	w ey s t l ay n
+2	[WAISTLINES]	w ey s t l ay n z
+2	[WAISTS]	w ey s t s
+2	[WAIT]	w ey t
+2	[WAITED]	w ey t ih d
+2	[WAITER]	w ey t er
+2	[WAITERED]	w ey t er d
+2	[WAITERING]	w ey t er ih ng
+2	[WAITERS]	w ey t er z
+2	[WAITING]	w ey t ih ng
+2	[WAITINGS]	w ey t ih ng z
+2	[WAITLIST]	w ey t l ih s t
+2	[WAITLISTED]	w ey t l ah s t ih d
+2	[WAITLISTING]	w ey t l ih s t ih ng
+2	[WAITLISTS]	w ey t l ah s t s
+2	[WAITPEOPLE]	w ey t p ah p ah l
+2	[WAITPERSON]	w ey t p er s ah n
+2	[WAITPERSONS]	w ey t p er s ah n z
+2	[WAITRESS]	w ey t r ah s
+2	[WAITRESSED]	w ey t r ah s t
+2	[WAITRESSES]	w ey t r ah s ih z
+2	[WAITRESSING]	w ey t r ah s ih ng
+2	[WAITRESSINGS]	w ey t r ah s ih ng z
+2	[WAITRON]	w ey t r ah n
+2	[WAITRONS]	w ey t r ah n z
+2	[WAITS]	w ey t s
+2	[WAITSTAFF]	w ey t s t f aa r f
+2	[WAITSTAFFS]	w ey t s f ae t s
+2	[WAIVE]	w ey v
+2	[WAIVED]	w ey v d
+2	[WAIVER]	w ey v er
+2	[WAIVERS]	w ey v er z
+2	[WAIVES]	w ey v z
+2	[WAIVING]	w ey v ih ng
+2	[WAKAME]	w aa k aa m iy
+2	[WAKAMES]	w aa k ey m iy z
+2	[WAKANDA]	w aa k aa n d ah
+2	[WAKANDAS]	w aa k aa n d ah z
+2	[WAKE]	w ey k
+2	[WAKEBOARD]	w ey k b ao r d
+2	[WAKEBOARDER]	w ey k b ao r d er
+2	[WAKEBOARDERS]	w ey k b ao r d er z
+2	[WAKEBOARDING]	w ey k b ao r d ih ng
+2	[WAKEBOARDINGS]	w ey k b ao r d ih ng z
+2	[WAKEBOARDS]	w ey k b ao r d z
+2	[WAKED]	w ey k t
+2	[WAKEFUL]	w ey k f ah l
+2	[WAKEFULLY]	w ey k f ah l iy
+2	[WAKEFULNESS]	w ey k f uh l n ah s
+2	[WAKEFULNESSES]	w ey k ah f s ah n l ah s
+2	[WAKELESS]	w ey k l ah s
+2	[WAKEN]	w ey k ah n
+2	[WAKENED]	w ey k ah n d
+2	[WAKENER]	w ey k ah n er
+2	[WAKENERS]	w ey k er n ih s
+2	[WAKENING]	w ey k ah n ih ng
+2	[WAKENINGS]	w ey k ah n ih ng z
+2	[WAKENS]	w ey k ah n z
+2	[WAKER]	w ey k er
+2	[WAKERIFE]	w ey k er ay f
+2	[WAKERS]	w ao k er z
+2	[WAKES]	w ey k s
+2	[WAKIKI]	w aa k iy k iy
+2	[WAKIKIS]	w aa k ih k ih s
+2	[WAKING]	w ey k ih ng
+2	[WAKINGS]	w ey k ih ng z
+2	[WALE]	w ey l
+2	[WALED]	w ey l d
+2	[WALER]	w ey l ah
+2	[WALERS]	w ao l er z
+2	[WALES]	w ey l z
+2	[WALI]	w aa l iy
+2	[WALIE]	w ao l iy
+2	[WALIER]	w ao l iy er
+2	[WALIES]	w aa l iy z
+2	[WALIEST]	w aa l iy ah s t
+2	[WALING]	w ey l ih ng
+2	[WALIS]	w ao l ih s
+2	[WALK]	w ao k
+2	[WALKABLE]	w ao k ah b ah l
+2	[WALKABOUT]	w ao k ah b aw t
+2	[WALKABOUTS]	w ao k ah b aw t s
+2	[WALKATHON]	w ao k ah th ao n
+2	[WALKATHONS]	w ao k ah th ah n z
+2	[WALKAWAY]	w ao k ah w ey
+2	[WALKAWAYS]	w ao k ah w ey z
+2	[WALKED]	w ao k t
+2	[WALKER]	w ao k er
+2	[WALKERS]	w ao k er z
+2	[WALKIES]	w ao k iy z
+2	[WALKING]	w ao k ih ng
+2	[WALKINGS]	w ao k ih ng z
+2	[WALKINGSTICK]	w ao l k ah ng s t ih k
+2	[WALKINGSTICKS]	w ao l k ah n s t ih k s
+2	[WALKOUT]	w ao k aw t
+2	[WALKOUTS]	w ao k aw t s
+2	[WALKOVER]	w ao k ow v ah r
+2	[WALKOVERS]	w ao k ow v ah z
+2	[WALKS]	w ao k s
+2	[WALKUP]	w ao k ah p
+2	[WALKUPS]	w ao k ah p s
+2	[WALKWAY]	w ao k w ey
+2	[WALKWAYS]	w ao k w ey z
+2	[WALKYRIE]	w ao k l iy r ay
+2	[WALKYRIES]	w ao k l iy er z
+2	[WALL]	w ao l
+2	[WALLA]	w ao l aa
+2	[WALLABIES]	w aa l ah b iy z
+2	[WALLABY]	w aa l ah b iy
+2	[WALLAH]	w aa l ah
+2	[WALLAHS]	w ao l ah z
+2	[WALLAROO]	w aa l ah r uw
+2	[WALLAROOS]	w ao l er aa s
+2	[WALLAS]	w ao l ah z
+2	[WALLBOARD]	w ao l b ao r d
+2	[WALLBOARDS]	w ao l b ao r d z
+2	[WALLCOVERING]	w ao l k ah v ih ng k er
+2	[WALLCOVERINGS]	w ao l k ah v ih ng k er z
+2	[WALLED]	w ao l d
+2	[WALLET]	w ao l ah t
+2	[WALLETS]	w ao l ah t s
+2	[WALLEY]	w ao l iy
+2	[WALLEYE]	w ao l ay
+2	[WALLEYED]	w ao l ay d
+2	[WALLEYES]	w ao l iy z
+2	[WALLEYS]	w ao l iy z
+2	[WALLFLOWER]	w ao l f l aw er
+2	[WALLFLOWERS]	w ao l f l aw ah z
+2	[WALLIE]	w ao l iy
+2	[WALLIER]	w ao l iy er
+2	[WALLIES]	w ao l iy z
+2	[WALLIEST]	w ao l iy ah s t
+2	[WALLING]	w ao l ih ng
+2	[WALLOP]	w aa l ah p
+2	[WALLOPED]	w ao l ah p t
+2	[WALLOPER]	w ao l ah p er
+2	[WALLOPERS]	w ao l ah p er z
+2	[WALLOPING]	w ao l ah p ih ng
+2	[WALLOPINGS]	w ao l ah p ih ng z
+2	[WALLOPS]	w aa l ah p s
+2	[WALLOW]	w aa l ow
+2	[WALLOWED]	w aa l ow d
+2	[WALLOWER]	w ao l aw er
+2	[WALLOWERS]	w aa l ow er z
+2	[WALLOWING]	w aa l ow ih ng
+2	[WALLOWS]	w ao l ow z
+2	[WALLPAPER]	w ao l p ey p er
+2	[WALLPAPERED]	w ao l p ey p er d
+2	[WALLPAPERING]	w ao l p ey p er ih ng
+2	[WALLPAPERS]	w ao l p ey p er z
+2	[WALLS]	w ao l z
+2	[WALLY]	w ao l iy
+2	[WALLYBALL]	w ao l iy b ao l
+2	[WALLYBALLS]	w ao l y ah b ah m z
+2	[WALLYDRAG]	w ao l ih r ae d
+2	[WALLYDRAGS]	w ao l r ah jh ah d
+2	[WALLYDRAIGLE]	w ao l ah d r ey l d
+2	[WALLYDRAIGLES]	w ao l ah d r ey l z
+2	[WALNUT]	w ao l n ah t
+2	[WALNUTS]	w ao l n ah t s
+2	[WALRUS]	w ao l r ah s
+2	[WALRUSES]	w aa l r ah s ih z
+2	[WALTZ]	w ao l t s
+2	[WALTZED]	w ao l s t
+2	[WALTZER]	w ao l t s er
+2	[WALTZERS]	w ao l t s er z
+2	[WALTZES]	w ao l t s ah z
+2	[WALTZING]	w ao l t s ih ng
+2	[WALY]	w ey l iy
+2	[WAMBLE]	w aa m b ah l
+2	[WAMBLED]	w aa m b ah l d
+2	[WAMBLES]	w aa m b ah l z
+2	[WAMBLIER]	w aa m b l iy er
+2	[WAMBLIEST]	w aa m b l ah s ah t
+2	[WAMBLING]	w aa m b ah l ih ng
+2	[WAMBLY]	w aa m b l iy
+2	[WAME]	w ey m
+2	[WAMEFOU]	w ey m f uw
+2	[WAMEFOUS]	w ey m f ah s
+2	[WAMEFUL]	w ey m f ah l
+2	[WAMEFULS]	w ey m f ah l z
+2	[WAMES]	w ey m z
+2	[WAMMUS]	w aa m ah s
+2	[WAMMUSES]	w aa m y uw z ih z
+2	[WAMPISH]	w aa m p ih sh
+2	[WAMPISHED]	w aa m p sh ay d
+2	[WAMPISHES]	w aa m p sh ih p s
+2	[WAMPISHING]	w aa m p ih sh ih ng
+2	[WAMPUM]	w aa m p ah m
+2	[WAMPUMPEAG]	w aa m p ah m p iy g
+2	[WAMPUMPEAGS]	w aa m p ah p y uw z
+2	[WAMPUMS]	w aa m p ah s
+2	[WAMPUS]	w aa m p ah s
+2	[WAMPUSES]	w aa m p ah s ih z
+2	[WAMUS]	w aa m uh s
+2	[WAMUSES]	w ah m y uw z ih z
+2	[WAN]	w aa n
+2	[WAND]	w aa n d
+2	[WANDER]	w aa n d er
+2	[WANDERED]	w aa n d er d
+2	[WANDERER]	w aa n d er er
+2	[WANDERERS]	w aa n d er er z
+2	[WANDERING]	w aa n d er ih ng
+2	[WANDERINGS]	w aa n d er ih ng z
+2	[WANDERLUST]	w aa n d er l ah s t
+2	[WANDERLUSTS]	w aa n d er l ah s t s
+2	[WANDEROO]	w aa n d er
+2	[WANDEROOS]	w aa n d er ow z
+2	[WANDERS]	w aa n d er z
+2	[WANDLE]	w ae n d ah l
+2	[WANDS]	w aa n d z
+2	[WANE]	w ey n
+2	[WANED]	w ey n d
+2	[WANES]	w ey n z
+2	[WANEY]	w ey n iy
+2	[WANGAN]	w aa ng ae n
+2	[WANGANS]	w ao ng g ah n z
+2	[WANGLE]	w ae ng g ah l
+2	[WANGLED]	w ae ng g ah l d
+2	[WANGLER]	w ae ng g l er
+2	[WANGLERS]	w ae ng g l er z
+2	[WANGLES]	w ae ng g l z
+2	[WANGLING]	w ae ng g l ih ng
+2	[WANGUN]	w ao ng g ah n
+2	[WANGUNS]	w ao ng g ah n z
+2	[WANIER]	w aa n iy er
+2	[WANIEST]	w aa n iy ah s t
+2	[WANIGAN]	w aa n ih g ah n
+2	[WANIGANS]	w aa n ih g ah n z
+2	[WANING]	w ey n ih ng
+2	[WANION]	w ey n iy ah n
+2	[WANIONS]	w aa n y ah n z
+2	[WANK]	w aa ng k
+2	[WANKED]	w ae ng k t
+2	[WANKER]	w aa ng k er
+2	[WANKERS]	w aa ng k er z
+2	[WANKING]	w ae ng k ih ng
+2	[WANKS]	w ae ng k s
+2	[WANLY]	w ao n l ih
+2	[WANNA]	w aa n ah
+2	[WANNABE]	w aa n ah b iy
+2	[WANNABEE]	w aa n ah b iy
+2	[WANNABEES]	w aa n ah b iy z
+2	[WANNABES]	w aa n ah b iy z
+2	[WANNED]	w aa n d
+2	[WANNER]	w aa n er
+2	[WANNESS]	w ao n n ah s
+2	[WANNESSES]	w ah n eh s ih z
+2	[WANNEST]	w aa n ih s t
+2	[WANNIGAN]	w aa n ih g ah n
+2	[WANNIGANS]	w aa n ih g ah n z
+2	[WANNING]	w aa n ih ng
+2	[WANS]	w ae n s
+2	[WANT]	w aa n t
+2	[WANTAGE]	w aa n t ih jh
+2	[WANTAGES]	w aa n t ih jh ih z
+2	[WANTED]	w ao n t ih d
+2	[WANTER]	w aa n t er
+2	[WANTERS]	w ao n t er z
+2	[WANTING]	w aa n t ih ng
+2	[WANTON]	w ao n t ah n
+2	[WANTONED]	w ao n t ah n d
+2	[WANTONER]	w aa n t ah n er
+2	[WANTONERS]	w ao n t ah n er z
+2	[WANTONEST]	w aa n t ah n ah s t
+2	[WANTONING]	w ao n t ah n ih ng
+2	[WANTONLY]	w ao n t ah n l iy
+2	[WANTONNESS]	w ao n t ah n n ah s
+2	[WANTONNESSES]	w aa n t ah n s ah n z
+2	[WANTONS]	w ao n t ah n z
+2	[WANTS]	w aa n t s
+2	[WANY]	w aa n iy
+2	[WAP]	w ae p
+2	[WAPENTAKE]	w aa p ah n t ey k
+2	[WAPENTAKES]	w ey p t ah n t ey k s
+2	[WAPITI]	w ah p iy t iy
+2	[WAPITIS]	w aa p iy t ah s
+2	[WAPPED]	w aa p t
+2	[WAPPENSCHAWING]	w aa p ah n sh uw p ih ng
+2	[WAPPENSCHAWINGS]	w aa p ah n sh w ey z ih ng
+2	[WAPPING]	w aa p ih ng
+2	[WAPS]	w aa p s
+2	[WAR]	w ao r
+2	[WARBIRD]	w ao r b er d
+2	[WARBIRDS]	w ao r b er d z
+2	[WARBLE]	w ao r b ah l
+2	[WARBLED]	w ao r b ah l d
+2	[WARBLER]	w ao r b l er
+2	[WARBLERS]	w ao r b l er z
+2	[WARBLES]	w ao r b ah l z
+2	[WARBLIER]	w ao r b l iy er
+2	[WARBLIEST]	w ao r b ah l ih s t iy
+2	[WARBLING]	w ao r b ah l ih ng
+2	[WARBLY]	w ao r b l iy
+2	[WARBONNET]	w ao r b ah n t
+2	[WARBONNETS]	w ao r b ah n t s
+2	[WARCRAFT]	w ao r k r ae f t
+2	[WARCRAFTS]	w ao r k ae f t s
+2	[WARD]	w ao r d
+2	[WARDED]	w ao r d ih d
+2	[WARDEN]	w ao r d ah n
+2	[WARDENRIES]	w ao r d er n iy z
+2	[WARDENRY]	w ao r d er n iy
+2	[WARDENS]	w ao r d ah n z
+2	[WARDENSHIP]	w ao r d ah n sh ih p
+2	[WARDENSHIPS]	w ao r d ah n sh ih p s
+2	[WARDER]	w ao r d er
+2	[WARDERS]	w ao r d er z
+2	[WARDING]	w ao r d ih ng
+2	[WARDLESS]	w ao r d l ah s
+2	[WARDRESS]	w ao d r ih s
+2	[WARDRESSES]	w ao d r ih s ih z
+2	[WARDROBE]	w ao r d r ow b
+2	[WARDROBED]	w ao r d r ow d
+2	[WARDROBES]	w ao r d r ow b z
+2	[WARDROBING]	w ao r d r aa g ih ng
+2	[WARDROOM]	w ao d r uh m
+2	[WARDROOMS]	w ao d r uh m z
+2	[WARDS]	w ao r d z
+2	[WARDSHIP]	w ao r d sh ih p
+2	[WARDSHIPS]	w ao r d sh ih p s
+2	[WARE]	w eh r
+2	[WARED]	w eh r d
+2	[WAREHOUSE]	w eh r hh aw s
+2	[WAREHOUSED]	w eh r hh aw z d
+2	[WAREHOUSEMAN]	w eh r hh aw z m ah n t
+2	[WAREHOUSEMEN]	w eh r hh aw z m ah n
+2	[WAREHOUSER]	w eh r hh aw z er
+2	[WAREHOUSERS]	w eh r hh aw z er z
+2	[WAREHOUSES]	w eh r hh aw z ih z
+2	[WAREHOUSING]	w eh r hh aw z ih ng
+2	[WAREROOM]	w ao r er ah m
+2	[WAREROOMS]	w er r iy ah m z
+2	[WARES]	w eh r z
+2	[WAREZ]	w eh r z
+2	[WAREZES]	w eh r ah z ih z
+2	[WARFARE]	w ao r f eh r
+2	[WARFARES]	w ao r f eh r z
+2	[WARFARIN]	w ao f ah r ih n
+2	[WARFARINS]	w ao r f eh r ah n z
+2	[WARGAME]	w ao r g ah m
+2	[WARGAMED]	w ao r g ah m d
+2	[WARGAMER]	w ao r g ah m er
+2	[WARGAMERS]	w ao r g ah m er z
+2	[WARGAMES]	w ao r g ah m z
+2	[WARGAMING]	w ao r g ah m ih ng
+2	[WARGAMINGS]	w ao r g ah m ih ng z
+2	[WARHEAD]	w ao r hh eh d
+2	[WARHEADS]	w ao r hh eh d z
+2	[WARHORSE]	w ao hh ao s
+2	[WARHORSES]	w ao hh ao s ih z
+2	[WARIER]	w eh ah r iy ah
+2	[WARIEST]	w eh ah r iy s t
+2	[WARILY]	w eh r ah l iy
+2	[WARINESS]	w eh r iy n ih s
+2	[WARINESSES]	w eh r ih n ah s ah z
+2	[WARING]	w eh r ih ng
+2	[WARISON]	w aa r ih s ah n
+2	[WARISONS]	w eh r ih s ah n z
+2	[WARK]	w ao r k
+2	[WARKED]	w ao r k t
+2	[WARKING]	w ao r k ih ng
+2	[WARKS]	w ao r k s
+2	[WARLESS]	w ao r l ah s
+2	[WARLIKE]	w ao r l ay k
+2	[WARLOCK]	w ao r l ao k
+2	[WARLOCKS]	w ao r l ao k s
+2	[WARLORD]	w ao r l ao r d
+2	[WARLORDISM]	w ao r l ao r d ih m z
+2	[WARLORDISMS]	w ao r l ao r d ih m z
+2	[WARLORDS]	w ao r l ao r d z
+2	[WARM]	w ao r m
+2	[WARMAKER]	w ao r m ey k er
+2	[WARMAKERS]	w ao r m ey k er z
+2	[WARMED]	w ao r m d
+2	[WARMER]	w ao r m er
+2	[WARMERS]	w ao m ah z
+2	[WARMEST]	w ao r m ah s t
+2	[WARMHEARTED]	w ao r m hh aa r t ih d
+2	[WARMHEARTEDNESS]	w ao r m hh ao th r ah d n ah s t
+2	[WARMING]	w ao r m ih ng
+2	[WARMINGS]	w ao r m ih ng z
+2	[WARMISH]	w ao r m ih sh
+2	[WARMLY]	w ao r m l iy
+2	[WARMNESS]	w ao r m n ah s
+2	[WARMNESSES]	w ao r m n ah s ah s
+2	[WARMONGER]	w ao r m aa ng g er
+2	[WARMONGERING]	w ao r m aa ng g er ih ng
+2	[WARMONGERINGS]	w ao r m ah n jh ao r ih ng z
+2	[WARMONGERS]	w ao m ah ng g ah z
+2	[WARMOUTH]	w ao r m aw th
+2	[WARMOUTHS]	w ao r m aw th s
+2	[WARMS]	w ao r m z
+2	[WARMTH]	w ao r m th
+2	[WARMTHS]	w ao r m th s
+2	[WARMUP]	w ao r m ah p
+2	[WARMUPS]	w ao r m ah p s
+2	[WARN]	w ao r n
+2	[WARNED]	w ao r n d
+2	[WARNER]	w ao r n er
+2	[WARNERS]	w ao r n er z
+2	[WARNING]	w ao r n ih ng
+2	[WARNINGLY]	w ao r n ih ng l iy
+2	[WARNINGS]	w ao r n ih ng z
+2	[WARNS]	w ao r n z
+2	[WARP]	w ao r p
+2	[WARPAGE]	w ao r p ih jh
+2	[WARPAGES]	w ao r p ih jh ih z
+2	[WARPAINT]	w ao p ey n t
+2	[WARPAINTS]	w ao r p ah n t s
+2	[WARPATH]	w ao r p ae th
+2	[WARPATHS]	w ao p aa dh z
+2	[WARPED]	w ao r p t
+2	[WARPER]	w ao r p er
+2	[WARPERS]	w ao r p er z
+2	[WARPING]	w ao r p ih ng
+2	[WARPLANE]	w ao r p l ey n
+2	[WARPLANES]	w ao r p l ey n z
+2	[WARPOWER]	w ao r p aw er
+2	[WARPOWERS]	w ao r p aw er z
+2	[WARPS]	w ao r p s
+2	[WARPWISE]	w ao r p w ay z
+2	[WARRAGAL]	w ao r ah g ah l
+2	[WARRAGALS]	w ao r ah g ah l z
+2	[WARRANT]	w ao r ah n t
+2	[WARRANTABILITY]	w aa r ah n t ae b ih t ah l ih t iy
+2	[WARRANTABLE]	w ao r ah n t ah b ah l
+2	[WARRANTABLENESS]	w ao r ah n t ah b ah n ah l z
+2	[WARRANTABLY]	w ao r ah n t ah b l iy
+2	[WARRANTED]	w ao r ah n t ih d
+2	[WARRANTEE]	w ao r ah n t iy
+2	[WARRANTEES]	w ao r ah n t iy z
+2	[WARRANTER]	w ao r ah n t er
+2	[WARRANTERS]	w ao r ah n t er z
+2	[WARRANTIED]	w ao r ah t n ay d
+2	[WARRANTIES]	w ao r ah n t iy z
+2	[WARRANTING]	w ao r ah n t ih ng
+2	[WARRANTLESS]	w ao r ah n t l ah s
+2	[WARRANTOR]	w ao r ah n t ao r
+2	[WARRANTORS]	w ao r ah n t ao z
+2	[WARRANTS]	w ao r ah n t s
+2	[WARRANTY]	w ao r ah n t iy
+2	[WARRANTYING]	w ao r ah n t ay ih ng
+2	[WARRED]	w ao d
+2	[WARREN]	w ao r ah n
+2	[WARRENER]	w aa r ah n ah
+2	[WARRENERS]	w ao r ah n er z
+2	[WARRENS]	w ao r ah n z
+2	[WARRIGAL]	w ao r ah g ah l
+2	[WARRIGALS]	w ao r ah g ah l z
+2	[WARRING]	w ao r ih ng
+2	[WARRIOR]	w ao r iy er
+2	[WARRIORS]	w ao r iy er z
+2	[WARS]	w ao r z
+2	[WARSAW]	w ao r s ao
+2	[WARSAWS]	w ao r s ao z
+2	[WARSHIP]	w ao r sh ih p
+2	[WARSHIPS]	w ao r sh ih p s
+2	[WARSLE]	w ao r s ah l
+2	[WARSLED]	w ao r s l d
+2	[WARSLER]	w ao r s l er
+2	[WARSLERS]	w ao r s l er z
+2	[WARSLES]	w ao r s ah l z
+2	[WARSLING]	w ao r s l ih ng
+2	[WARSTLE]	w ao r s t ah l
+2	[WARSTLED]	w ao r s t ah l d
+2	[WARSTLER]	w ao r s t l er
+2	[WARSTLERS]	w ao r s t l er z
+2	[WARSTLES]	w ao r s t ah l z
+2	[WARSTLING]	w ao r s t l ih ng
+2	[WART]	w ao r t
+2	[WARTED]	w ao r t ih d
+2	[WARTHOG]	w ao t hh aa g
+2	[WARTHOGS]	w ao t hh ao g z
+2	[WARTIER]	w ao r t iy ah
+2	[WARTIEST]	w ao r t iy s t
+2	[WARTIME]	w ao r t ay m
+2	[WARTIMES]	w ao r t ay m z
+2	[WARTLESS]	w ao r t l ah s
+2	[WARTLIKE]	w ao r t l ay k
+2	[WARTS]	w ao r t s
+2	[WARTY]	w ao t iy
+2	[WARWORK]	w ao r w er k
+2	[WARWORKS]	w ao r w er k s
+2	[WARWORN]	w ao r w er n
+2	[WARY]	w eh r iy
+2	[WAS]	w aa z
+2	[WASABI]	w ah s aa b iy
+2	[WASABIS]	w ah s aa b iy z
+2	[WASH]	w aa sh
+2	[WASHABILITIES]	w aa sh ah b ah l ih t iy z
+2	[WASHABILITY]	w aa sh ah b ih l ih t iy
+2	[WASHABLE]	w aa sh ah b ah l
+2	[WASHABLES]	w aa sh ah b ah l z
+2	[WASHATERIA]	w aa sh ah w eh t iy ah
+2	[WASHATERIAS]	w aa sh ah w eh t iy ah z
+2	[WASHBAG]	w ao sh b ae g
+2	[WASHBAGS]	w aa sh b ae g z
+2	[WASHBASIN]	w aa sh b ey s ah n
+2	[WASHBASINS]	w ao sh b ey s n z
+2	[WASHBOARD]	w aa sh b ao r d
+2	[WASHBOARDS]	w ao sh b ao d z
+2	[WASHBOWL]	w aa sh b ow l
+2	[WASHBOWLS]	w ao sh b ow l z
+2	[WASHCLOTH]	w aa sh k l ao th
+2	[WASHCLOTHS]	w ao sh k l ao th s
+2	[WASHDAY]	w ao sh d ey
+2	[WASHDAYS]	w ao sh d ey z
+2	[WASHED]	w aa sh t
+2	[WASHER]	w aa sh er
+2	[WASHERLESS]	w aa sh er l ah s
+2	[WASHERMAN]	w aa sh er m ah n
+2	[WASHERMEN]	w aa sh er m ah n
+2	[WASHERS]	w aa sh er z
+2	[WASHERWOMAN]	w ao sh ah w uh m ah n
+2	[WASHERWOMEN]	w ao sh ah w ih m ih n
+2	[WASHES]	w aa sh ih z
+2	[WASHETERIA]	w aa sh ah t ih r iy ah
+2	[WASHETERIAS]	w aa sh ah t ih r iy ah z
+2	[WASHHOUSE]	w aa sh ah sh ah s
+2	[WASHHOUSES]	w aa sh ah s ah z
+2	[WASHIER]	w aa sh iy er
+2	[WASHIEST]	w aa sh iy ah s t
+2	[WASHINESS]	w aa sh ah n z ih z
+2	[WASHINESSES]	w aa sh ah n s ah s
+2	[WASHING]	w aa sh ih ng
+2	[WASHINGS]	w aa sh ih ng z
+2	[WASHOUT]	w aa sh aw t
+2	[WASHOUTS]	w aa sh aw t s
+2	[WASHRAG]	w aa sh er ae g
+2	[WASHRAGS]	w aa sh er z
+2	[WASHROOM]	w aa sh r uw m
+2	[WASHROOMS]	w ao sh r uw m z
+2	[WASHSTAND]	w ao sh s t ae n d
+2	[WASHSTANDS]	w ao sh s t ae n d z
+2	[WASHTUB]	w aa sh t ah b
+2	[WASHTUBS]	w ao sh t ah b z
+2	[WASHUP]	w aa sh ah p
+2	[WASHUPS]	w aa sh ah p s
+2	[WASHWOMAN]	w aa sh uw m ah n
+2	[WASHWOMEN]	w aa sh uw m ah n
+2	[WASHY]	w aa sh iy
+2	[WASP]	w aa s p
+2	[WASPIER]	w aa s p iy er
+2	[WASPIEST]	w aa s p ih s ah t
+2	[WASPILY]	w aa s p ah l iy
+2	[WASPINESS]	w ao s p ah n s ah z
+2	[WASPINESSES]	w aa s p ih n s ah n z
+2	[WASPISH]	w aa s p ih sh
+2	[WASPISHLY]	w aa s p ih sh l iy
+2	[WASPISHNESS]	w ao s p ih sh n ah s
+2	[WASPISHNESSES]	w ao s p ih sh n ah s
+2	[WASPLIKE]	w aa s p l ih k
+2	[WASPS]	w aa s p s
+2	[WASPY]	w aa s p iy
+2	[WASSAIL]	w aa s ey l
+2	[WASSAILED]	w ao s t ey l d
+2	[WASSAILER]	w ao s t ey l er
+2	[WASSAILERS]	w ao s t ey l er z
+2	[WASSAILING]	w ao s ah l ey jh ih n
+2	[WASSAILS]	w ao s ey l z
+2	[WAST]	w aa s t
+2	[WASTABLE]	w ao s t ah b ah l
+2	[WASTAGE]	w ey s t ih jh
+2	[WASTAGES]	w aa s t ah jh ah z
+2	[WASTE]	w ey s t
+2	[WASTEBASKET]	w ey s t b ae s k ah t
+2	[WASTEBASKETS]	w ey s t b ae s k ah t s
+2	[WASTED]	w ey s t ih d
+2	[WASTEFUL]	w ey s t f ah l
+2	[WASTEFULLY]	w ey s t f ah l iy
+2	[WASTEFULNESS]	w ey s t f ah l n ah s
+2	[WASTEFULNESSES]	w ey s t f ah l n s ih n z
+2	[WASTELAND]	w ey s t l ae n d
+2	[WASTELANDS]	w ey s t l ae n d z
+2	[WASTELOT]	w ey s t l aa t
+2	[WASTELOTS]	w ey s t ah l t s
+2	[WASTEPAPER]	w ey s t p ey p er
+2	[WASTEPAPERS]	w ey s t p ey p er z
+2	[WASTER]	w ey s t er
+2	[WASTERIE]	w ao s t er iy
+2	[WASTERIES]	w ao s t er iy z
+2	[WASTERS]	w ey s t er z
+2	[WASTERY]	w ey s t er iy
+2	[WASTES]	w ey s t s
+2	[WASTEWATER]	w ey s t w ao t er
+2	[WASTEWATERS]	w ey s t w ao t er z
+2	[WASTEWAY]	w ey s t w ey
+2	[WASTEWAYS]	w ey s t w ey z
+2	[WASTING]	w ey s t ih ng
+2	[WASTINGLY]	w ey s t ih ng l iy
+2	[WASTREL]	w ey s t r ah l
+2	[WASTRELS]	w ey s t r ah l z
+2	[WASTRIE]	w aa s t r iy
+2	[WASTRIES]	w ao s t r iy z
+2	[WASTRY]	w ey s t r iy
+2	[WASTS]	w aa s t s
+2	[WAT]	w ao t
+2	[WATAP]	w aa t ah p ae f
+2	[WATAPE]	w aa t ah p ey
+2	[WATAPES]	w aa t ah p ey s
+2	[WATAPS]	w aa t ae p s
+2	[WATCH]	w aa ch
+2	[WATCHA]	w aa ch ah
+2	[WATCHABLE]	w aa ch ah b ah l
+2	[WATCHABLES]	w ao ch ah b ah l z
+2	[WATCHBAND]	w aa ch b ae n d
+2	[WATCHBANDS]	w aa ch b ae n d z
+2	[WATCHCASE]	w aa ch k ey s
+2	[WATCHCASES]	w ao ch ch eh s k s
+2	[WATCHCRIES]	w aa ch k r iy z
+2	[WATCHCRY]	w aa ch k r iy
+2	[WATCHDOG]	w aa ch d ao g
+2	[WATCHDOGGED]	w aa ch t aa g d
+2	[WATCHDOGGING]	w aa ch d ao g ih ng
+2	[WATCHDOGS]	w aa ch d ao g z
+2	[WATCHED]	w aa ch t
+2	[WATCHER]	w aa ch er
+2	[WATCHERS]	w aa ch er z
+2	[WATCHES]	w aa ch ah z
+2	[WATCHEYE]	w aa ch iy
+2	[WATCHEYES]	w aa ch iy z
+2	[WATCHFUL]	w aa ch f ah l
+2	[WATCHFULLY]	w ao ch f ah l ih
+2	[WATCHFULNESS]	w ao ch f ah l n ah s
+2	[WATCHFULNESSES]	w aa ch f ah l n z ah n z
+2	[WATCHING]	w aa ch ih ng
+2	[WATCHKEEPER]	w aa k ch iy p er
+2	[WATCHKEEPERS]	w aa k ch iy p er z
+2	[WATCHKEEPING]	w aa ch k iy p ih ng
+2	[WATCHKEEPINGS]	w aa ch k iy p ih ng z
+2	[WATCHMAKER]	w ao ch m ey k ah
+2	[WATCHMAKERS]	w ao ch m ey k ah z
+2	[WATCHMAKING]	w ao ch m ey k ih ng
+2	[WATCHMAKINGS]	w ao ch m ey k ih ng z
+2	[WATCHMAN]	w aa ch m ah n
+2	[WATCHMEN]	w aa ch m eh n
+2	[WATCHOUT]	w aa ch aw t
+2	[WATCHOUTS]	w aa ch aw t s
+2	[WATCHSPRING]	w aa t s k r ih p
+2	[WATCHSPRINGS]	w aa t s k r ih p ih ng z
+2	[WATCHTOWER]	w ao ch t aw ah r
+2	[WATCHTOWERS]	w ao ch t aw ah z
+2	[WATCHWORD]	w aa ch w er d
+2	[WATCHWORDS]	w aa ch w er d z
+2	[WATER]	w ao t er
+2	[WATERAGE]	w ao t er ih jh
+2	[WATERAGES]	w ao t er ah jh ah z
+2	[WATERBED]	w ao t er b eh d
+2	[WATERBEDS]	w ao t er b eh d z
+2	[WATERBIRD]	w ao t ah b er d
+2	[WATERBIRDS]	w ao t ah b er d z
+2	[WATERBOARDING]	w ao t er b ao r d ih ng
+2	[WATERBOARDINGS]	w ao t er b ao r d ih ng z
+2	[WATERBORNE]	w ao t er b ao r n
+2	[WATERBUCK]	w ao t er b ah k
+2	[WATERBUCKS]	w ao t er b ah k s
+2	[WATERBUS]	w ao t er b ah s
+2	[WATERBUSES]	w ao t er b ah s ih z
+2	[WATERBUSSES]	w ao t er b ah s ah s
+2	[WATERCOLOR]	w ao t er k ah l er
+2	[WATERCOLORIST]	w ao t er k ah l v ey ch er z
+2	[WATERCOLORISTS]	w ao t er k ah l eh k s t er z
+2	[WATERCOLORS]	w ao t er k ah l er z
+2	[WATERCOLOUR]	w ao t er k ah l er
+2	[WATERCOLOURIST]	w ao t ah k ah l ah r ih s t
+2	[WATERCOLOURISTS]	w ao t ah k ah l ah r ih s t s
+2	[WATERCOLOURS]	w ao t ah k ah l ah z
+2	[WATERCOOLER]	w ao t er k w ah l aa r
+2	[WATERCOOLERS]	w ao t er k w aa l er z
+2	[WATERCOURSE]	w ao t ah k ao s
+2	[WATERCOURSES]	w ao t ah k ao s ih z
+2	[WATERCRAFT]	w ao t er k r ae f t
+2	[WATERCRAFTS]	w ao t r ah k r ae f t s
+2	[WATERCRESS]	w ao t er k r eh s
+2	[WATERCRESSES]	w ao t er k r eh s ih s
+2	[WATERDOG]	w ao t er d ao g
+2	[WATERDOGS]	w ao t er d ao g z
+2	[WATERED]	w ao t er d
+2	[WATERER]	w ao t er er
+2	[WATERERS]	w ao t er er z
+2	[WATERFALL]	w ao t er f ao l
+2	[WATERFALLS]	w ao t er f ao l z
+2	[WATERFLOOD]	w ao t er f l uh d
+2	[WATERFLOODED]	w ao t er f l aw d ih d
+2	[WATERFLOODING]	w ao t er f l aw d ih ng
+2	[WATERFLOODS]	w ao t er f l aw d z
+2	[WATERFOWL]	w ao t er f aw l
+2	[WATERFOWLER]	w ao t er f aw l er
+2	[WATERFOWLERS]	w ao t er f aw l er z
+2	[WATERFOWLING]	w ao t er f ow l w ih ng
+2	[WATERFOWLINGS]	w ao t er f ow l w ah n s ih ng
+2	[WATERFOWLS]	w ao t ah f aw l z
+2	[WATERFRONT]	w ao t er f r ah n t
+2	[WATERFRONTS]	w ao t er f r ah n t s
+2	[WATERGATE]	w ao t er g ey t
+2	[WATERGATES]	w ao t er g ey t s
+2	[WATERGLASS]	w ao t er g l ah s
+2	[WATERGLASSES]	w ao t er g l ae s ih z
+2	[WATERHEAD]	w ao t er hh eh d
+2	[WATERHEADS]	w ao t er hh eh d z
+2	[WATERHEN]	w ao t ah hh eh n
+2	[WATERHENS]	w ao t ah hh eh n z
+2	[WATERIER]	w ao t ah r ih ah r
+2	[WATERIEST]	w ao t ah r ih ih s t
+2	[WATERILY]	w ao t ah r ih l iy
+2	[WATERINESS]	w ao t er ay n z
+2	[WATERINESSES]	w ao t er ah n s iy n z
+2	[WATERING]	w ao t er ih ng
+2	[WATERINGS]	w aa t ah ih ng z
+2	[WATERISH]	w ao t er ih sh
+2	[WATERISHNESS]	w ao t er ih sh n ah s
+2	[WATERISHNESSES]	w ao t er ih sh n ah s
+2	[WATERJET]	w ao t er jh eh t
+2	[WATERJETS]	w ao t er t y uw z
+2	[WATERLEAF]	w ao t er l iy f
+2	[WATERLEAFS]	w ao t er l iy f s
+2	[WATERLEAVES]	w ao t er l iy v z
+2	[WATERLESS]	w ao t ah l ah s
+2	[WATERLESSNESS]	w ao t er l eh s n ah s
+2	[WATERLESSNESSES]	w ao t er l eh s n ah s
+2	[WATERLILIES]	w ao t er l ay z ah
+2	[WATERLILY]	w ao t er l ay l
+2	[WATERLINE]	w ao t ah l ay n
+2	[WATERLINES]	w ao t er l ay n z
+2	[WATERLOG]	w ao t er l aa g
+2	[WATERLOGGED]	w ao t er l aa g d
+2	[WATERLOGGING]	w ao t er l aa jh ih ng
+2	[WATERLOGGINGS]	w ao t er l ao jh ih ng z
+2	[WATERLOGS]	w ao t er l aa g z
+2	[WATERLOO]	w ao t er l uw
+2	[WATERLOOS]	w ao t er l aw z
+2	[WATERMAN]	w ao t er m ah n
+2	[WATERMANSHIP]	w ao t er m ae n sh ih p
+2	[WATERMANSHIPS]	w ao t er m ae n sh ih p s
+2	[WATERMARK]	w ao t er m aa r k
+2	[WATERMARKED]	w ao t er m aa r k t
+2	[WATERMARKING]	w ao t er m aa r k ih ng
+2	[WATERMARKS]	w ao t er m aa r k s
+2	[WATERMELON]	w ao t er m eh l ah n
+2	[WATERMELONS]	w ao t er m eh l ah n z
+2	[WATERMEN]	w ao t er m ah n
+2	[WATERPOWER]	w ao t er p aw er
+2	[WATERPOWERS]	w ao t er p aw er z
+2	[WATERPROOF]	w ao t er p r uw f
+2	[WATERPROOFED]	w ao t ah p r uw f t
+2	[WATERPROOFER]	w ao t er p ao r f er
+2	[WATERPROOFERS]	w ao t er p ao r f er z
+2	[WATERPROOFING]	w ao t er p r uw f ih ng
+2	[WATERPROOFINGS]	w ao t er p r uw f ih ng z
+2	[WATERPROOFNESS]	w ao t er f r uw p n er z
+2	[WATERPROOFS]	w ao t ah p r uw f s
+2	[WATERS]	w ao t er z
+2	[WATERSCAPE]	w ao t er s t ey p
+2	[WATERSCAPES]	w ao t er s t ey p s
+2	[WATERSHED]	w ao t er sh eh d
+2	[WATERSHEDS]	w ao t er sh eh d z
+2	[WATERSIDE]	w ao t ah s ay d
+2	[WATERSIDES]	w ao t ah s ay d z
+2	[WATERSKI]	w ah t er s k iy
+2	[WATERSKIING]	w ao t er s ih k ih ng
+2	[WATERSKIINGS]	w ao t er s ih k ih ng z
+2	[WATERSKIS]	w ao t er s ih k s
+2	[WATERSLIDE]	w ao t s l er d ay l
+2	[WATERSLIDES]	w ao t er s l ay d z
+2	[WATERSPOUT]	w ao t ah s p aw t
+2	[WATERSPOUTS]	w ao t ah s p aw t s
+2	[WATERTHRUSH]	w aa t er th r uw z
+2	[WATERTHRUSHES]	w ao t er th r ah s
+2	[WATERTIGHT]	w ao t er t ay t
+2	[WATERTIGHTNESS]	w ao t er t ah n t ih n z
+2	[WATERWAY]	w ao t er w ey
+2	[WATERWAYS]	w ao t er w ey z
+2	[WATERWEED]	w ao t er w ey d
+2	[WATERWEEDS]	w ao t er w eh d z
+2	[WATERWHEEL]	w ao t er w eh l
+2	[WATERWHEELS]	w ao t er w eh l z
+2	[WATERWORK]	w ao t er w er k
+2	[WATERWORKS]	w ao t er w er k s
+2	[WATERWORN]	w ao t er w er n
+2	[WATERY]	w ao t er iy
+2	[WATERZOOI]	v aa t ah z oy
+2	[WATERZOOIS]	w ao t er z w aa
+2	[WATS]	w aa t z
+2	[WATT]	w aa t
+2	[WATTAGE]	w aa t ah jh
+2	[WATTAGES]	w ao t ih jh ih z
+2	[WATTAPE]	w aa t ah p ey
+2	[WATTAPES]	w aa t ah p ey s
+2	[WATTER]	w ay t er
+2	[WATTEST]	w aa t ah s t
+2	[WATTHOUR]	w ao t hh aw r
+2	[WATTHOURS]	w ao t hh aw r z
+2	[WATTLE]	w aa t ah l
+2	[WATTLEBIRD]	w aa t ah l b er d
+2	[WATTLEBIRDS]	w ao t ah l b r ih jh d
+2	[WATTLED]	w aa t ah l d
+2	[WATTLES]	w aa t ah l z
+2	[WATTLESS]	w aa t l ah s
+2	[WATTLING]	w aa t ah l ih ng
+2	[WATTMETER]	w aa t m eh t er
+2	[WATTMETERS]	w aa t m eh t er z
+2	[WATTS]	w aa t s
+2	[WAUCHT]	w ao ch
+2	[WAUCHTED]	w ao k t ah d
+2	[WAUCHTING]	w ao k t ih ng
+2	[WAUCHTS]	w ao k t s
+2	[WAUGH]	w ao
+2	[WAUGHT]	w ao t
+2	[WAUGHTED]	w ao t ih d
+2	[WAUGHTING]	w ao t ih ng
+2	[WAUGHTS]	w ao t s
+2	[WAUK]	w ao k
+2	[WAUKED]	w ao k t
+2	[WAUKING]	w ao k ih ng
+2	[WAUKS]	w ao k s
+2	[WAUL]	w ao l
+2	[WAULED]	w ao l d
+2	[WAULING]	w ao l ih ng
+2	[WAULS]	w ao l z
+2	[WAUR]	w ao r
+2	[WAVE]	w ey v
+2	[WAVEBAND]	w ey v ah b ae n d
+2	[WAVEBANDS]	w ey v ah b ae n d z
+2	[WAVED]	w ey v d
+2	[WAVEFORM]	w ey v f ao r m
+2	[WAVEFORMS]	w ey v f ao r m z
+2	[WAVEFRONT]	w ey v f r ah n t
+2	[WAVEFRONTS]	w ey v er f ae n t s
+2	[WAVEGUIDE]	w ey v g w ey d
+2	[WAVEGUIDES]	w ey v g w ey d z
+2	[WAVELENGTH]	w ey v l eh ng th
+2	[WAVELENGTHS]	w ey v l eh ng th s
+2	[WAVELESS]	w ey v l ah s
+2	[WAVELESSLY]	w ey v l ah s l iy
+2	[WAVELET]	w ey v l eh t
+2	[WAVELETS]	w ey v l ah t s
+2	[WAVELIKE]	w ey v l ey v
+2	[WAVELLITE]	w ey v l ih t
+2	[WAVELLITES]	w ey v l ah t s
+2	[WAVENUMBER]	w ey v ah n b ah m er
+2	[WAVENUMBERS]	w ey v ah n ao m b er z
+2	[WAVEOFF]	w ey v f uh d
+2	[WAVEOFFS]	w ey v f uh d z
+2	[WAVER]	w ey v er
+2	[WAVERED]	w ey v er d
+2	[WAVERER]	w ey v ah r ah r
+2	[WAVERERS]	w ey v ah r ah z
+2	[WAVERIER]	w ey v er iy er
+2	[WAVERIEST]	w ey v er ih s t
+2	[WAVERING]	w ey v er ih ng
+2	[WAVERINGLY]	w ey v er ih ng l iy
+2	[WAVERS]	w ey v ah z
+2	[WAVERY]	w ey v er iy
+2	[WAVES]	w ey v z
+2	[WAVESHAPE]	w ey v sh ey p
+2	[WAVESHAPES]	w ey v ah sh ey p s
+2	[WAVEY]	w ey v iy
+2	[WAVEYS]	w ey v iy z
+2	[WAVICLE]	w ey v ih k l
+2	[WAVICLES]	w aa v ah k ah l z
+2	[WAVIER]	w ey v ih ah r
+2	[WAVIES]	w ey v iy z
+2	[WAVIEST]	w ey v ih ih s t
+2	[WAVILY]	w aa v ah l iy
+2	[WAVINESS]	w ey v ah n ih s
+2	[WAVINESSES]	w ey v ah n ah s ah z
+2	[WAVING]	w ey v ih ng
+2	[WAVY]	w ey v iy
+2	[WAW]	w ao
+2	[WAWL]	w ao l
+2	[WAWLED]	w ao l d
+2	[WAWLING]	w ao l ih ng
+2	[WAWLS]	w ao l z
+2	[WAWS]	w ao z
+2	[WAX]	w ae k s
+2	[WAXABLE]	w aa k s ah b ah l
+2	[WAXBERRIES]	w ao k s b er iy z
+2	[WAXBERRY]	w ae k s b iy r iy
+2	[WAXBILL]	w ae k s b ih l
+2	[WAXBILLS]	w aa k s b ah l z
+2	[WAXED]	w ae k s t
+2	[WAXEN]	w ae k s ah n
+2	[WAXER]	w ae k s er
+2	[WAXERS]	w ae k s er z
+2	[WAXES]	w ae k s ih z
+2	[WAXIER]	w ae k s iy ah r
+2	[WAXIEST]	w ae k s ih ih s t
+2	[WAXILY]	w ae k s ah s l iy
+2	[WAXINESS]	w ae k s iy n ah s
+2	[WAXINESSES]	w ae k s ah n s iy z
+2	[WAXING]	w ae k s ih ng
+2	[WAXINGS]	w ae k s ih ng z
+2	[WAXLIKE]	w ae k s l ay k
+2	[WAXPLANT]	w aa k s p l ae n t
+2	[WAXPLANTS]	w aa k s p l ae n t s
+2	[WAXWEED]	w ae k s w ey d
+2	[WAXWEEDS]	w ae k s w iy d z
+2	[WAXWING]	w ae k s w ih ng
+2	[WAXWINGS]	w ae k s w ih ng z
+2	[WAXWORK]	w ae k s w er k
+2	[WAXWORKER]	w ae k s w er k
+2	[WAXWORKERS]	w aa k s w er k s er z
+2	[WAXWORKS]	w ae k s w er k s
+2	[WAXWORM]	w ae k s w er m
+2	[WAXWORMS]	w aa k s w er m z
+2	[WAXY]	w ae k s iy
+2	[WAY]	w ey
+2	[WAYANG]	w aa y aa ng
+2	[WAYANGS]	w ey ah ng z
+2	[WAYBACK]	w ey b ae k
+2	[WAYBACKS]	w ey b ae k s
+2	[WAYBILL]	w ey b ih l
+2	[WAYBILLS]	w ey b ih l z
+2	[WAYFARER]	w ey f eh ah r ah
+2	[WAYFARERS]	w ey f eh r ah z
+2	[WAYFARING]	w ey f eh r r ih ng
+2	[WAYFARINGS]	w ey f er ey s ih ng
+2	[WAYGOING]	w ey g w ih ng
+2	[WAYGOINGS]	w ey g ow ih ng z
+2	[WAYLAID]	w ey l ey d
+2	[WAYLAY]	w ey l ey
+2	[WAYLAYER]	w ey l ey ah
+2	[WAYLAYERS]	w ey l ey er z
+2	[WAYLAYING]	w ey l ey ih ng
+2	[WAYLAYS]	w ey l ey z
+2	[WAYLESS]	w ey l ah s
+2	[WAYMARK]	w ey m aa r k
+2	[WAYMARKS]	w ey m aa r k s
+2	[WAYPOINT]	w ey p oy n t
+2	[WAYPOINTS]	w ey p oy n t s
+2	[WAYS]	w ey z
+2	[WAYSIDE]	w ey s ay d
+2	[WAYSIDES]	w ey s ay d z
+2	[WAYWARD]	w ey w er d
+2	[WAYWARDLY]	w ey w er d l iy
+2	[WAYWARDNESS]	w ey w ah d n ah s
+2	[WAYWARDNESSES]	w ey w er d iy n s ah z
+2	[WAYWORN]	w ey w ao n
+2	[WAZOO]	w ae z uw
+2	[WAZOOS]	w aa z ow s
+2	[WE]	w iy
+2	[WEAK]	w iy k
+2	[WEAKEN]	w iy k ah n
+2	[WEAKENED]	w iy k ah n d
+2	[WEAKENER]	w iy k ah n er
+2	[WEAKENERS]	w iy k eh n er z
+2	[WEAKENING]	w iy k ah n ih ng
+2	[WEAKENS]	w iy k ah n z
+2	[WEAKER]	w iy k er
+2	[WEAKEST]	w iy k ah s t
+2	[WEAKFISH]	w iy k f ih sh
+2	[WEAKFISHES]	w iy k sh f ih sh
+2	[WEAKHEARTED]	w iy k hh aa r t ih d
+2	[WEAKISH]	w iy k ih sh
+2	[WEAKISHLY]	w iy k ih sh l iy
+2	[WEAKLIER]	w iy k l ih ah r
+2	[WEAKLIEST]	w iy k l ih ih s t
+2	[WEAKLINESS]	w iy k l ay n z
+2	[WEAKLINESSES]	w iy k l ah n iy z ah n
+2	[WEAKLING]	w iy k l ih ng
+2	[WEAKLINGS]	w iy k l ih ng z
+2	[WEAKLY]	w iy k l iy
+2	[WEAKNESS]	w iy k n ah s
+2	[WEAKNESSES]	w iy k n ah s ah z
+2	[WEAKON]	w iy k ah n
+2	[WEAKONS]	w iy k ah n z
+2	[WEAKSIDE]	w iy k s ay d
+2	[WEAKSIDES]	w iy k s ay z d
+2	[WEAL]	w iy l
+2	[WEALD]	w iy l d
+2	[WEALDS]	w iy l d z
+2	[WEALS]	w iy l z
+2	[WEALTH]	w eh l th
+2	[WEALTHIER]	w eh l th iy er
+2	[WEALTHIEST]	w eh l th iy ah s t
+2	[WEALTHILY]	w eh l th ih l ih
+2	[WEALTHINESS]	w eh l th ah n ah s
+2	[WEALTHINESSES]	w eh l th ah n s iy n z
+2	[WEALTHS]	w eh l th s
+2	[WEALTHY]	w eh l th iy
+2	[WEAN]	w iy n
+2	[WEANED]	w iy n d
+2	[WEANER]	w iy n er
+2	[WEANERS]	w iy n er z
+2	[WEANING]	w iy n ih ng
+2	[WEANLING]	w iy n l ih ng
+2	[WEANLINGS]	w eh n l ih ng z
+2	[WEANS]	w iy n z
+2	[WEAPON]	w eh p ah n
+2	[WEAPONED]	w iy p ah n d
+2	[WEAPONEER]	w eh p ah n ih ah
+2	[WEAPONEERED]	w iy p ah n er d
+2	[WEAPONEERING]	w iy p ah n er ih ng
+2	[WEAPONEERS]	w eh p ah n ih r z
+2	[WEAPONING]	w eh p ah n ih ng
+2	[WEAPONIZATION]	w eh p ah n ah z ey sh ih n
+2	[WEAPONIZATIONS]	w eh p ah n ah z ey sh ah n z
+2	[WEAPONIZE]	w eh p ah n ay z
+2	[WEAPONIZED]	w eh p ah n ay z d
+2	[WEAPONIZES]	w eh p ah n ay z ih z
+2	[WEAPONIZING]	w eh p ah n ay z ih ng
+2	[WEAPONLESS]	w eh p ah n l ah s
+2	[WEAPONRIES]	w eh p ah n r iy z
+2	[WEAPONRY]	w eh p ah n r iy
+2	[WEAPONS]	w eh p ah n z
+2	[WEAR]	w eh r
+2	[WEARABILITIES]	w eh r ah b ih l ah t iy z
+2	[WEARABILITY]	w eh r ah b ih l ah t iy
+2	[WEARABLE]	w eh r ah b ah l
+2	[WEARABLES]	w eh r ah b ah l z
+2	[WEARER]	w eh r er
+2	[WEARERS]	w eh r er z
+2	[WEARIED]	w ih r iy d
+2	[WEARIER]	w ih ah r ih ah r
+2	[WEARIES]	w ih ah r ih z
+2	[WEARIEST]	w ih ah r ih ih s t
+2	[WEARIFUL]	w eh r ih f ah l
+2	[WEARIFULLY]	w eh r ih f ah l iy
+2	[WEARIFULNESS]	w eh r ah f ah n l ah s
+2	[WEARIFULNESSES]	w eh r ah f ah n ah l ah s n
+2	[WEARILESS]	w ih r ah l ah s
+2	[WEARILESSLY]	w ih r ah l ah s l iy
+2	[WEARILY]	w eh r ah l iy
+2	[WEARINESS]	w ih r iy n ah s
+2	[WEARINESSES]	w ih r iy n ah s ah z
+2	[WEARING]	w eh r ih ng
+2	[WEARINGLY]	w ih r ih ng l iy
+2	[WEARISH]	w ih ah r ih sh
+2	[WEARISOME]	w ih r iy s ah m
+2	[WEARISOMELY]	w ih r iy s ah m ow l iy
+2	[WEARISOMENESS]	w ih r iy s ah m ah n z
+2	[WEARISOMENESSES]	w ih r iy s ah m ow n z
+2	[WEARPROOF]	v er p r uw f
+2	[WEARS]	w eh r z
+2	[WEARY]	w ih r iy
+2	[WEARYING]	w iy r iy ih ng
+2	[WEARYINGLY]	w ih r iy ih ng l iy
+2	[WEASAND]	w iy z ah n d
+2	[WEASANDS]	w eh s ah n d z
+2	[WEASEL]	w iy z ah l
+2	[WEASELED]	w iy z ah l d
+2	[WEASELING]	w iy z ah l ih ng
+2	[WEASELLED]	w iy z ah l d
+2	[WEASELLING]	w iy z ah l ih ng
+2	[WEASELLY]	w iy z ah l iy
+2	[WEASELS]	w iy z ah l z
+2	[WEASELY]	w iy z ah l iy
+2	[WEASON]	w iy s ah n
+2	[WEASONS]	w iy z ah n z
+2	[WEATHER]	w eh dh er
+2	[WEATHERABILITY]	w eh th er ae b ah t ah l iy
+2	[WEATHERBOARD]	w eh dh er b ao r d
+2	[WEATHERBOARDED]	w eh dh er b ao r d
+2	[WEATHERBOARDING]	w eh dh ah b ao d ih ng
+2	[WEATHERBOARDS]	w eh dh ah b ao d z
+2	[WEATHERCAST]	w eh dh er k ae s t
+2	[WEATHERCASTER]	w eh dh er k ey k t er
+2	[WEATHERCASTERS]	w eh dh er k ey k t er z
+2	[WEATHERCASTS]	w eh dh er k ae s t s
+2	[WEATHERCOCK]	w eh dh ah k ao k
+2	[WEATHERCOCKS]	w eh dh ah k ao k s
+2	[WEATHERED]	w eh dh er d
+2	[WEATHERGLASS]	w eh dh er g l ah s
+2	[WEATHERGLASSES]	w eh dh er g l ah s ah s
+2	[WEATHERING]	w eh dh er ih ng
+2	[WEATHERINGS]	w eh dh er ih ng z
+2	[WEATHERIZATION]	w eh th er ah z ey sh ah n
+2	[WEATHERIZATIONS]	w eh th er ah z ey sh ah n z
+2	[WEATHERIZE]	w eh dh er ay z
+2	[WEATHERIZED]	w eh dh er ay z d
+2	[WEATHERIZES]	w eh dh er ay z ih z
+2	[WEATHERIZING]	w eh dh er ay z ih ng
+2	[WEATHERLY]	w eh dh er l iy
+2	[WEATHERMAN]	w eh dh er m ae n
+2	[WEATHERMEN]	w eh dh er m eh n
+2	[WEATHERPERSON]	w eh th er p er s ah n
+2	[WEATHERPERSONS]	w eh dh er p r ow n z
+2	[WEATHERPROOF]	w eh dh er p r uw f
+2	[WEATHERPROOFED]	w eh dh er p r uw d
+2	[WEATHERPROOFING]	w eh dh er p r uw d ih ng
+2	[WEATHERPROOFS]	w eh dh er p r uw f s
+2	[WEATHERS]	w eh dh er z
+2	[WEATHERSTRIP]	w eh dh er s t r ih p
+2	[WEATHERSTRIPPED]	w eh dh er s t eh r d
+2	[WEATHERSTRIPS]	w eh dh er s t ih p s
+2	[WEATHERTIGHT]	w eh dh er t ay t
+2	[WEATHERTIGHTER]	w eh dh er t ey t er
+2	[WEATHERTIGHTEST]	w eh dh er t eh s t ih t
+2	[WEATHERWORN]	w eh dh er w er n
+2	[WEAVE]	w iy v
+2	[WEAVED]	w iy v d
+2	[WEAVER]	w iy v er
+2	[WEAVERBIRD]	w iy v ah b er d
+2	[WEAVERBIRDS]	w iy v ah b er d z
+2	[WEAVERS]	w iy v er z
+2	[WEAVES]	w iy v z
+2	[WEAVING]	w iy v ih ng
+2	[WEAVINGS]	w iy v ih ng z
+2	[WEAZAND]	w iy z ah n d
+2	[WEAZANDS]	w iy z ah n d z
+2	[WEB]	w eh b
+2	[WEBBED]	w eh b d
+2	[WEBBIER]	w eh b iy er
+2	[WEBBIEST]	w eh b iy ah s t
+2	[WEBBING]	w eh b ih ng
+2	[WEBBINGS]	w eh b ih ng z
+2	[WEBBY]	w eh b iy
+2	[WEBCAM]	w eh b k ae m
+2	[WEBCAMS]	w eh b k ah m z
+2	[WEBCAST]	w eh b k ae s t
+2	[WEBCASTED]	w eh b k ae s t
+2	[WEBCASTER]	w eh b k ae s t er
+2	[WEBCASTERS]	w eh b k ae s t er z
+2	[WEBCASTING]	w eh b k ae s t ih ng
+2	[WEBCASTINGS]	w eh b k ae s t ih ng z
+2	[WEBCASTS]	w eh b k ae s t s
+2	[WEBER]	w eh b er
+2	[WEBERS]	w eh b er z
+2	[WEBFED]	w eh f b ih d
+2	[WEBFEET]	w eh f b iy t
+2	[WEBFOOT]	w eh f b uh t
+2	[WEBINAR]	w eh b ih n er
+2	[WEBINARS]	w eh b n er ah n z
+2	[WEBISODE]	w eh b ih s ow d
+2	[WEBISODES]	w eh b ih s ah d z
+2	[WEBLESS]	w eh b ah l z
+2	[WEBLIKE]	w eh b l ay k
+2	[WEBLOG]	w eh b l aa g
+2	[WEBLOGGER]	w eh b l aa g er
+2	[WEBLOGGERS]	w eh b l aa g er z
+2	[WEBLOGGING]	w eh b l aa g ih ng
+2	[WEBLOGGINGS]	w eh b l ah jh ih ng z
+2	[WEBLOGS]	w eh b l aa g z
+2	[WEBMASTER]	w eh b m ae s t er
+2	[WEBMASTERS]	w eh b m ae s t er z
+2	[WEBPAGE]	w eh b p ih jh
+2	[WEBPAGES]	w eh b p ey jh ih z
+2	[WEBS]	w eh b z
+2	[WEBSITE]	w eh b s ay t
+2	[WEBSITES]	w eh b s ay t s
+2	[WEBSTER]	w eh b s t er
+2	[WEBSTERS]	w eh b s t er z
+2	[WEBWORK]	w eh b w er k
+2	[WEBWORKS]	w eh b w er k s
+2	[WEBWORM]	w eh b w er m
+2	[WEBWORMS]	w eh b w er m z
+2	[WEBZINE]	w eh b z iy n
+2	[WEBZINES]	w eh b z iy n ih s
+2	[WECHT]	w eh k t
+2	[WECHTS]	w eh k t s
+2	[WED]	w eh d
+2	[WEDDED]	w eh d ih d
+2	[WEDDER]	w eh d er
+2	[WEDDERS]	w eh d er z
+2	[WEDDING]	w eh d ih ng
+2	[WEDDINGS]	w eh d ih ng z
+2	[WEDEL]	w eh d ah l
+2	[WEDELED]	w eh d ah l d
+2	[WEDELING]	w eh d ah l ih ng
+2	[WEDELN]	w eh d ah l ah n
+2	[WEDELNS]	w eh d ah l ah n z
+2	[WEDELS]	w eh d ah l z
+2	[WEDGE]	w eh jh
+2	[WEDGED]	w eh jh d
+2	[WEDGELIKE]	w eh jh l ay k
+2	[WEDGES]	w eh jh ah z
+2	[WEDGIE]	w eh jh iy
+2	[WEDGIER]	w eh jh iy er
+2	[WEDGIES]	w eh jh iy z
+2	[WEDGIEST]	w eh jh ih s t
+2	[WEDGING]	w eh jh ih ng
+2	[WEDGY]	w eh jh iy
+2	[WEDLOCK]	w eh d l aa k
+2	[WEDLOCKS]	w eh d l aa k s
+2	[WEDS]	w eh d z
+2	[WEE]	w iy
+2	[WEED]	w iy d
+2	[WEEDBED]	w iy d b ih d
+2	[WEEDBEDS]	w iy d b ih d z
+2	[WEEDED]	w iy d ih d
+2	[WEEDER]	w iy d er
+2	[WEEDERS]	w iy d er z
+2	[WEEDIER]	w iy d iy ah
+2	[WEEDIEST]	w iy d iy ah s t
+2	[WEEDILY]	w iy d ah l iy
+2	[WEEDINESS]	w iy d iy n ah s
+2	[WEEDINESSES]	w iy d iy n ah s ah z
+2	[WEEDING]	w iy d ih ng
+2	[WEEDLESS]	w iy d l ah s
+2	[WEEDLIKE]	w iy d l ay k
+2	[WEEDLINE]	w iy d l ay n
+2	[WEEDLINES]	w iy d l ay n z
+2	[WEEDS]	w iy d z
+2	[WEEDY]	w iy d iy
+2	[WEEING]	w iy ng
+2	[WEEJUNS]	w iy jh ah n z
+2	[WEEK]	w iy k
+2	[WEEKDAY]	w iy k d ey
+2	[WEEKDAYS]	w iy k d ey z
+2	[WEEKEND]	w iy k eh n d
+2	[WEEKENDED]	w iy k eh n d ih d
+2	[WEEKENDER]	w iy k eh n d er
+2	[WEEKENDERS]	w iy k eh n d ah z
+2	[WEEKENDING]	w iy k eh n d ih ng
+2	[WEEKENDS]	w iy k eh n d z
+2	[WEEKLIES]	w iy k l iy z
+2	[WEEKLONG]	w iy k l ao ng
+2	[WEEKLY]	w iy k l iy
+2	[WEEKNIGHT]	w iy k n ay t
+2	[WEEKNIGHTS]	w iy k n ay t s
+2	[WEEKS]	w iy k s
+2	[WEEL]	w iy l
+2	[WEEN]	w iy n
+2	[WEENED]	w iy n d
+2	[WEENIE]	w iy n iy
+2	[WEENIER]	w iy n ih ah r
+2	[WEENIES]	w iy n iy z
+2	[WEENIEST]	w iy n ih ih s t
+2	[WEENING]	w iy n ih ng
+2	[WEENS]	w iy n z
+2	[WEENSIER]	w iy n z iy er
+2	[WEENSIEST]	w iy n s iy ah s t
+2	[WEENSY]	w iy n s iy z
+2	[WEENY]	w iy n iy
+2	[WEEP]	w iy p
+2	[WEEPER]	w iy p ah
+2	[WEEPERS]	w iy p er z
+2	[WEEPIE]	w iy p iy
+2	[WEEPIER]	w iy p iy er
+2	[WEEPIES]	w iy p iy z
+2	[WEEPIEST]	w iy p iy ah s t
+2	[WEEPILY]	w iy p ah l iy
+2	[WEEPINESS]	w iy p iy n ah s
+2	[WEEPINESSES]	w iy p ih n ah s ah s
+2	[WEEPING]	w iy p ih ng
+2	[WEEPINGLY]	w iy p ih ng g l iy
+2	[WEEPINGS]	w iy p ih ng z
+2	[WEEPS]	w iy p s
+2	[WEEPY]	w iy p iy
+2	[WEER]	w iy ah
+2	[WEES]	w iy z
+2	[WEEST]	w iy s t
+2	[WEET]	w iy t
+2	[WEETED]	w iy t ah d
+2	[WEETING]	w iy t ih ng
+2	[WEETS]	w iy t s
+2	[WEEVER]	w iy v ah
+2	[WEEVERS]	w iy v er z
+2	[WEEVIL]	w iy v ah l
+2	[WEEVILED]	w iy v ih l d
+2	[WEEVILLY]	w iy v ah l iy
+2	[WEEVILS]	w iy v ah l z
+2	[WEEVILY]	w iy v ah l iy
+2	[WEEWEE]	w iy w iy
+2	[WEEWEED]	w iy w iy d
+2	[WEEWEEING]	w iy w iy m ih ng
+2	[WEEWEES]	w iy w iy z
+2	[WEFT]	w eh f t
+2	[WEFTS]	w eh f t s
+2	[WEFTWISE]	w eh f t w ay z
+2	[WEIGELA]	w ay g ih l ah
+2	[WEIGELAS]	w ay g ih l ah z
+2	[WEIGELIA]	w ay g iy l y ah
+2	[WEIGELIAS]	w ay g iy l iy ah s
+2	[WEIGH]	w ey
+2	[WEIGHABLE]	w ey g hh ah b ah l
+2	[WEIGHED]	w ey d
+2	[WEIGHER]	w ey er
+2	[WEIGHERS]	w ey er z
+2	[WEIGHING]	w ey ih ng
+2	[WEIGHMAN]	w ey m ah n
+2	[WEIGHMEN]	w ay m ah n
+2	[WEIGHS]	w ey z
+2	[WEIGHT]	w ey t
+2	[WEIGHTED]	w ey t ih d
+2	[WEIGHTER]	w ey t er
+2	[WEIGHTERS]	w ey t er z
+2	[WEIGHTIER]	w ey t ih ah r
+2	[WEIGHTIEST]	w ey t ih ih s t
+2	[WEIGHTILY]	w ey t ih l ih
+2	[WEIGHTINESS]	w ey t ih n ah s
+2	[WEIGHTINESSES]	w ey t ih n s iy n z
+2	[WEIGHTING]	w ey t ih ng
+2	[WEIGHTINGS]	w ey t ih ng z
+2	[WEIGHTLESS]	w ey t l ah s
+2	[WEIGHTLESSLY]	w ey t l ah s l iy
+2	[WEIGHTLESSNESS]	w ey t l ah s n ah s
+2	[WEIGHTLIFTER]	w ey t l ih f t er
+2	[WEIGHTLIFTERS]	w ey t l ih f t er z
+2	[WEIGHTLIFTING]	w ey t l ih f t ih ng
+2	[WEIGHTLIFTINGS]	w ay t l ay t f s ih ng
+2	[WEIGHTS]	w ey t s
+2	[WEIGHTY]	w ey t iy
+2	[WEIMARANER]	v ay m ah r aa n ah r
+2	[WEIMARANERS]	w ay m er ae n er z
+2	[WEINER]	w ay n er
+2	[WEINERS]	w ay n er z
+2	[WEIR]	w iy r
+2	[WEIRD]	w ih r d
+2	[WEIRDED]	w ih r d ah d
+2	[WEIRDER]	w ih r d er
+2	[WEIRDEST]	w ih r d ah s t
+2	[WEIRDIE]	w ih ah d ih
+2	[WEIRDIES]	w ih ah d ih z
+2	[WEIRDING]	w ay r d ih ng
+2	[WEIRDLY]	w ih r d l iy
+2	[WEIRDNESS]	w ih r d n ah s
+2	[WEIRDNESSES]	w ih r d n ah s ah s
+2	[WEIRDO]	w ih r d ow
+2	[WEIRDOES]	w ih r d ow z
+2	[WEIRDOS]	w ih r d ow z
+2	[WEIRDS]	w ih r d z
+2	[WEIRDY]	w ih r d iy
+2	[WEIRS]	w ih ah z
+2	[WEISENHEIMER]	w ay s ih n hh ay m er
+2	[WEISENHEIMERS]	w ay s ih n hh ay m er z
+2	[WEKA]	w eh k ah
+2	[WEKAS]	w iy k ah s
+2	[WELCH]	w eh l ch
+2	[WELCHED]	w eh l ch t
+2	[WELCHER]	w eh l ch er
+2	[WELCHERS]	w eh l ch er z
+2	[WELCHES]	w eh l ch ah z
+2	[WELCHING]	w eh l ch ih ng
+2	[WELCOME]	w eh l k ah m
+2	[WELCOMED]	w eh l k ah m d
+2	[WELCOMELY]	w eh l k ah m eh l iy
+2	[WELCOMENESS]	w eh l k ah m ah n s ah z
+2	[WELCOMENESSES]	w eh l k ah m eh n ah s ah s
+2	[WELCOMER]	w eh l k ah m er
+2	[WELCOMERS]	w eh l k ah m er z
+2	[WELCOMES]	w eh l k ah m z
+2	[WELCOMING]	w eh l k ah m ih ng
+2	[WELCOMINGLY]	w eh l k ah m ih ng l iy
+2	[WELD]	w eh l d
+2	[WELDABILITIES]	w eh l d ah b ih jh ah t ah s
+2	[WELDABILITY]	w eh l d ah b ih d ah t iy
+2	[WELDABLE]	w eh l d ah b l
+2	[WELDED]	w eh l d ih d
+2	[WELDER]	w eh l d er
+2	[WELDERS]	w eh l d er z
+2	[WELDING]	w eh l d ih ng
+2	[WELDLESS]	w eh l d ah l z
+2	[WELDMENT]	w eh l d m ah n t
+2	[WELDMENTS]	w eh l d m ah n t s
+2	[WELDOR]	w eh l d ao r
+2	[WELDORS]	w eh l d ao r z
+2	[WELDS]	w eh l d z
+2	[WELFARE]	w eh l f eh r
+2	[WELFARES]	w eh l f eh ah z
+2	[WELFARISM]	w eh l f r ah m ih s t
+2	[WELFARISMS]	w eh l f r ae m ih s t s
+2	[WELFARIST]	w eh l f eh r ih s t
+2	[WELFARISTS]	w eh l f ah s ih t er z
+2	[WELKIN]	w eh l k ih n
+2	[WELKINS]	w eh l k ih n z
+2	[WELL]	w eh l
+2	[WELLADAY]	w eh l ah d ey
+2	[WELLADAYS]	w eh l ah d ey z
+2	[WELLAWAY]	w eh l ah w ey
+2	[WELLAWAYS]	w eh l ah w ey z
+2	[WELLBORN]	w eh l b ao r n
+2	[WELLCURB]	w eh l k er b ah
+2	[WELLCURBS]	w eh l k er b ah s
+2	[WELLDOER]	w eh l d ow er
+2	[WELLDOERS]	w eh l d ow er z
+2	[WELLED]	w eh l d
+2	[WELLHEAD]	w eh l hh eh d
+2	[WELLHEADS]	w eh l hh eh d z
+2	[WELLHOLE]	w eh l hh ow l
+2	[WELLHOLES]	w eh l hh ow l z
+2	[WELLHOUSE]	w eh l hh aw s
+2	[WELLHOUSES]	w eh l hh aw s ih z
+2	[WELLIE]	w eh l iy
+2	[WELLIES]	w eh l iy z
+2	[WELLING]	w eh l ih ng
+2	[WELLINGTON]	w eh l ih ng t ah n
+2	[WELLINGTONS]	w eh l ih ng t ah n z
+2	[WELLNESS]	w eh l n ah s
+2	[WELLNESSES]	w eh l n ah s ah s
+2	[WELLS]	w eh l z
+2	[WELLSITE]	w eh l s ay t
+2	[WELLSITES]	w eh l s ay t s
+2	[WELLSPRING]	w eh l s p r ih ng
+2	[WELLSPRINGS]	w eh l s p r ih ng z
+2	[WELLY]	w eh l iy
+2	[WELP]	w eh l p
+2	[WELSH]	w eh l ch
+2	[WELSHED]	w eh l sh t
+2	[WELSHER]	w eh l sh ah r
+2	[WELSHERS]	w eh l sh ah z
+2	[WELSHES]	w eh l sh ih z
+2	[WELSHING]	w eh l sh ih ng
+2	[WELT]	w eh l t
+2	[WELTANSCHAUUNG]	v eh l t aa n sh aw uh ng
+2	[WELTANSCHAUUNGS]	v eh l t aa n sh aw uh ng z
+2	[WELTED]	w eh l t ah d
+2	[WELTER]	w eh l t er
+2	[WELTERED]	w eh l t ah d
+2	[WELTERING]	w eh l t ah r ih ng
+2	[WELTERS]	w eh l t ah z
+2	[WELTERWEIGHT]	w eh l t er w ey t
+2	[WELTERWEIGHTS]	w eh l t ah w ey t s
+2	[WELTING]	w eh l t ih ng
+2	[WELTINGS]	w eh l t ih ng z
+2	[WELTS]	w eh l t s
+2	[WELTSCHMERZ]	v eh l t sh m eh t s
+2	[WELTSCHMERZES]	w eh l t s m aa r z
+2	[WELWITSCHIA]	w eh l w ih ch ih ah
+2	[WELWITSCHIAS]	w eh l w ih ch ih sh ah s
+2	[WEN]	w eh n
+2	[WENCH]	w eh n ch
+2	[WENCHED]	w eh n ch t
+2	[WENCHER]	w eh n ch er
+2	[WENCHERS]	w eh ng k er z
+2	[WENCHES]	w eh n ch ih z
+2	[WENCHING]	w eh n ch ih ng
+2	[WEND]	w eh n d
+2	[WENDED]	w eh n d ih d
+2	[WENDIGO]	w eh n d ih g ow
+2	[WENDIGOES]	w eh n d ih g ow z
+2	[WENDIGOS]	w eh n d ih g ow z
+2	[WENDING]	w eh n d ih ng
+2	[WENDS]	w eh n d z
+2	[WENNIER]	w eh n iy er
+2	[WENNIEST]	w eh n iy ah s t
+2	[WENNISH]	w eh n ih sh
+2	[WENNY]	w eh n iy
+2	[WENS]	w eh n z
+2	[WENT]	w eh n t
+2	[WENTLETRAP]	w eh n t ah l t r ey p
+2	[WENTLETRAPS]	w eh n t ah l t r ey p s
+2	[WEPT]	w eh p t
+2	[WERE]	w er
+2	[WEREGILD]	w eh r ih g ah l d
+2	[WEREGILDS]	w eh r ih g ah l d z
+2	[WEREWOLF]	w eh r w uh l f
+2	[WEREWOLVES]	w eh r w uh l v z
+2	[WERGELD]	w eh ah g eh l d
+2	[WERGELDS]	w er g ah l d z
+2	[WERGELT]	w er jh ah l t
+2	[WERGELTS]	w er jh ah l t s
+2	[WERGILD]	w er jh ih l d
+2	[WERGILDS]	w er jh ah l d z
+2	[WERNERITE]	w er n er ay t
+2	[WERNERITES]	w er n er ay t s
+2	[WERT]	w er t
+2	[WERWOLF]	w er w ao l f
+2	[WERWOLVES]	w er w ao l v z
+2	[WESKIT]	w eh s k ah t
+2	[WESKITS]	w eh s k ih t s
+2	[WESSAND]	w eh s t ah n d
+2	[WESSANDS]	w eh s t ah n d z
+2	[WEST]	w eh s t
+2	[WESTBOUND]	w eh s t b aw n d
+2	[WESTER]	w eh s t er
+2	[WESTERED]	w eh s t er d
+2	[WESTERING]	w eh s t er ih ng
+2	[WESTERLIES]	w eh s t er l iy z
+2	[WESTERLY]	w eh s t er l iy
+2	[WESTERN]	w eh s t er n
+2	[WESTERNER]	w eh s t er n er
+2	[WESTERNERS]	w eh s t er n er z
+2	[WESTERNISATION]	w eh s t er n ih s ey sh ah n
+2	[WESTERNISATIONS]	w eh s t er n ih s ay sh ah n z
+2	[WESTERNISE]	w eh s t er n ay z
+2	[WESTERNISED]	w eh s t er n ay z d
+2	[WESTERNISES]	w eh s t er n ay z ih z
+2	[WESTERNISING]	w eh s t er n ay z ih ng
+2	[WESTERNIZATION]	w eh s t er n ih z ey sh ah n
+2	[WESTERNIZATIONS]	w eh s t er n ih z ey sh ah n z
+2	[WESTERNIZE]	w eh s t er n ay z
+2	[WESTERNIZED]	w eh s t er n ay z d
+2	[WESTERNIZER]	w eh s t er n ay z er
+2	[WESTERNIZERS]	w eh s t er n ay z er z
+2	[WESTERNIZES]	w eh s t ah n ay z ih z
+2	[WESTERNIZING]	w eh s t ah n ay z ih ng
+2	[WESTERNMOST]	w eh s t er n m ow s t
+2	[WESTERNS]	w eh s t er n z
+2	[WESTERS]	w eh s t er z
+2	[WESTING]	w eh s t ih ng
+2	[WESTINGS]	w eh s t ih ng z
+2	[WESTMOST]	w eh s t m ah s t aa t uw
+2	[WESTS]	w eh s t s
+2	[WESTWARD]	w eh s t w er d
+2	[WESTWARDS]	w eh s t w er d z
+2	[WET]	w eh t
+2	[WETA]	w eh t ah
+2	[WETAS]	w eh t ah z
+2	[WETHER]	w eh dh er
+2	[WETHERS]	w eh dh ah z
+2	[WETLAND]	w eh t l ae n d
+2	[WETLANDS]	w eh t l ae n d z
+2	[WETLY]	w eh t l iy
+2	[WETNESS]	w eh t n ah s
+2	[WETNESSES]	w eh t n s ah s
+2	[WETPROOF]	w eh t p r uw f
+2	[WETS]	w eh t s
+2	[WETSUIT]	w eh t s uw t
+2	[WETSUITS]	w eh t s uw t s
+2	[WETTABILITIES]	w eh t ah b ae l ah t iy z
+2	[WETTABILITY]	w eh t ah b ae l ah t iy
+2	[WETTABLE]	w eh t ah b ah l
+2	[WETTED]	w eh t ah d
+2	[WETTER]	w eh t er
+2	[WETTERS]	w eh t er z
+2	[WETTEST]	w eh t ah s t
+2	[WETTING]	w eh t ih ng
+2	[WETTINGS]	w eh t ih ng z
+2	[WETTISH]	w eh t ih sh
+2	[WETWARE]	w eh t w eh r
+2	[WETWARES]	w eh t w er z
+2	[WHA]	w aa
+2	[WHACK]	w ae k
+2	[WHACKED]	w ae k t
+2	[WHACKER]	w ae k er
+2	[WHACKERS]	w ae k ah z
+2	[WHACKIER]	w ae k iy er
+2	[WHACKIEST]	w ae k y ah s ah t
+2	[WHACKING]	w ae k ih ng
+2	[WHACKINGS]	w ae k ih ng z
+2	[WHACKO]	w ae k ow
+2	[WHACKOES]	w ae k ow z
+2	[WHACKOS]	w ae k ow z
+2	[WHACKS]	w ae k s
+2	[WHACKY]	w ae k iy
+2	[WHALE]	w ey l
+2	[WHALEBACK]	hh ey l b ae k
+2	[WHALEBACKS]	w ey l b ae k s
+2	[WHALEBOAT]	hh ah l iy b ah t
+2	[WHALEBOATS]	hh ah l iy b ah t s
+2	[WHALEBONE]	w ey l b ow n
+2	[WHALEBONES]	w ae l ah b ow n z
+2	[WHALED]	w ey l d
+2	[WHALELIKE]	w ey l ah l ay k
+2	[WHALEMAN]	w ey l m ah n
+2	[WHALEMEN]	w ey l m ah n
+2	[WHALER]	w ey l er
+2	[WHALERS]	w ey l er z
+2	[WHALES]	w ey l z
+2	[WHALING]	w ey l ih ng
+2	[WHALINGS]	w ey l ih ng z
+2	[WHAM]	w ae m
+2	[WHAMMED]	w ae m d
+2	[WHAMMIES]	w ae m iy z
+2	[WHAMMING]	w ae m ih ng
+2	[WHAMMO]	w ae m ow
+2	[WHAMMY]	w ae m iy
+2	[WHAMO]	w aa m ow
+2	[WHAMS]	w ah m z
+2	[WHANG]	w ae ng
+2	[WHANGED]	w ae ng d
+2	[WHANGEE]	w ae n jh iy
+2	[WHANGEES]	w ah ng g iy z
+2	[WHANGING]	w ae ng ih ng
+2	[WHANGS]	w ae ng z
+2	[WHAP]	w ae p
+2	[WHAPPED]	w ah p t
+2	[WHAPPER]	w ah p er
+2	[WHAPPERS]	w ah p er z
+2	[WHAPPING]	w ah p ih ng
+2	[WHAPS]	w ah p s
+2	[WHARF]	w ao r f
+2	[WHARFAGE]	w ao f ih jh
+2	[WHARFAGES]	w ao r f ey jh ih z
+2	[WHARFED]	w aa r f t
+2	[WHARFING]	w ao r f ih ng
+2	[WHARFINGER]	w ao f ih n jh ah
+2	[WHARFINGERS]	w ao r f ih ng er z
+2	[WHARFMASTER]	w ao r f m ae s t er
+2	[WHARFMASTERS]	w ao r f m ae s t er z
+2	[WHARFS]	w ao r f s
+2	[WHARVE]	w ow r v
+2	[WHARVES]	w ao v z
+2	[WHAT]	w ah t
+2	[WHATABOUTERIES]	w ah t ah b y uw t er ih t s
+2	[WHATABOUTERY]	w aa t ah b aw t ah r iy
+2	[WHATABOUTISM]	w ah t ah b aw t ih z ah m
+2	[WHATABOUTISMS]	w aa t ah b ah t s ah m ah s t
+2	[WHATCHA]	w aa ch ah
+2	[WHATCHACALLIT]	w ah ch ah k l ey t
+2	[WHATCHACALLITS]	w ae ch ah k l ey t s
+2	[WHATCHAMACALLIT]	w aa ch ah m ah k ao l ih t
+2	[WHATEVER]	w ah t eh v er
+2	[WHATNESS]	w ah t n ah s
+2	[WHATNESSES]	w ah t n s ah s
+2	[WHATNOT]	w ah t n aa t
+2	[WHATNOTS]	w ah t n aa t s
+2	[WHATS]	w ah t s
+2	[WHATSIS]	w ah t s ih s
+2	[WHATSISES]	w ah t s ay z ih z
+2	[WHATSIT]	w ah t s ih t
+2	[WHATSITS]	w ah t s ih t s
+2	[WHATSO]	w aa t s ow
+2	[WHATSOEVER]	w ah t s ow eh v er
+2	[WHAUP]	w ah p
+2	[WHAUPS]	w ah p s
+2	[WHEAL]	w iy l
+2	[WHEALS]	w iy l z
+2	[WHEAT]	w iy t
+2	[WHEATEAR]	w iy t ih ah r
+2	[WHEATEARS]	w iy t w eh r z
+2	[WHEATEN]	w iy t ah n
+2	[WHEATENS]	w iy t ah n z
+2	[WHEATGRASS]	w iy t g r ae s
+2	[WHEATGRASSES]	w iy t g r ah s ah s
+2	[WHEATLAND]	w eh t l ah n d
+2	[WHEATLANDS]	w eh t l ah n d z
+2	[WHEATLESS]	w iy t l ah s
+2	[WHEATMEAL]	w iy t m iy l
+2	[WHEATMEALS]	w iy t m ih l z
+2	[WHEATS]	w iy t s
+2	[WHEATWORM]	w iy t w ao r m
+2	[WHEATWORMS]	w iy t w er m z
+2	[WHEE]	w iy
+2	[WHEEDLE]	w iy d ah l
+2	[WHEEDLED]	w iy d l d
+2	[WHEEDLER]	w iy d l er
+2	[WHEEDLERS]	w iy d l er z
+2	[WHEEDLES]	w iy d l z
+2	[WHEEDLING]	w iy d l ih ng
+2	[WHEEDLINGLY]	w iy d l ih ng l iy
+2	[WHEEL]	w iy l
+2	[WHEELBARROW]	w iy l b eh r ow
+2	[WHEELBARROWED]	w iy l b er aa r f
+2	[WHEELBARROWING]	w iy l b r ey hh ih ng
+2	[WHEELBARROWS]	w iy l b eh r ow z
+2	[WHEELBASE]	w iy l b ey s
+2	[WHEELBASES]	w iy l b ey s ih z
+2	[WHEELCHAIR]	w iy l ch eh r
+2	[WHEELCHAIRS]	w iy l ch eh r z
+2	[WHEELED]	w iy l d
+2	[WHEELER]	w iy l er
+2	[WHEELERS]	w iy l er z
+2	[WHEELHORSE]	w iy l hh ao s
+2	[WHEELHORSES]	w iy l hh ao r s ih z
+2	[WHEELHOUSE]	w iy l hh aw s
+2	[WHEELHOUSES]	w iy l hh aw z ih z
+2	[WHEELIE]	w iy l iy
+2	[WHEELIES]	w iy l iy z
+2	[WHEELING]	w iy l ih ng
+2	[WHEELINGS]	w iy l ih ng z
+2	[WHEELLESS]	w iy l ah s
+2	[WHEELMAN]	w iy l m ah n
+2	[WHEELMEN]	w iy l m ah n
+2	[WHEELS]	w iy l z
+2	[WHEELSMAN]	w iy l z m ah n
+2	[WHEELSMEN]	w iy l z m ah n
+2	[WHEELSPIN]	w iy l s p ah n
+2	[WHEELSPINS]	w iy l s p ah n z
+2	[WHEELWORK]	w iy l w er k
+2	[WHEELWORKS]	w iy l w er k s
+2	[WHEELWRIGHT]	w iy l r ay t
+2	[WHEELWRIGHTS]	w iy l r ay t s
+2	[WHEEN]	w iy n
+2	[WHEENS]	w iy n z
+2	[WHEEP]	w iy p
+2	[WHEEPED]	w iy p t
+2	[WHEEPING]	w iy p ih ng
+2	[WHEEPLE]	w iy p ah l
+2	[WHEEPLED]	w iy l t
+2	[WHEEPLES]	w iy l p s
+2	[WHEEPLING]	w iy p l ih ng
+2	[WHEEPS]	w iy p s
+2	[WHEEZE]	w iy z
+2	[WHEEZED]	w iy z d
+2	[WHEEZER]	w iy z er
+2	[WHEEZERS]	w iy z er z
+2	[WHEEZES]	w iy z ah z
+2	[WHEEZIER]	w iy z ih ah r
+2	[WHEEZIEST]	w iy z ih ih s t
+2	[WHEEZILY]	w iy z ih l ih
+2	[WHEEZINESS]	w iy z ih n ih s
+2	[WHEEZINESSES]	w iy z ih n s iy z
+2	[WHEEZING]	w iy z ih ng
+2	[WHEEZY]	w iy z iy
+2	[WHELK]	w eh l k
+2	[WHELKIER]	w eh l k iy er
+2	[WHELKIEST]	w eh l k iy ah s t
+2	[WHELKS]	w eh l k s
+2	[WHELKY]	w eh l k iy
+2	[WHELM]	w eh l m
+2	[WHELMED]	w eh l m d
+2	[WHELMING]	w eh l m ih ng
+2	[WHELMS]	w eh l m z
+2	[WHELP]	w eh l p
+2	[WHELPED]	w eh l p t
+2	[WHELPING]	w eh l p ih ng
+2	[WHELPLESS]	w eh l p l ah s
+2	[WHELPS]	w eh l p s
+2	[WHEN]	w eh n
+2	[WHENAS]	w eh n ae z
+2	[WHENCE]	w eh n s
+2	[WHENCESOEVER]	w eh n s ow eh v ah r
+2	[WHENEVER]	w eh n eh v er
+2	[WHENS]	w eh n z
+2	[WHENSOEVER]	w eh n s ah v er
+2	[WHERE]	w eh r
+2	[WHEREABOUT]	w eh ah r ah b aw t
+2	[WHEREABOUTS]	w eh r ah b aw t s
+2	[WHEREAFTER]	w eh ah r ae f t ah
+2	[WHEREAS]	w eh r ae z
+2	[WHEREASES]	w eh ah r ae z ih z
+2	[WHEREAT]	w eh ah r ae t
+2	[WHEREBY]	w eh r b ay
+2	[WHEREFORE]	w eh r f ao r
+2	[WHEREFORES]	w eh r f ao z
+2	[WHEREFROM]	w eh r ah f r ah m
+2	[WHEREIN]	w eh r ih n
+2	[WHEREINTO]	w er iy n t ow
+2	[WHEREOF]	w eh ah r aa v
+2	[WHEREON]	w eh r r ao n
+2	[WHERES]	w eh r z
+2	[WHERESOEVER]	w eh r s ow eh v ah r
+2	[WHERETHROUGH]	w eh th r uw
+2	[WHERETO]	w eh r t uw
+2	[WHEREUNTO]	w eh r ah n t uw
+2	[WHEREUPON]	w eh r ah p aa n
+2	[WHEREVER]	w eh r eh v er
+2	[WHEREWITH]	w eh ah w ih dh
+2	[WHEREWITHAL]	w eh r w ih dh ao l
+2	[WHEREWITHALS]	w eh r ah w ih th ah l z
+2	[WHEREWITHS]	w eh r ih w ih t s
+2	[WHERRIED]	w eh r iy d
+2	[WHERRIES]	w eh r ih z
+2	[WHERRY]	w eh r iy
+2	[WHERRYING]	w eh r iy ih ng
+2	[WHERVE]	w er v
+2	[WHERVES]	w er v z
+2	[WHET]	w eh t
+2	[WHETHER]	w eh dh er
+2	[WHETS]	w eh t s
+2	[WHETSTONE]	w eh t s t ow n
+2	[WHETSTONES]	w eh t s t ow n z
+2	[WHETTED]	w eh t ih d
+2	[WHETTER]	w eh t ah
+2	[WHETTERS]	w eh t er z
+2	[WHETTING]	w eh t ih ng
+2	[WHEW]	w uw
+2	[WHEWS]	w eh z
+2	[WHEY]	w ey
+2	[WHEYEY]	w ey iy
+2	[WHEYFACE]	w ey f ah s
+2	[WHEYFACED]	w ey f s ey d
+2	[WHEYFACES]	w ey f ah s ah z
+2	[WHEYISH]	w ey ih sh
+2	[WHEYLIKE]	w ay l ay k
+2	[WHEYS]	w ey z
+2	[WHICH]	w ih ch
+2	[WHICHEVER]	w ih ch eh v er
+2	[WHICHSOEVER]	w ih ch s ow eh v ah
+2	[WHICKER]	w ih k er
+2	[WHICKERED]	w ih k er d
+2	[WHICKERING]	w ih k er ih ng
+2	[WHICKERS]	w ih k er z
+2	[WHID]	w ih d
+2	[WHIDAH]	w ay d ah
+2	[WHIDAHS]	w ay d ah z
+2	[WHIDDED]	w ih d ih d
+2	[WHIDDING]	w ih d ih ng
+2	[WHIDS]	w ih d z
+2	[WHIFF]	w ih f
+2	[WHIFFED]	w ih f t
+2	[WHIFFER]	w ih f er
+2	[WHIFFERS]	w ih f er z
+2	[WHIFFET]	w ih f ah t
+2	[WHIFFETS]	w ih f ah t s
+2	[WHIFFIER]	w ih f iy er
+2	[WHIFFIEST]	w ih f iy ah s t
+2	[WHIFFING]	w ih f ih ng
+2	[WHIFFLE]	w ih f l
+2	[WHIFFLED]	w ih f ah l d
+2	[WHIFFLER]	w ih f l er
+2	[WHIFFLERS]	w ih f l er z
+2	[WHIFFLES]	w ih f ah l z
+2	[WHIFFLETREE]	w ih f s l iy t er
+2	[WHIFFLETREES]	w ih f s l iy t er z
+2	[WHIFFLING]	w ih f s l ih ng
+2	[WHIFFS]	w ih f s
+2	[WHIFFY]	w ih f iy
+2	[WHIG]	w ih g
+2	[WHIGMALEERIE]	w ih g m ah l iy eh r
+2	[WHIGMALEERIES]	w ih g m ah l ay z er
+2	[WHIGS]	w ih g z
+2	[WHILE]	w ay l
+2	[WHILED]	w ay l d
+2	[WHILES]	w ay l z
+2	[WHILING]	w ay l ih ng
+2	[WHILOM]	w ay l ah m
+2	[WHILST]	w ay l s t
+2	[WHIM]	w ih m
+2	[WHIMBREL]	w ih m b r er l
+2	[WHIMBRELS]	w ih m b r ah l z
+2	[WHIMPER]	w ih m p er
+2	[WHIMPERED]	w ih m p ah d
+2	[WHIMPERER]	w ih m p er er
+2	[WHIMPERERS]	w ih m p er er z
+2	[WHIMPERING]	w ih m p er ih ng
+2	[WHIMPERINGLY]	w ih m p er ih ng l iy
+2	[WHIMPERS]	w ih m p ah z
+2	[WHIMS]	w ih m z
+2	[WHIMSEY]	w ih m z ih
+2	[WHIMSEYS]	w ih m z ih z
+2	[WHIMSICAL]	w ih m z ih k ah l
+2	[WHIMSICALITIES]	w ih m z ih k ae l ah t ih z
+2	[WHIMSICALITY]	w ih m z ih k ae l ah t ih
+2	[WHIMSICALLY]	w ih m z ih k l iy
+2	[WHIMSICALNESS]	w ih m z ih k s ah n ah l z
+2	[WHIMSICALNESSES]	w ih m z ih k s ah n l ah s
+2	[WHIMSIED]	w ih m z d
+2	[WHIMSIES]	w ih m z iy z
+2	[WHIMSY]	w ih m s iy
+2	[WHIN]	w ih n
+2	[WHINCHAT]	w ih n ch ae t
+2	[WHINCHATS]	w ih n ch ae t s
+2	[WHINE]	w ay n
+2	[WHINED]	w ay n d
+2	[WHINER]	w ay n er
+2	[WHINERS]	w ay n er z
+2	[WHINES]	w ay n z
+2	[WHINEY]	w ih n iy
+2	[WHINGDING]	w ih ng d ih ng
+2	[WHINGDINGS]	w ih ng d ih ng z
+2	[WHINGE]	w ih n jh
+2	[WHINGED]	w ih n g d
+2	[WHINGEING]	w ih ng g ih ng
+2	[WHINGER]	w ih n jh ah
+2	[WHINGERS]	w ih ng er z
+2	[WHINGES]	w ih n jh ih z
+2	[WHINGIER]	w ih ng iy er
+2	[WHINGIEST]	w ih ng g iy ah s t
+2	[WHINGING]	w ih ng ih ng
+2	[WHINGY]	w ih ng iy
+2	[WHINIER]	w ay n iy er
+2	[WHINIEST]	w ih n iy ah s t
+2	[WHININESS]	w ih n iy n ah s
+2	[WHININESSES]	w ih n ih n ah n s ah z
+2	[WHINING]	w ay n ih ng
+2	[WHININGLY]	w ay n ih ng l iy
+2	[WHINNIED]	w ih n iy d
+2	[WHINNIER]	w ih n iy er
+2	[WHINNIES]	w ih n iy z
+2	[WHINNIEST]	w ih n iy ah s t
+2	[WHINNY]	w ih n iy
+2	[WHINNYING]	w ih n iy ng
+2	[WHINS]	w ih n z
+2	[WHINSTONE]	w ih n s t ow n
+2	[WHINSTONES]	w ih n s t ow n z
+2	[WHINY]	w ay n iy
+2	[WHIP]	w ih p
+2	[WHIPCORD]	w ih p k ao d
+2	[WHIPCORDS]	w ih p k er d z
+2	[WHIPLASH]	w ih p l ae sh
+2	[WHIPLASHED]	w ih p l ae sh d
+2	[WHIPLASHES]	w ih p l ae sh ah z
+2	[WHIPLASHING]	w ih p l ae sh ih ng
+2	[WHIPLESS]	w ay p l ah s
+2	[WHIPLIKE]	w ih p l ay k
+2	[WHIPPED]	w ih p t
+2	[WHIPPER]	w ih p er
+2	[WHIPPERS]	w ih p er z
+2	[WHIPPERSNAPPER]	w ih p ah s n ae p ah
+2	[WHIPPERSNAPPERS]	w ih p ah s n ae p ah z
+2	[WHIPPET]	w ih p ih t
+2	[WHIPPETS]	w ih p ih t s
+2	[WHIPPIER]	w ih p ih ah r
+2	[WHIPPIEST]	w ih p ih ih s t
+2	[WHIPPINESS]	w ih p iy n ah s
+2	[WHIPPINESSES]	w ih p ih n ah s ah s
+2	[WHIPPING]	w ih p ih ng
+2	[WHIPPINGS]	w ih p ih ng z
+2	[WHIPPIT]	w ih p ih t
+2	[WHIPPITS]	w ih p ih t s
+2	[WHIPPLETREE]	w ih p ah l t r iy
+2	[WHIPPLETREES]	w ih p ah l t r iy z
+2	[WHIPPOORWILL]	w ih p er w ih l
+2	[WHIPPOORWILLS]	w ih p er w ih l z
+2	[WHIPPY]	hh w ih p ih
+2	[WHIPRAY]	w ay p r ey
+2	[WHIPRAYS]	w ay p r ey z
+2	[WHIPS]	w ih p s
+2	[WHIPSAW]	w ih p s ao
+2	[WHIPSAWED]	w ih p s ao d
+2	[WHIPSAWING]	w ih p s ao ih ng
+2	[WHIPSAWN]	w ih p s ao n
+2	[WHIPSAWS]	w ih p s ao z
+2	[WHIPSNAKE]	w ih p s n ah k ah p
+2	[WHIPSNAKES]	w ih p s n ah k ah p s
+2	[WHIPSTALL]	w ih p s t ao l
+2	[WHIPSTALLS]	w ih p s t ao l z
+2	[WHIPSTITCH]	w ih p s t ih t
+2	[WHIPSTITCHED]	w ih p s t ih t ih d
+2	[WHIPSTITCHES]	w ih p s t ih ch ih z
+2	[WHIPSTITCHING]	w ih p s t ih ch ih ng
+2	[WHIPSTOCK]	w ih p s t aa k
+2	[WHIPSTOCKS]	w ih p s t ih k s
+2	[WHIPT]	w ih p t
+2	[WHIPTAIL]	w ih p t ey l
+2	[WHIPTAILS]	w ih t p ey l z
+2	[WHIPWORM]	w ih p w er m
+2	[WHIPWORMS]	w ih p w er m z
+2	[WHIR]	w er
+2	[WHIRL]	w er l
+2	[WHIRLED]	w er l d
+2	[WHIRLER]	w er l er
+2	[WHIRLERS]	w er l er z
+2	[WHIRLIER]	w er l iy er
+2	[WHIRLIES]	w er l iy z
+2	[WHIRLIEST]	w er l iy ah s t
+2	[WHIRLIGIG]	w er l ih g ih g
+2	[WHIRLIGIGS]	w er l ih g ih g z
+2	[WHIRLING]	w er l ih ng
+2	[WHIRLPOOL]	w er l p uw l
+2	[WHIRLPOOLS]	w er l p uw l z
+2	[WHIRLS]	w er l z
+2	[WHIRLWIND]	w er l w ih n d
+2	[WHIRLWINDS]	hh w er l w ih n d z
+2	[WHIRLY]	w er l iy
+2	[WHIRLYBIRD]	w er l ay b r d
+2	[WHIRLYBIRDS]	w er l ay b er d z
+2	[WHIRR]	w er
+2	[WHIRRA]	w eh r ah
+2	[WHIRRED]	w er d
+2	[WHIRRIED]	w ih r iy d
+2	[WHIRRIES]	w ih r iy z
+2	[WHIRRING]	w er ih ng
+2	[WHIRRS]	w er z
+2	[WHIRRY]	w er r iy
+2	[WHIRRYING]	w er iy ih ng
+2	[WHIRS]	w er z
+2	[WHISH]	w ih sh
+2	[WHISHED]	w ih sh t
+2	[WHISHES]	w ih sh ih z
+2	[WHISHING]	w ih sh ih ng
+2	[WHISHT]	w ih sh t
+2	[WHISHTED]	w ih sh t ih d
+2	[WHISHTING]	w ih sh t ih ng
+2	[WHISHTS]	w ih sh t s
+2	[WHISK]	w ih s k
+2	[WHISKED]	w ih s k t
+2	[WHISKER]	w ih s k er
+2	[WHISKERED]	w ih s k er d
+2	[WHISKERS]	w ih s k er z
+2	[WHISKERY]	w ih s k er iy
+2	[WHISKEY]	w ih s k iy
+2	[WHISKEYS]	w ih s k iy z
+2	[WHISKIES]	w ih s k ih z
+2	[WHISKING]	w ih s k ih ng
+2	[WHISKS]	w ih s k s
+2	[WHISKY]	w ih s k iy
+2	[WHISPER]	w ih s p er
+2	[WHISPERED]	w ih s p er d
+2	[WHISPERER]	w ih s p ah r er
+2	[WHISPERERS]	w ih s p ah r er z
+2	[WHISPERING]	w ih s p er ih ng
+2	[WHISPERINGLY]	w ih s p er ih ng l iy
+2	[WHISPERINGS]	w ih s p ah r ih ng z
+2	[WHISPERS]	w ih s p er z
+2	[WHISPERY]	w ih s p er iy
+2	[WHIST]	w ih s t
+2	[WHISTED]	w ih s t ih d
+2	[WHISTING]	w ih s t ih ng
+2	[WHISTLE]	w ih s ah l
+2	[WHISTLEABLE]	w ih s ah l b ah l
+2	[WHISTLEBLOWER]	w ih s ah l b l ow er
+2	[WHISTLEBLOWERS]	w ih s ah l b l ow er z
+2	[WHISTLEBLOWING]	w ih s ah l b ah l ao sh
+2	[WHISTLEBLOWINGS]	w ih s ah l b l ow sh er z
+2	[WHISTLED]	w ih s ah l d
+2	[WHISTLEPUNK]	w ih s l ih p ch eh ng k
+2	[WHISTLEPUNKS]	w ih s t ah l p ah ng k s
+2	[WHISTLER]	w ih s l er
+2	[WHISTLERS]	w ih s l er z
+2	[WHISTLES]	w ih s ah l z
+2	[WHISTLING]	w ih s l ih ng
+2	[WHISTLINGS]	w ih s l ih n jh ih z
+2	[WHISTS]	w ih s t s
+2	[WHIT]	w ih t
+2	[WHITE]	w ay t
+2	[WHITEBAIT]	w ay t b ey t
+2	[WHITEBAITS]	w ay t b ey t s
+2	[WHITEBEAM]	w ay t b iy m
+2	[WHITEBEAMS]	w ay t b iy m z
+2	[WHITEBEARD]	w ay t b eh r d
+2	[WHITEBEARDS]	w ay t b eh r d z
+2	[WHITEBOARD]	w ay t b ao d
+2	[WHITEBOARDS]	w ay t b ao d z
+2	[WHITECAP]	w ay t k ae p
+2	[WHITECAPPED]	w ay t k ae p t
+2	[WHITECAPS]	w ay t k ae p s
+2	[WHITECOAT]	w ay t k ow t
+2	[WHITECOATS]	w ay t k ow t s
+2	[WHITECOMB]	w ay t k ah m
+2	[WHITECOMBS]	w ay t k ah m z
+2	[WHITED]	w ay t ih d
+2	[WHITEFACE]	w ay t f ey s
+2	[WHITEFACES]	w ay t f ey s ah z
+2	[WHITEFISH]	w ay t f ih sh
+2	[WHITEFISHES]	w ay t f ih sh ih z
+2	[WHITEFLIES]	w ay t f l ay z
+2	[WHITEFLY]	w ay t f l iy
+2	[WHITEHEAD]	w ay t hh eh d
+2	[WHITEHEADS]	w ay t hh eh d z
+2	[WHITELY]	w ay t l iy
+2	[WHITEN]	w ay t ah n
+2	[WHITENED]	w ay t n d
+2	[WHITENER]	w ay t n er
+2	[WHITENERS]	w ay t n er z
+2	[WHITENESS]	w ay t n ah s
+2	[WHITENESSES]	w ay t n ah s ah z
+2	[WHITENING]	w ay t ih n ih ng
+2	[WHITENINGS]	w ay t n ih ng z
+2	[WHITENS]	w ay t n z
+2	[WHITEOUT]	w ay t aw t
+2	[WHITEOUTS]	w ay t aw t s
+2	[WHITEPAINTER]	w ay t p w eh n t er
+2	[WHITEPAINTERS]	w ay t p w eh n t er z
+2	[WHITEPAINTING]	w ay t p ey n t ih ng
+2	[WHITEPAINTINGS]	w ay t p ey n t ih ng
+2	[WHITER]	w ay t er
+2	[WHITES]	w ay t s
+2	[WHITESMITH]	w ay t s m ih th
+2	[WHITESMITHS]	w ay t s m ih sh ah n
+2	[WHITEST]	w ay t ih s t
+2	[WHITETAIL]	w ay t t ey l
+2	[WHITETAILS]	w ay t t ey l z
+2	[WHITETHROAT]	w ay t th r ow t
+2	[WHITETHROATS]	w ay t th r ow t s
+2	[WHITETIP]	w ay t t ih p
+2	[WHITETIPS]	w ay t t ih p s
+2	[WHITEWALL]	w ay t w ao l
+2	[WHITEWALLS]	w ay t w ao l z
+2	[WHITEWASH]	w ay t w aa sh
+2	[WHITEWASHED]	w ay t w aa sh t
+2	[WHITEWASHER]	w ay t w aa sh er
+2	[WHITEWASHERS]	w ay t w aa sh er z
+2	[WHITEWASHES]	w ay t w ao sh ih z
+2	[WHITEWASHING]	w ay t w aa sh ih ng
+2	[WHITEWASHINGS]	w ay t w aa sh ih z
+2	[WHITEWATER]	w ay t w ao t er
+2	[WHITEWATERS]	w ay t w ao t er z
+2	[WHITEWING]	w ay t w ih ng
+2	[WHITEWINGS]	w ay t w ih ng z
+2	[WHITEWOOD]	w ay t w uh d
+2	[WHITEWOODS]	w ay t w uh d z
+2	[WHITEY]	w ay t iy
+2	[WHITHER]	w ih dh er
+2	[WHITHERSOEVER]	w ih dh ah s ow eh v ah r
+2	[WHITHERWARD]	w ih th er ao r d
+2	[WHITIER]	w ay t iy er
+2	[WHITIEST]	w ay t iy ah s t
+2	[WHITING]	w ay t ih ng
+2	[WHITINGS]	w ay t ih ng z
+2	[WHITISH]	w ay t ih sh
+2	[WHITLOW]	w ih t l ow
+2	[WHITLOWS]	w ih t l ow z
+2	[WHITRACK]	w ih t r ae k
+2	[WHITRACKS]	w ay t r ae k s
+2	[WHITS]	w ih t s
+2	[WHITTER]	w ih t er
+2	[WHITTERS]	w ih t er z
+2	[WHITTLE]	w ih t ah l
+2	[WHITTLED]	w ih t ah l d
+2	[WHITTLER]	w ih t l er
+2	[WHITTLERS]	w ih t l er z
+2	[WHITTLES]	w ih t l z
+2	[WHITTLING]	w ih t l ih ng
+2	[WHITTLINGS]	w ih t l ih ng z
+2	[WHITTRET]	w ih t r ih t
+2	[WHITTRETS]	w ih t r ih t s
+2	[WHITY]	w ay t iy
+2	[WHIZ]	w ih z
+2	[WHIZBANG]	w ih z b ae ng
+2	[WHIZBANGS]	w ih z b ae ng z
+2	[WHIZZ]	w iy z
+2	[WHIZZBANG]	w ih z b ae ng
+2	[WHIZZBANGS]	w ih z b ae g z
+2	[WHIZZED]	w ih z d
+2	[WHIZZER]	w ih z er
+2	[WHIZZERS]	w ih z er z
+2	[WHIZZES]	w ih z ih z
+2	[WHIZZIER]	w ih z iy er
+2	[WHIZZIEST]	w ih z iy ah s t
+2	[WHIZZING]	w ih z ih ng
+2	[WHIZZY]	w ih z iy
+2	[WHO]	hh uw
+2	[WHOA]	w ow
+2	[WHODUNIT]	hh uw d ah n ih t
+2	[WHODUNITS]	hh uw d ah n ih t s
+2	[WHODUNNIT]	hh ah d ah n ih t ah d
+2	[WHODUNNITS]	hh ah d ah n ih t ah s t
+2	[WHOEVER]	hh uw eh v er
+2	[WHOLE]	hh ow l
+2	[WHOLEHEARTED]	hh ow l hh aa r t ih d
+2	[WHOLEHEARTEDLY]	hh ow l hh aa r t ih d l iy
+2	[WHOLEMEAL]	hh ow l m iy l
+2	[WHOLEMEALS]	hh ow l m iy ow l z
+2	[WHOLENESS]	hh ow l n ih s
+2	[WHOLENESSES]	hh ah l eh n ah s ah z
+2	[WHOLES]	hh ow l z
+2	[WHOLESALE]	hh ow l s ey l
+2	[WHOLESALED]	hh ow l s ey l d
+2	[WHOLESALER]	hh ow l s ey l er
+2	[WHOLESALERS]	hh ow l s ey l er z
+2	[WHOLESALES]	hh ow l s ey l z
+2	[WHOLESALING]	hh ow l s ey l ih ng
+2	[WHOLESOME]	hh ow l s ah m
+2	[WHOLESOMELY]	hh ow l s ah m l ih
+2	[WHOLESOMENESS]	hh ow l s ah m n ah s
+2	[WHOLESOMENESSES]	hh ah l s ey m ah s n ah s
+2	[WHOLESOMER]	hh ow l s ah m er
+2	[WHOLESOMEST]	hh ow l s ah m ah s t
+2	[WHOLISM]	hh ow l ih z ah m
+2	[WHOLISMS]	hh ow l ih s ah m z
+2	[WHOLISTIC]	hh w ah l ih s t ih k
+2	[WHOLLY]	hh ow l iy
+2	[WHOM]	hh uw m
+2	[WHOMEVER]	hh uw m eh v er
+2	[WHOMP]	w aa m p
+2	[WHOMPED]	hh ah m p t
+2	[WHOMPING]	w ah m p ih ng
+2	[WHOMPS]	hh uw m p s
+2	[WHOMSO]	hh ow m s ow
+2	[WHOMSOEVER]	hh uw m s ow eh v er
+2	[WHOOF]	w uw f
+2	[WHOOFED]	w uw f t
+2	[WHOOFING]	w uw f ih ng
+2	[WHOOFS]	w uw f s
+2	[WHOOMP]	w uw m p
+2	[WHOOMPH]	w uw m p
+2	[WHOOMPHS]	w uw m p sh ih p s
+2	[WHOOMPS]	w uw m p s
+2	[WHOOP]	w uw p
+2	[WHOOPED]	w uw p t
+2	[WHOOPEE]	w uw p iy
+2	[WHOOPEES]	w uh p ih z
+2	[WHOOPER]	w uw p er
+2	[WHOOPERS]	w uw p er z
+2	[WHOOPIE]	w uw p iy
+2	[WHOOPIES]	w uw p iy z
+2	[WHOOPING]	w uw p ih ng
+2	[WHOOPLA]	w uw p l ah
+2	[WHOOPLAS]	w uw p l ah z
+2	[WHOOPS]	w uw p s
+2	[WHOOSH]	w uw sh
+2	[WHOOSHED]	hh uh sh t
+2	[WHOOSHES]	w uw sh ih z
+2	[WHOOSHING]	hh uh sh ih ng
+2	[WHOOSIS]	w uw s ih s
+2	[WHOOSISES]	w uw s ah s ih z
+2	[WHOP]	w aa p
+2	[WHOPPED]	w ao p t
+2	[WHOPPER]	w aa p er
+2	[WHOPPERS]	w aa p er z
+2	[WHOPPING]	w aa p ih ng
+2	[WHOPS]	w ao p s
+2	[WHORE]	hh ao r
+2	[WHORED]	hh ao r d
+2	[WHOREDOM]	hh ao d ah m
+2	[WHOREDOMS]	hh ao r ah d aa m z
+2	[WHOREHOUSE]	hh ao r hh aw s
+2	[WHOREHOUSES]	hh ao r hh aw s ih z
+2	[WHOREMASTER]	hh ao r ah m ae s t er
+2	[WHOREMASTERS]	hh ao r ah m ae s t er z
+2	[WHOREMONGER]	hh ao m ah ng g ah
+2	[WHOREMONGERS]	hh ao m ah ng g ah z
+2	[WHORES]	hh ao r z
+2	[WHORESON]	hh ao s ah n
+2	[WHORESONS]	w ao r s ah n z
+2	[WHORING]	w ao r ih ng
+2	[WHORINGS]	w er ih ng z
+2	[WHORISH]	hh ao r ih sh
+2	[WHORISHLY]	hh ao r ih sh l iy
+2	[WHORISHNESS]	w er ih sh n ah s
+2	[WHORISHNESSES]	hh ao r ih sh n ah s ah z
+2	[WHORL]	w er l
+2	[WHORLED]	w er l d
+2	[WHORLING]	w ao r l ih ng
+2	[WHORLS]	w er l z
+2	[WHORT]	hh ao r t
+2	[WHORTLE]	w er t l
+2	[WHORTLEBERRIES]	hh ao r t ah l b eh r iy z
+2	[WHORTLEBERRY]	w er t l b eh r iy
+2	[WHORTLES]	hh ao r t ah l z
+2	[WHORTS]	w ao r t s
+2	[WHOSE]	hh uw z
+2	[WHOSESO]	hh ow s eh s ow
+2	[WHOSESOEVER]	hh uw z s ow eh v ah r
+2	[WHOSEVER]	hh uw z eh v ah r
+2	[WHOSIS]	hh uw s ih s
+2	[WHOSISES]	hh uw z s ay z
+2	[WHOSIT]	hh uw z ih t
+2	[WHOSITS]	hh uw z ih t s
+2	[WHOSO]	hh uw s ow
+2	[WHOSOEVER]	hh uw s ow eh v er
+2	[WHUMP]	w ah m p
+2	[WHUMPED]	w ah m p t
+2	[WHUMPING]	w ah m p ih ng
+2	[WHUMPS]	w ah m p s
+2	[WHUP]	w ah p
+2	[WHUPPED]	w ah p t
+2	[WHUPPING]	w ah p ih ng
+2	[WHUPS]	w ah p s
+2	[WHY]	w ay
+2	[WHYDA]	w ay d ah
+2	[WHYDAH]	w ih d ah
+2	[WHYDAHS]	w ay d ah z
+2	[WHYDAS]	w ay d ah s
+2	[WHYS]	w ay z
+2	[WICCA]	w ih k ah
+2	[WICCAN]	w ih k ah n
+2	[WICCANS]	w ih k ah n
+2	[WICCAS]	w ih k ah z
+2	[WICH]	w ih ch
+2	[WICHES]	w ih ch ih z
+2	[WICK]	w ih k
+2	[WICKAPE]	w ih k ah p
+2	[WICKAPES]	w ih k ah p s
+2	[WICKED]	w ih k ah d
+2	[WICKEDER]	w ih k ah d er
+2	[WICKEDEST]	w ih k ah d iy s t
+2	[WICKEDLY]	w ih k ih d l iy
+2	[WICKEDNESS]	w ih k ah d n ah s
+2	[WICKEDNESSES]	w ih k ah d n ah s ah z
+2	[WICKER]	w ih k er
+2	[WICKERS]	w ih k er z
+2	[WICKERWORK]	w ih k ah w er k
+2	[WICKERWORKS]	w ih k er w er k s
+2	[WICKET]	w ih k ah t
+2	[WICKETKEEPER]	w ih k ih t eh k er
+2	[WICKETKEEPERS]	w ih k ah t eh k er z
+2	[WICKETS]	w ih k ah t s
+2	[WICKING]	w ih k ih ng
+2	[WICKINGS]	w ih k ih ng z
+2	[WICKIUP]	w ih k ih ah p
+2	[WICKIUPS]	w ih k p iy ah s
+2	[WICKLESS]	w ih k l ah s
+2	[WICKS]	w ih k s
+2	[WICKYUP]	w ih k y uw p
+2	[WICKYUPS]	w ih k y uw p s
+2	[WICOPIES]	w ih k p iy z
+2	[WICOPY]	w ih k ah p iy
+2	[WIDDER]	w ih d er
+2	[WIDDERS]	w ih d er z
+2	[WIDDERSHINS]	w ih d ah sh ih n z
+2	[WIDDIE]	w ih d iy
+2	[WIDDIES]	w ih d iy z
+2	[WIDDLE]	w ih d ah l
+2	[WIDDLED]	w ih d ah l d
+2	[WIDDLES]	w ih d ah l z
+2	[WIDDLING]	w ih d ah l ih ng
+2	[WIDDY]	w ih d iy
+2	[WIDE]	w ay d
+2	[WIDEAWAKE]	w ih d ah w aa k
+2	[WIDEAWAKES]	w ay d w aa k s
+2	[WIDEBAND]	w ay d b ae n d
+2	[WIDEBODIES]	w ay d b ay d ow z
+2	[WIDEBODY]	w ay d b aa d iy
+2	[WIDELY]	w ay d l iy
+2	[WIDEMOUTHED]	w ay d m aw t uw m d
+2	[WIDEN]	w ay d ah n
+2	[WIDENED]	w ay d ah n d
+2	[WIDENER]	w ih d iy n er
+2	[WIDENERS]	w ih d iy n er z
+2	[WIDENESS]	w ay d n ah s
+2	[WIDENESSES]	w ih d ih n ah s ih z
+2	[WIDENING]	w ay d ah n ih ng
+2	[WIDENS]	w ay d ah n z
+2	[WIDEOUT]	w ay d aw t
+2	[WIDEOUTS]	w ay d aw t s
+2	[WIDER]	w ay d er
+2	[WIDES]	w ay d z
+2	[WIDESCREEN]	w ay d s k r iy n
+2	[WIDESPREAD]	w ay d s p r eh d
+2	[WIDEST]	w ay d ah s t
+2	[WIDGEON]	w ih jh ah n
+2	[WIDGEONS]	w ih jh ah n z
+2	[WIDGET]	w ih jh ih t
+2	[WIDGETS]	w ih jh ih t s
+2	[WIDISH]	w ay d ih sh
+2	[WIDOW]	w ih d ow
+2	[WIDOWBIRD]	w ih d w aa r d er
+2	[WIDOWBIRDS]	w ih d w aa r d z
+2	[WIDOWED]	w ih d ow d
+2	[WIDOWER]	w ih d ow er
+2	[WIDOWERED]	w ih d ow w er d
+2	[WIDOWERHOOD]	w ih d ow er hh uh d
+2	[WIDOWERHOODS]	w ih d er w uh d z
+2	[WIDOWERS]	w ih d ow er z
+2	[WIDOWHOOD]	w ih d ow hh uh d
+2	[WIDOWHOODS]	w ih d w uh d z
+2	[WIDOWING]	w ih d ow ih ng
+2	[WIDOWMAKER]	w ih d ow m aa k er
+2	[WIDOWMAKERS]	w ih d ow m ey k er z
+2	[WIDOWS]	w ih d ow z
+2	[WIDTH]	w ih d th
+2	[WIDTHS]	w ih d th s
+2	[WIDTHWAY]	w ih d th w ey
+2	[WIDTHWAYS]	w ih d th w ey z
+2	[WIDTHWISE]	w ih d th w ay z
+2	[WIELD]	w iy l d
+2	[WIELDABLE]	w iy l d ah b ah l
+2	[WIELDED]	w iy l d ih d
+2	[WIELDER]	w iy l d er
+2	[WIELDERS]	w iy l d er z
+2	[WIELDIER]	w iy l d iy er
+2	[WIELDIEST]	w iy l d iy ah s t
+2	[WIELDING]	w iy l d ih ng
+2	[WIELDS]	w iy l d z
+2	[WIELDY]	w iy l d iy
+2	[WIENER]	w iy n er
+2	[WIENERS]	w iy n er z
+2	[WIENERWURST]	w iy n er w er s t
+2	[WIENERWURSTS]	w iy n er w er s t s
+2	[WIENIE]	w iy n iy
+2	[WIENIES]	w iy n iy z
+2	[WIFE]	w ay f
+2	[WIFEBEATER]	w ih f ah b ey t er
+2	[WIFEBEATERS]	w ih f ah b ey t er z
+2	[WIFED]	w ay f d
+2	[WIFEDOM]	w ih f ih d aa m
+2	[WIFEDOMS]	w ih f ih d aa m z
+2	[WIFEHOOD]	w ay f hh uh d
+2	[WIFEHOODS]	w ih f hh aw d z
+2	[WIFELESS]	w ih f ah l ah s ih z
+2	[WIFELIER]	w ay f l ih ah r
+2	[WIFELIEST]	w ay f l ih ih s t
+2	[WIFELIKE]	w ay f l ay k
+2	[WIFELINESS]	w ay f ah l ih n s ah z
+2	[WIFELINESSES]	w ay f ah l ih s n ah s
+2	[WIFELY]	w ay f l iy
+2	[WIFES]	w ay f s
+2	[WIFEY]	w ih f iy
+2	[WIFEYS]	w ih f iy z
+2	[WIFING]	w ay f ih ng
+2	[WIFTIER]	w ih f t iy er
+2	[WIFTIEST]	w ih f sh iy ah s t
+2	[WIFTY]	w ih f t iy
+2	[WIG]	w ih g
+2	[WIGAN]	w ih g ah n
+2	[WIGANS]	w ih g ah n z
+2	[WIGEON]	w ih jh ah n
+2	[WIGEONS]	w ih g ih n z
+2	[WIGGED]	w ih g d
+2	[WIGGER]	w ih g er
+2	[WIGGERIES]	w ih g iy er z
+2	[WIGGERS]	w ih g er z
+2	[WIGGERY]	w ih g ah r iy
+2	[WIGGIER]	w ih g iy er
+2	[WIGGIEST]	w ih g iy ah s t
+2	[WIGGING]	w ih g ih ng
+2	[WIGGINGS]	w ih g ih ng z
+2	[WIGGLE]	w ih g ah l
+2	[WIGGLED]	w ih g ah l d
+2	[WIGGLER]	w ih g l er
+2	[WIGGLERS]	w ih g ah l er z
+2	[WIGGLES]	w ih g ah l z
+2	[WIGGLIER]	w ih g l iy er
+2	[WIGGLIEST]	w ih g l ih s t iy
+2	[WIGGLING]	w ih g ah l ih ng
+2	[WIGGLY]	w ih g ah l iy
+2	[WIGGY]	w ih g iy
+2	[WIGHT]	w ay t
+2	[WIGHTS]	w ay t s
+2	[WIGLESS]	w ih g l ah s
+2	[WIGLET]	w ih g l ih t
+2	[WIGLETS]	w ih g l ah t s
+2	[WIGLIKE]	w ih g l ay k
+2	[WIGMAKER]	w ih g m ey k er
+2	[WIGMAKERS]	w ih g m ey k er z
+2	[WIGS]	w ih g z
+2	[WIGWAG]	w ih g w ae g
+2	[WIGWAGGED]	w ih g w ae g d
+2	[WIGWAGGER]	w ih g w ao g er
+2	[WIGWAGGERS]	w ih g w ao g r ae s
+2	[WIGWAGGING]	w ih g w ae g ih ng
+2	[WIGWAGS]	w ih g w ae g z
+2	[WIGWAM]	w ih g w aa m
+2	[WIGWAMS]	w ih g w ae m z
+2	[WIKI]	w ih k iy
+2	[WIKIS]	w ih k iy z
+2	[WIKIUP]	w ih k y uw p
+2	[WIKIUPS]	w ih k y uw p s
+2	[WILCO]	w ih l k ow
+2	[WILD]	w ay l d
+2	[WILDCARD]	w ay l d k aa r d
+2	[WILDCARDS]	w ay l d k aa d z
+2	[WILDCAT]	w ay l d k ae t
+2	[WILDCATS]	w ay l d k ae t s
+2	[WILDCATTED]	w ay l d k ae t ih d
+2	[WILDCATTER]	w ay l d k ae t er
+2	[WILDCATTERS]	w ay l d k ae t er z
+2	[WILDCATTING]	w ay l d k ae t ih ng
+2	[WILDEBEEST]	w ih l d ah b iy s t
+2	[WILDEBEESTS]	w ih l d ih b iy s t s
+2	[WILDED]	w ay l d ih d
+2	[WILDER]	w ay l d er
+2	[WILDERED]	w ay l d er d
+2	[WILDERING]	w ay l d er ih ng
+2	[WILDERMENT]	w ay l d er m ah n t
+2	[WILDERMENTS]	w ay l d er m ah n t s
+2	[WILDERNESS]	w ih l d er n ah s
+2	[WILDERNESSES]	w ih l d ah n ah s ih z
+2	[WILDERS]	w ay l d er z
+2	[WILDEST]	w ay l d ih s t
+2	[WILDFIRE]	w ay l d f ay er
+2	[WILDFIRES]	w ay l d f ay er z
+2	[WILDFLOWER]	w ay l d f l aw er
+2	[WILDFLOWERS]	w ay l d f l aw r z
+2	[WILDFOWL]	w ay l d f aw l
+2	[WILDFOWLER]	w ih l d f ow l er
+2	[WILDFOWLERS]	w ih l d f ow l er z
+2	[WILDFOWLING]	w ih d l ah f ah s
+2	[WILDFOWLINGS]	w ay d l f ow s ih ng z
+2	[WILDFOWLS]	w ih d l w ow f s
+2	[WILDING]	w ay l d ih ng
+2	[WILDINGS]	w ay l d ih ng z
+2	[WILDISH]	w ay l d ih sh
+2	[WILDLAND]	w ay l d l ae n d
+2	[WILDLANDS]	w ay l d l ae n d z
+2	[WILDLIFE]	w ay l d l ay f
+2	[WILDLIFES]	w ay l d l ay f s
+2	[WILDLING]	w ay l d l iy ng
+2	[WILDLINGS]	w ay l d l ih ng z
+2	[WILDLY]	w ay l d l iy
+2	[WILDNESS]	w ay l d n ah s
+2	[WILDNESSES]	w ay l d n ah s ah z
+2	[WILDS]	w ay l d z
+2	[WILDWOOD]	w ay l d w uh d
+2	[WILDWOODS]	w ay l d w uh d z
+2	[WILE]	w ay l
+2	[WILED]	w ay l d
+2	[WILES]	w ay l z
+2	[WILFUL]	w ih l f uh l
+2	[WILFULLY]	w ih l f ah l iy
+2	[WILFULNESS]	w ih l f ah l n ih s
+2	[WILFULNESSES]	w ih l f ah l s iy n z
+2	[WILIER]	w ay l ih ah r
+2	[WILIEST]	w ay l ih ih s t
+2	[WILILY]	w ay l l iy
+2	[WILINESS]	w ih l iy n ah s
+2	[WILINESSES]	w ih l ih n ah s ih s
+2	[WILING]	w ay l ih ng
+2	[WILL]	w ih l
+2	[WILLABLE]	w ih l ah b ah l
+2	[WILLED]	w ih l d
+2	[WILLEMITE]	w ih l m ah t
+2	[WILLEMITES]	w ih l m ah t iy z
+2	[WILLER]	w ih l er
+2	[WILLERS]	w ih l er z
+2	[WILLET]	w ih l ih t
+2	[WILLETS]	w ih l ih t s
+2	[WILLFUL]	w ih l f ah l
+2	[WILLFULLY]	w ih l f ah l iy
+2	[WILLFULNESS]	w ih l f l ah s n ah s
+2	[WILLFULNESSES]	w ih l f ah l s iy n z
+2	[WILLIE]	w ih l iy
+2	[WILLIED]	w ih l d
+2	[WILLIES]	w ih l ih z
+2	[WILLING]	w ih l ih ng
+2	[WILLINGER]	w ih l ih ng er
+2	[WILLINGEST]	w ih l ih ng g ah s t
+2	[WILLINGLY]	w ih l ih ng l iy
+2	[WILLINGNESS]	w ih l ih ng n ah s
+2	[WILLINGNESSES]	w ih l ih ng g ah n s ih z
+2	[WILLIWAU]	w ih l iy w uw
+2	[WILLIWAUS]	w ih l y uw hh aw s
+2	[WILLIWAW]	w ih l iy w aa
+2	[WILLIWAWS]	w ih l w iy ah s
+2	[WILLOW]	w ih l ow
+2	[WILLOWED]	w ih l ow d
+2	[WILLOWER]	w ih l ow er
+2	[WILLOWERS]	w ih l ow er z
+2	[WILLOWIER]	w ih l ow w eh r
+2	[WILLOWIEST]	w ih l ow ah w ih t s
+2	[WILLOWING]	w ih l ow ih ng
+2	[WILLOWLIKE]	w ih l ow l ay k
+2	[WILLOWS]	w ih l ow z
+2	[WILLOWWARE]	w ih l ow w eh r
+2	[WILLOWWARES]	w ih l ow w eh r z
+2	[WILLOWY]	w ih l ah w iy
+2	[WILLPOWER]	w ih l p aw er
+2	[WILLPOWERS]	w ih l p aw er z
+2	[WILLS]	w ih l z
+2	[WILLY]	w ih l iy
+2	[WILLYARD]	w ih l y aa r d
+2	[WILLYART]	w ih l y aa r t
+2	[WILLYING]	w ih l iy ih ng
+2	[WILLYWAW]	w ih l y uw w aa
+2	[WILLYWAWS]	w ih l y uw z
+2	[WILT]	w ih l t
+2	[WILTED]	w ih l t ih d
+2	[WILTING]	w ih l t ih ng
+2	[WILTS]	w ih l t s
+2	[WILY]	w ay l iy
+2	[WIMBLE]	w ih m b ah l
+2	[WIMBLED]	w ih m b ah l d
+2	[WIMBLES]	w ih m b ah l z
+2	[WIMBLING]	w ih m b ah l ih ng
+2	[WIMMIN]	w ih m ih n
+2	[WIMP]	w ih m p
+2	[WIMPED]	w ih m p t
+2	[WIMPIER]	w ih m p iy er
+2	[WIMPIEST]	w ih m p iy ah s t
+2	[WIMPINESS]	w ih m p iy n ah s
+2	[WIMPINESSES]	w ih m p ih n ah s
+2	[WIMPING]	w ih m p ih ng
+2	[WIMPISH]	w ih m p ih sh
+2	[WIMPISHLY]	w ih m p ih sh l iy
+2	[WIMPISHNESS]	w ih m p sh ah n z ih z
+2	[WIMPISHNESSES]	w ih m p ih sh n ah s
+2	[WIMPLE]	w ih m p ah l
+2	[WIMPLED]	w ih m p ah l d
+2	[WIMPLES]	w ih m p l z
+2	[WIMPLING]	w ih m p l ih ng
+2	[WIMPS]	w ih m p s
+2	[WIMPY]	w ih m p iy
+2	[WIN]	w ih n
+2	[WINCE]	w ih n s
+2	[WINCED]	w ih n s t
+2	[WINCER]	w ih n s er
+2	[WINCERS]	w ih n s er z
+2	[WINCES]	w ih n s ih z
+2	[WINCEY]	w ih n s iy
+2	[WINCEYS]	w ih n s iy z
+2	[WINCH]	w ih n ch
+2	[WINCHED]	w ih n ch t
+2	[WINCHER]	w ih n ch er
+2	[WINCHERS]	w ih n ch er z
+2	[WINCHES]	w ih n ch ih s
+2	[WINCHING]	w ih n ch ih ng
+2	[WINCING]	w ih n s ih ng
+2	[WINCINGLY]	w ih ng ih ng l iy
+2	[WIND]	w ay n d
+2	[WINDABLE]	w ay n d ah b ah l
+2	[WINDAGE]	w ih n d ih jh
+2	[WINDAGES]	w ih n d ih jh ih z
+2	[WINDBAG]	w ih n d b ae g
+2	[WINDBAGS]	w ih n d b ae g z
+2	[WINDBELL]	w ih n d b ah l
+2	[WINDBELLS]	w ih n d b ah l z
+2	[WINDBLAST]	w ay n d l b ae s t
+2	[WINDBLASTS]	w ay n d l ae s t s
+2	[WINDBLOWN]	w ih n d b l ow n
+2	[WINDBOUND]	w ih n d b aw n d
+2	[WINDBREAK]	w ih n d b r ey k
+2	[WINDBREAKER]	w ih n d b r ey k ah
+2	[WINDBREAKERS]	w ih n d b r ey k ah z
+2	[WINDBREAKS]	w ih n d b r ey k s
+2	[WINDBURN]	w ih n d b er n
+2	[WINDBURNED]	w ih n d b r ah n d
+2	[WINDBURNING]	w ih n d b r ih n jh
+2	[WINDBURNS]	w ih d n b er n z
+2	[WINDBURNT]	w ih n d b r ah n t
+2	[WINDCHEATER]	w ih n d ch iy t ah r
+2	[WINDCHEATERS]	w ih n d ch iy t ah z
+2	[WINDCHILL]	w ih n d ch ih l
+2	[WINDCHILLS]	w ih n d k ih l z
+2	[WINDED]	w ih n d ih d
+2	[WINDER]	w ih n d er
+2	[WINDERS]	w ih n d er z
+2	[WINDFALL]	w ih n d f ao l
+2	[WINDFALLS]	w ih n d f ao l z
+2	[WINDFLAW]	w ih n d f l ao
+2	[WINDFLAWS]	w ih n d f l aw z
+2	[WINDFLOWER]	w ih n d f l aw ah r
+2	[WINDFLOWERS]	w ih n d f l aw ah z
+2	[WINDGALL]	w ih ng d ah l
+2	[WINDGALLS]	w ih ng d ah l z
+2	[WINDHOVER]	w ih n d ow v er
+2	[WINDHOVERS]	w ih n d ow v er z
+2	[WINDIER]	w ih n d ih ah r
+2	[WINDIEST]	w ih n d ih ih s t
+2	[WINDIGO]	w ih n d ih g ow
+2	[WINDIGOES]	w ih n d ih g ow z
+2	[WINDIGOS]	w ih n d ih g ow z
+2	[WINDILY]	w ih n d ih l iy
+2	[WINDINESS]	w ih n d ih n ah s
+2	[WINDINESSES]	w ih n d iy n ah s ah z
+2	[WINDING]	w ay n d ih ng
+2	[WINDINGLY]	w ih n d ih ng l iy
+2	[WINDINGS]	w ay n d ih ng z
+2	[WINDJAMMER]	w ih n jh ae m ah r
+2	[WINDJAMMERS]	w ih n jh ae m ah z
+2	[WINDJAMMING]	w ih n jh m ah n ih d
+2	[WINDJAMMINGS]	w ih n jh ah m ih ng z
+2	[WINDLASS]	w ih n d l ah s
+2	[WINDLASSED]	w ih n d l ae s t
+2	[WINDLASSES]	w ih n d l ah s ih z
+2	[WINDLASSING]	w ih n d l ae s ih ng
+2	[WINDLE]	w ih n d ah l
+2	[WINDLED]	w ih n d ah l d
+2	[WINDLES]	w ih n d ah l z
+2	[WINDLESS]	w ih n d l ah s
+2	[WINDLESSLY]	w ih n d l ah s l iy
+2	[WINDLESTRAW]	w ih n d ah l s t r uw t
+2	[WINDLESTRAWS]	w ih n d ah l s t r aw t s
+2	[WINDLING]	w ih n d l ih ng
+2	[WINDLINGS]	w ih n d l ih ng z
+2	[WINDLOAD]	w ih n d l ow d
+2	[WINDLOADING]	w ih n d l ow ih ng d
+2	[WINDLOADINGS]	w ih n d l ow d ih ng z
+2	[WINDLOADS]	w ih n d l ow d z
+2	[WINDMILL]	w ih n d m ih l
+2	[WINDMILLED]	w ih n d m ih l d
+2	[WINDMILLING]	w ih n d m ih l ih ng
+2	[WINDMILLS]	w ih n d m ih l z
+2	[WINDOW]	w ih n d ow
+2	[WINDOWED]	w ih n d ow d
+2	[WINDOWING]	w ih n d aw ih ng
+2	[WINDOWINGS]	w ih n d aw ih z
+2	[WINDOWLESS]	w ih n d ow l ah s
+2	[WINDOWPANE]	w ih n d ow p ey n
+2	[WINDOWPANES]	w ih n d ow p ey n z
+2	[WINDOWS]	w ih n d ow z
+2	[WINDOWSILL]	w ih n d ow s ih l
+2	[WINDOWSILLS]	w ih n d ow s ih l z
+2	[WINDOWY]	w ih n d ow
+2	[WINDPACK]	w ih n d p ae k
+2	[WINDPACKS]	w ih n d p ae k s
+2	[WINDPIPE]	w ih n d p ay p
+2	[WINDPIPES]	w ih n d p aa ih p s
+2	[WINDPROOF]	w ih n d p r uw f
+2	[WINDROW]	w ih n d r ow
+2	[WINDROWED]	w ih n d r aw d
+2	[WINDROWER]	w ih n d r aw er
+2	[WINDROWERS]	w ih n d r aw er z
+2	[WINDROWING]	w ih n d r aw ih ng
+2	[WINDROWS]	w ih n d r ow z
+2	[WINDS]	w ih n d z
+2	[WINDSAIL]	w ih n d s ey l
+2	[WINDSAILS]	w ih n d s ey l z
+2	[WINDSCREEN]	w ih n s k r iy n
+2	[WINDSCREENS]	w ih n d s k r iy n z
+2	[WINDSHIELD]	w ih n d sh iy l d
+2	[WINDSHIELDS]	w ih n d sh iy l d z
+2	[WINDSLAB]	w ih n d s ah b ah l
+2	[WINDSLABS]	w ih n d s ah b ah l z
+2	[WINDSOCK]	w ih n d s ao k
+2	[WINDSOCKS]	w ih n d s ao k s
+2	[WINDSTORM]	w ih n d s t ao r m
+2	[WINDSTORMS]	w ih n d s t ao r m z
+2	[WINDSURF]	w ih n d s er f
+2	[WINDSURFED]	w ih n d s w er f t
+2	[WINDSURFER]	w ih n d s w er f
+2	[WINDSURFERS]	w ih n d s w er f er z
+2	[WINDSURFING]	w ih n d s w er f ih ng
+2	[WINDSURFINGS]	w ih n d s w er f ih ng z
+2	[WINDSURFS]	w ih n d s w er s
+2	[WINDSWEPT]	w ih n s w eh p t
+2	[WINDTHROW]	w ih n d w er th ow
+2	[WINDTHROWS]	w ih n d w er ow z
+2	[WINDUP]	w ay n d ah p
+2	[WINDUPS]	w ih n d ah p s
+2	[WINDWARD]	w ih n d w er d
+2	[WINDWARDS]	w ih n d w er d z
+2	[WINDWAY]	w ih n d w ey
+2	[WINDWAYS]	w ih n d w ey z
+2	[WINDY]	w ih n d iy
+2	[WINE]	w ay n
+2	[WINEBERRIES]	w ay n b eh r iy z
+2	[WINEBERRY]	w ay n b eh r iy
+2	[WINEBIBBER]	w ih n ih b ah b r ah
+2	[WINEBIBBERS]	w ih n b iy z er
+2	[WINED]	w ay n d
+2	[WINEGLASS]	w ay n g l aa s
+2	[WINEGLASSES]	w aa ih n g l ae s ih s
+2	[WINEGROWER]	w ay n g r ow ah
+2	[WINEGROWERS]	w ay n g r ow er s
+2	[WINELESS]	w ay n l ah s
+2	[WINEMAKER]	w ay n m ey k er
+2	[WINEMAKERS]	w ih n y ah m ey k er z
+2	[WINEMAKING]	w ay n m ey k ih ng
+2	[WINEMAKINGS]	w ay n m ey k ih ng z
+2	[WINEPRESS]	w ay n p r eh s
+2	[WINEPRESSES]	w ay n p r eh s ih z
+2	[WINERIES]	w ay n er iy z
+2	[WINERY]	w ay n er iy
+2	[WINES]	w ay n z
+2	[WINESAP]	w ay n s ah p
+2	[WINESAPS]	w ay n s ah p s
+2	[WINESHOP]	w ih n ih sh ao p
+2	[WINESHOPS]	w ih n ih sh aa p s
+2	[WINESKIN]	w ay n s k ih n
+2	[WINESKINS]	w aa ih n s k ih n z
+2	[WINESOP]	w ay n s aa p
+2	[WINESOPS]	w ay n s ah p s
+2	[WINEY]	w ay n iy
+2	[WING]	w ih ng
+2	[WINGBACK]	w ih ng b ae k
+2	[WINGBACKS]	w ih ng b ae k s
+2	[WINGBEAT]	w ih ng b iy t
+2	[WINGBEATS]	w ih ng b iy t s
+2	[WINGBOW]	w ih ng b ow
+2	[WINGBOWS]	w ih ng b ow z
+2	[WINGCHAIR]	w ih ng k hh ay er
+2	[WINGCHAIRS]	w ih ng k w eh r z
+2	[WINGDING]	w ih ng d ih ng
+2	[WINGDINGS]	w ih ng d ih ng z
+2	[WINGED]	w ih ng d
+2	[WINGEDLY]	w ih ng d ih jh l iy
+2	[WINGER]	w ih ng er
+2	[WINGERS]	w ih ng er z
+2	[WINGIER]	w ih ng g er
+2	[WINGIEST]	w ih ng g iy ah s t
+2	[WINGING]	w ih ng ih ng
+2	[WINGLESS]	w ih ng l ah s
+2	[WINGLESSNESS]	w ih ng g ah l s ah n z
+2	[WINGLESSNESSES]	w ih ng g ah l s ah n s ah z
+2	[WINGLET]	w ih ng l ih t
+2	[WINGLETS]	w ih ng g ah l t s
+2	[WINGLIKE]	w ih ng l ay k
+2	[WINGMAN]	w ih ng m ah n
+2	[WINGMEN]	w ih ng m ah n
+2	[WINGNUT]	w ih ng n ah t
+2	[WINGNUTS]	w ih ng g ah n t s
+2	[WINGOVER]	w ih ng g ow v er
+2	[WINGOVERS]	w ih ng g ow v er z
+2	[WINGS]	w ih ng z
+2	[WINGSPAN]	w ih ng s p ae n
+2	[WINGSPANS]	w ih ng s p ae n z
+2	[WINGSPREAD]	w ih ng s p r eh d
+2	[WINGSPREADS]	w ih ng s p r eh d z
+2	[WINGSUIT]	w ih ng s uw t
+2	[WINGSUITS]	w ih ng s uw t s
+2	[WINGTIP]	w ih ng t p ih p
+2	[WINGTIPS]	w ih ng t ih p s
+2	[WINGY]	w ih ng g iy
+2	[WINIER]	w ih n iy er
+2	[WINIEST]	w ih n iy ah s t
+2	[WINING]	w ay n ih ng
+2	[WINISH]	w ih n ih sh
+2	[WINK]	w ih ng k
+2	[WINKED]	w ih ng k t
+2	[WINKER]	w ih ng k er
+2	[WINKERS]	w ih ng k er z
+2	[WINKING]	w ih ng k ih ng
+2	[WINKINGLY]	w ih ng k ih ng l iy
+2	[WINKLE]	w ih ng k ah l
+2	[WINKLED]	w ih ng k l d
+2	[WINKLER]	w ih ng k l er
+2	[WINKLERS]	w ih ng k l er z
+2	[WINKLES]	w ih ng k ah l z
+2	[WINKLING]	w ih ng k l ih ng
+2	[WINKS]	w ih ng k s
+2	[WINLESS]	w ih n l ah s
+2	[WINNABLE]	w ih n ah b ah l
+2	[WINNED]	w ih n d
+2	[WINNER]	w ih n er
+2	[WINNERS]	w ih n er z
+2	[WINNING]	w ih n ih ng
+2	[WINNINGEST]	w ih n ih ng ah s t
+2	[WINNINGLY]	w ih n ih ng l iy
+2	[WINNINGS]	w ih n ih ng z
+2	[WINNOCK]	w ih n ah k
+2	[WINNOCKS]	w ih n ah k s
+2	[WINNOW]	w ih n ow
+2	[WINNOWED]	w ih n ow d
+2	[WINNOWER]	w ih n ow er
+2	[WINNOWERS]	w ih n ow er z
+2	[WINNOWING]	w ih n ow ih ng
+2	[WINNOWS]	w ih n ow z
+2	[WINO]	w iy n ow
+2	[WINOES]	w ih n ow z
+2	[WINOS]	w iy n ow s
+2	[WINS]	w ih n z
+2	[WINSOME]	w ih n s ah m
+2	[WINSOMELY]	w ih n s ah m l ih
+2	[WINSOMENESS]	w ih n s ah m n ih s
+2	[WINSOMENESSES]	w ih n z ah m ah n s iy z
+2	[WINSOMER]	w ih n s ah m er
+2	[WINSOMEST]	w ih n s ah m ah s t
+2	[WINTER]	w ih n t er
+2	[WINTERBERRIES]	w ih n t er b eh r iy z
+2	[WINTERBERRY]	w ih n t ah b eh r iy
+2	[WINTERED]	w ih n t er d
+2	[WINTERER]	w ih n t er er
+2	[WINTERERS]	w ih n t er er z
+2	[WINTERFED]	w ih n t er f eh d
+2	[WINTERFEED]	w ih n t er f iy d
+2	[WINTERFEEDING]	w ih n t er f ih d ih ng
+2	[WINTERFEEDS]	w ih n t er f ih d z
+2	[WINTERGREEN]	w ih n t er g r iy n
+2	[WINTERGREENS]	w ih n t er g r iy n z
+2	[WINTERIER]	w ih n t r ih ah r
+2	[WINTERIEST]	w ih n t r ih ih s t
+2	[WINTERING]	w ih n t ah r ih ng
+2	[WINTERISE]	w ih n t er ay z
+2	[WINTERISED]	w ih n t er ay z d
+2	[WINTERISES]	w ih n t er ay z ih z
+2	[WINTERISH]	w ih n t er ih sh
+2	[WINTERISING]	w ih n t er ih s ih ng
+2	[WINTERIZATION]	w ih n t er ih z ey sh ah n
+2	[WINTERIZATIONS]	w ih n t er ih z ey sh ah n z
+2	[WINTERIZE]	w ih n t er ay z
+2	[WINTERIZED]	w ih n t er ay z d
+2	[WINTERIZES]	w ih n t er ay z ih z
+2	[WINTERIZING]	w ih n t er ay z ih ng
+2	[WINTERKILL]	w ih n t er k ih l
+2	[WINTERKILLS]	w ih n t er k ih l z
+2	[WINTERLY]	w ih n t er l iy
+2	[WINTERS]	w ih n t er z
+2	[WINTERTIDE]	w ih n t ah t ay d
+2	[WINTERTIDES]	w ih n t er t ay d z
+2	[WINTERTIME]	w ih n t er t ay m
+2	[WINTERTIMES]	w ih n t er t ay m z
+2	[WINTERY]	w ih n t r ih
+2	[WINTLE]	w ih n t ah l
+2	[WINTLED]	w ih n t ah l d
+2	[WINTLES]	w ih n t ah l z
+2	[WINTLING]	w ih n t ah l ih ng
+2	[WINTRIER]	w ih n t r ih ah r
+2	[WINTRIEST]	w ih n t r ih ih s t
+2	[WINTRILY]	w ih n t r ih l iy
+2	[WINTRINESS]	w ih n t r iy n ah s
+2	[WINTRINESSES]	w ih n t r ih n s iy n z
+2	[WINTRY]	w ih n t r iy
+2	[WINY]	w ay n iy
+2	[WINZE]	w ih n z
+2	[WINZES]	w ih n z ih z
+2	[WIPE]	w ay p
+2	[WIPEABLE]	w ay p ah b ah l
+2	[WIPED]	w ay p t
+2	[WIPEOUT]	w ay p aw t
+2	[WIPEOUTS]	w ay p aw t s
+2	[WIPER]	w ay p er
+2	[WIPERS]	w ay p er z
+2	[WIPES]	w ay p s
+2	[WIPING]	w ay p ih ng
+2	[WIRABLE]	w ay r ah b ah l
+2	[WIRE]	w ay er
+2	[WIRED]	w ay er d
+2	[WIREDRAW]	w ay r d r ao
+2	[WIREDRAWER]	w ay r d ao r w er
+2	[WIREDRAWERS]	w ay r d r aw er z
+2	[WIREDRAWING]	w ay r d r ey ih ng
+2	[WIREDRAWN]	w ay r d r aw n
+2	[WIREDRAWS]	w ay r d r aw z
+2	[WIREDREW]	w ay r d r uw
+2	[WIREGRASS]	w ay r ih g r ae s
+2	[WIREGRASSES]	w ay r ah g r ae s ih z
+2	[WIREHAIR]	w ay r ah hh er
+2	[WIREHAIRED]	w ay r hh ey d er
+2	[WIREHAIRS]	w ay r hh ao r z
+2	[WIRELESS]	w ay r l ih s
+2	[WIRELESSED]	w ay r l ah s t
+2	[WIRELESSES]	w ay ah l ih s ih z
+2	[WIRELESSING]	w ay r l ih s ih ng
+2	[WIRELESSLY]	w ay r l ah s l iy
+2	[WIRELIKE]	w ay r l ay k
+2	[WIRELINE]	w ay r l ay n
+2	[WIRELINES]	w ay r l ay n z
+2	[WIREMAN]	w ay r m ah n
+2	[WIREMEN]	w ay r m ah n
+2	[WIREPHOTO]	w eh r ah f aa t ow
+2	[WIREPHOTOS]	w ay r ah f ow t s
+2	[WIRER]	w ay er r
+2	[WIRERS]	w ay er r z
+2	[WIRES]	w ay er z
+2	[WIRETAP]	w ay er t ae p
+2	[WIRETAPPED]	w ay er t ae p t
+2	[WIRETAPPER]	w ay r t ey p er
+2	[WIRETAPPERS]	w ay r t ey p er z
+2	[WIRETAPPING]	w ay er t ae p ih ng
+2	[WIRETAPPINGS]	w ay r t ey p ih ng z
+2	[WIRETAPS]	w ay r t ae p s
+2	[WIREWAY]	w ay r w ey
+2	[WIREWAYS]	w ay r w ey z
+2	[WIREWORK]	w ay r w er k
+2	[WIREWORKS]	w ay r w er k s
+2	[WIREWORM]	w ay ah w er m
+2	[WIREWORMS]	w ay ah w er m z
+2	[WIRIER]	w ay ah r ih ah r
+2	[WIRIEST]	w ay ah r ih ih s t
+2	[WIRILY]	w ay r ah l iy
+2	[WIRINESS]	w ih r iy n ah s
+2	[WIRINESSES]	w ih r ih n ah s ih z
+2	[WIRING]	w ay r ih ng
+2	[WIRINGS]	w ay r ih ng z
+2	[WIRRA]	w ih r ah
+2	[WIRY]	w ih r iy
+2	[WIS]	w ih s
+2	[WISDOM]	w ih z d ah m
+2	[WISDOMS]	w ih z d ah m z
+2	[WISE]	w ay z
+2	[WISEACRE]	w ay z ey k ah
+2	[WISEACRES]	w ay z ey k ah z
+2	[WISEASS]	w ay z ae s
+2	[WISEASSES]	w ih s iy z ih z
+2	[WISECRACK]	w ay z k r ae k
+2	[WISECRACKED]	w ay z k r ae k t
+2	[WISECRACKER]	w ay z k ae r k er
+2	[WISECRACKERS]	w ay z k aa r k er z
+2	[WISECRACKING]	w ay z k r ae k ih ng
+2	[WISECRACKINGS]	w ay z k r ey k ih ng z
+2	[WISECRACKS]	w ay z k r ae k s
+2	[WISED]	w ay z d
+2	[WISEGUY]	w ay z g ay
+2	[WISEGUYS]	w ay z g iy z
+2	[WISELIER]	w ay z l iy er
+2	[WISELIEST]	w ay z l iy s t
+2	[WISELY]	w ay z l iy
+2	[WISENESS]	w ay z n ah s
+2	[WISENESSES]	w ih z n ah s ah z
+2	[WISENHEIMER]	w ay z n hh ay m ah r
+2	[WISENHEIMERS]	w ay z ah n hh ay m er z
+2	[WISENT]	w ih z ah n t
+2	[WISENTS]	w ay z ah n t s
+2	[WISER]	w ay z er
+2	[WISES]	w ay z ah z
+2	[WISEST]	w ay z ah s t
+2	[WISEWOMAN]	w ay z w ow m ah n
+2	[WISEWOMEN]	w ay z w uh m ah n
+2	[WISH]	w ih sh
+2	[WISHA]	w ih sh ah
+2	[WISHBONE]	w ih sh b ow n
+2	[WISHBONES]	w ih sh b ow n z
+2	[WISHED]	w ih sh t
+2	[WISHER]	w ih sh er
+2	[WISHERS]	w ih sh er z
+2	[WISHES]	w ih sh ih z
+2	[WISHFUL]	w ih sh f ah l
+2	[WISHFULLY]	w ih sh f ah l iy
+2	[WISHFULNESS]	w ih sh f ah l n s ah n z
+2	[WISHFULNESSES]	w ih sh f ah l n s ah n z
+2	[WISHING]	w ih sh ih ng
+2	[WISHLESS]	w ih sh l ah s
+2	[WISING]	w ay z ih ng
+2	[WISP]	w ih s p
+2	[WISPED]	w ih s p t
+2	[WISPIER]	w ih s p ih ah r
+2	[WISPIEST]	w ih s p ih ih s t
+2	[WISPILY]	v ih s p ah l iy
+2	[WISPINESS]	w ih s p iy n ah s
+2	[WISPINESSES]	w ih s p ih n s ah n z
+2	[WISPING]	w ih s p ih ng
+2	[WISPISH]	w ih s p ih sh
+2	[WISPLIKE]	w ih s p l ay k
+2	[WISPS]	w ih s p s
+2	[WISPY]	w ih s p iy
+2	[WISS]	w ih s
+2	[WISSED]	w ih s t
+2	[WISSES]	w ay s ih z
+2	[WISSING]	w ih s ih ng
+2	[WIST]	w ih s t
+2	[WISTARIA]	w ih s t eh ah r iy ah
+2	[WISTARIAS]	w ih s t er iy z
+2	[WISTED]	w ih s t ih d
+2	[WISTERIA]	w ih s t eh r iy ah
+2	[WISTERIAS]	w ih s t ih ah r ih ah z
+2	[WISTFUL]	w ih s t f ah l
+2	[WISTFULLY]	w ih s t f ah l iy
+2	[WISTFULNESS]	w ih s t f ah l n ah s
+2	[WISTFULNESSES]	w ih s t f ah l n s ah n z
+2	[WISTING]	w ih s t ih ng
+2	[WISTS]	w ih s t s
+2	[WIT]	w ih t
+2	[WITAN]	w ih t ah n
+2	[WITANS]	w ih t ah n z
+2	[WITCH]	w ih ch
+2	[WITCHCRAFT]	w ih ch k r ae f t
+2	[WITCHCRAFTS]	w ih ch k r ae f t s
+2	[WITCHED]	w ih ch t
+2	[WITCHERIES]	w ih ch er iy z
+2	[WITCHERY]	w ih ch ah r ih
+2	[WITCHES]	w ih ch ah z
+2	[WITCHETTIES]	w ih ch ah t iy z
+2	[WITCHETTY]	w ih ch ih t iy
+2	[WITCHGRASS]	w ih t k g r ae s
+2	[WITCHGRASSES]	w ih t k s g r ae s
+2	[WITCHHOOD]	w ih ch hh uh d
+2	[WITCHHOODS]	w ih ch hh uh d z
+2	[WITCHIER]	w ih ch iy er
+2	[WITCHIEST]	w ih ch iy ch ah z
+2	[WITCHING]	w ih ch ih ng
+2	[WITCHINGS]	w ih ch ih ng z
+2	[WITCHLIKE]	w ih ch l ay k
+2	[WITCHWEED]	w ih ch w iy d
+2	[WITCHWEEDS]	w ih ch w eh d z
+2	[WITCHY]	w ih ch iy
+2	[WITE]	w ay t
+2	[WITED]	w ay t ih d
+2	[WITENAGEMOT]	w ih t ah n ah y ah m ow t
+2	[WITENAGEMOTE]	w ih t ih n jh ae m ah t ah t
+2	[WITENAGEMOTES]	w ih t ah n ah m ey t ih d
+2	[WITENAGEMOTS]	w ih t ih n ah g m ah t s
+2	[WITES]	w ay t s
+2	[WITH]	w ih dh
+2	[WITHAL]	w ih dh ao l
+2	[WITHDRAW]	w ih dh d r ao
+2	[WITHDRAWABLE]	w ih th d r ah w ah b ah l
+2	[WITHDRAWAL]	w ih dh d r ao ah l
+2	[WITHDRAWALS]	w ih th d r ao ah l z
+2	[WITHDRAWING]	w ih th d r ao ih ng
+2	[WITHDRAWN]	w ih th d r ao n
+2	[WITHDRAWNNESS]	w ih th d r ah n w ih n z ih z
+2	[WITHDRAWNNESSES]	w ih th d r ah n z w ey n z
+2	[WITHDRAWS]	w ih dh d r ao z
+2	[WITHDREW]	w ih th d r uw
+2	[WITHE]	w ih th
+2	[WITHED]	w ih dh d
+2	[WITHER]	w ih dh er
+2	[WITHERED]	w ih dh er d
+2	[WITHERER]	w ih dh er er
+2	[WITHERERS]	w ih dh er er z
+2	[WITHERING]	w ih dh er ih ng
+2	[WITHERINGLY]	w ih dh ah r ih ng l ih
+2	[WITHERINGS]	w ih dh er ih ng z
+2	[WITHERITE]	w ih th er ay t
+2	[WITHERITES]	w ih th er ih t s
+2	[WITHEROD]	w ih dh er d aa
+2	[WITHERODS]	w ih dh er ah d z
+2	[WITHERS]	w ih dh er z
+2	[WITHERSHINS]	w ih th er ih sh n ah s
+2	[WITHES]	w ih th s
+2	[WITHHELD]	w ih th hh eh l d
+2	[WITHHOLD]	w ih th hh ow l d
+2	[WITHHOLDER]	w ih th hh ow m d er
+2	[WITHHOLDERS]	w ih th hh ow l d er z
+2	[WITHHOLDING]	w ih th hh ow l d ih ng
+2	[WITHHOLDINGS]	w ih th hh ow l d ih ng z
+2	[WITHHOLDS]	w ih th hh ow l d z
+2	[WITHIER]	w ih th iy er
+2	[WITHIES]	w ih dh iy z
+2	[WITHIEST]	w ih th iy ah s t
+2	[WITHIN]	w ih dh ih n
+2	[WITHINDOORS]	w ih th ih n w uh d er z
+2	[WITHING]	w ih dh ih ng
+2	[WITHINS]	w ih th ih n z
+2	[WITHOUT]	w ih th aw t
+2	[WITHOUTDOORS]	w ih th ah d aw t er z
+2	[WITHOUTS]	w ih th ah t s
+2	[WITHSTAND]	w ih th s t ae n d
+2	[WITHSTANDING]	w ih th s t ae n d ih ng
+2	[WITHSTANDS]	w ih th s t ae n d z
+2	[WITHSTOOD]	w ih th s t uh d
+2	[WITHY]	w ih dh iy
+2	[WITING]	w ay t ih ng
+2	[WITLESS]	w ih t l ah s
+2	[WITLESSLY]	w ih t l ah s l iy
+2	[WITLESSNESS]	w ih t l ah s n ah s
+2	[WITLESSNESSES]	w ih t l ah s n ah s
+2	[WITLING]	w ih t l ih ng
+2	[WITLINGS]	w ih t l ih ng z
+2	[WITLOOF]	w ih t l ao f
+2	[WITLOOFS]	w ih t l ao f s
+2	[WITNESS]	w ih t n ah s
+2	[WITNESSED]	w ih t n ah s t
+2	[WITNESSER]	w ih t n ah s er
+2	[WITNESSERS]	w ih t n ah s er z
+2	[WITNESSES]	w ih t n ah s ah z
+2	[WITNESSING]	w ih t n ah s ih ng
+2	[WITNEY]	w ih t n ih
+2	[WITNEYS]	w ih t n iy z
+2	[WITS]	w ih t s
+2	[WITTED]	w ih t ih d
+2	[WITTER]	w ih t er
+2	[WITTERED]	w ih t er d
+2	[WITTERING]	w ih t er ih ng
+2	[WITTERS]	w ih t er z
+2	[WITTICISM]	w ih t ih s ih z ah m
+2	[WITTICISMS]	w ih t ih s ih z ah m z
+2	[WITTIER]	w ih t iy er
+2	[WITTIEST]	w ih t ih ih s t
+2	[WITTILY]	w ih t ah l iy
+2	[WITTINESS]	w ih t ah n z
+2	[WITTINESSES]	w ih t ih n s iy z
+2	[WITTING]	w ih t ih ng
+2	[WITTINGLY]	w ih t ih ng l iy
+2	[WITTINGS]	w ih t ih ng z
+2	[WITTOL]	w ih t ah l
+2	[WITTOLS]	w ih t ah l z
+2	[WITTY]	w ih t iy
+2	[WIVE]	w ay v
+2	[WIVED]	w ay v d
+2	[WIVER]	w ay v er
+2	[WIVERN]	w ih v er n
+2	[WIVERNS]	w ih v er n z
+2	[WIVERS]	w ay v er z
+2	[WIVES]	w ay v z
+2	[WIVING]	w ay v ih ng
+2	[WIZ]	w ih z
+2	[WIZARD]	w ih z er d
+2	[WIZARDER]	w ih z er d er
+2	[WIZARDEST]	w ih z er d ae s t
+2	[WIZARDLY]	w ih z er d l iy
+2	[WIZARDRIES]	w ay z d r ey z
+2	[WIZARDRY]	w ih z er d r iy
+2	[WIZARDS]	w ih z er d z
+2	[WIZEN]	w ay z ah n
+2	[WIZENED]	w ay z ah n d
+2	[WIZENING]	w ay z ah n ih ng
+2	[WIZENS]	w ay z ah n z
+2	[WIZES]	w ay z ah z
+2	[WIZZEN]	w ih z ah n
+2	[WIZZENS]	w ih z ah n z
+2	[WIZZES]	w ih z ih z
+2	[WO]	w ow
+2	[WOAD]	w ow d
+2	[WOADED]	w ow d ih d
+2	[WOADS]	w aa d z
+2	[WOADWAX]	w aa d w aa k s
+2	[WOADWAXEN]	w ao d w ao s k ah n
+2	[WOADWAXENS]	w ao d w ao k s ah n z
+2	[WOADWAXES]	w ao d w aa k s ih z
+2	[WOALD]	w ow l d
+2	[WOALDS]	w ow l d z
+2	[WOBBLE]	w aa b ah l
+2	[WOBBLED]	w aa b ah l d
+2	[WOBBLER]	w aa b l ah
+2	[WOBBLERS]	w aa b l ah z
+2	[WOBBLES]	w ao b l z
+2	[WOBBLIER]	w ao b l ih ah r
+2	[WOBBLIES]	w aa b ah l iy z
+2	[WOBBLIEST]	w ao b l ih ih s t
+2	[WOBBLINESS]	w aa b ah l n ah s
+2	[WOBBLINESSES]	w aa b ah l ah n s ah z
+2	[WOBBLING]	w aa b ah l ih ng
+2	[WOBBLY]	w aa b ah l iy
+2	[WOBEGONE]	w ow b ah g ow n
+2	[WODGE]	w aa jh
+2	[WODGES]	w aa jh ih z
+2	[WOE]	w ow
+2	[WOEBEGONE]	w ow b ih g ao n
+2	[WOEBEGONENESS]	w ow b ih g aa n ih s ah n z
+2	[WOEBEGONENESSES]	w ow b ih g ah n iy s ah n z
+2	[WOEFUL]	w ow f ah l
+2	[WOEFULLER]	w ow f ah l er
+2	[WOEFULLEST]	w ow f ah l ah s t
+2	[WOEFULLY]	w ow f ah l iy
+2	[WOEFULNESS]	w ow f ah l ah n s ah s
+2	[WOEFULNESSES]	w w ow f eh l ah n s ah z
+2	[WOENESS]	w ey n ih s
+2	[WOENESSES]	w ah n eh s ih z
+2	[WOES]	w ow z
+2	[WOESOME]	w ow s ah m
+2	[WOFUL]	w ah f ah l
+2	[WOFULLER]	w ah f ah l er
+2	[WOFULLEST]	w ah f ah l ah s t
+2	[WOFULLY]	w ah f ah l iy
+2	[WOGGLE]	w ao g ah l
+2	[WOGGLES]	w ao g ah l z
+2	[WOK]	w aa k
+2	[WOKE]	w ow k
+2	[WOKEN]	w ow k ah n
+2	[WOKENESS]	w ow k n ah s
+2	[WOKENESSES]	w eh k ah n eh s ih s
+2	[WOKER]	w ow k er
+2	[WOKEST]	w ow k ih s t
+2	[WOKS]	w aa k s
+2	[WOLD]	w ow l d
+2	[WOLDS]	w ow l d z
+2	[WOLF]	w uh l f
+2	[WOLFBERRIES]	w uh l f b eh r iy z
+2	[WOLFBERRY]	w uh l f b eh r iy
+2	[WOLFED]	w uh l f t
+2	[WOLFER]	w uh l f er
+2	[WOLFERS]	w uh l f er z
+2	[WOLFFISH]	w uh l f f ih sh
+2	[WOLFFISHES]	w uh l f ih sh ih z
+2	[WOLFHOUND]	w uh l f hh aw n d
+2	[WOLFHOUNDS]	w uh l f hh aw n d z
+2	[WOLFING]	w uh l f ih ng
+2	[WOLFISH]	w uh l f iy sh
+2	[WOLFISHLY]	w uh l f ih s l iy
+2	[WOLFISHNESS]	w uh l f ih sh n ah s
+2	[WOLFISHNESSES]	w uh l f ih s n ah s
+2	[WOLFLIKE]	w uh l f l ay k
+2	[WOLFRAM]	w uh l f r ae m
+2	[WOLFRAMITE]	w uh l f r ah m ey t
+2	[WOLFRAMITES]	w uh l f r ey m ih t s
+2	[WOLFRAMS]	w uh l f r ae m z
+2	[WOLFS]	w uh l f s
+2	[WOLFSBANE]	w uh l f s b ey n
+2	[WOLFSBANES]	w uh l f s b ey n z
+2	[WOLFSKIN]	w uh l f s k ih n
+2	[WOLFSKINS]	w uh l f s k ih n z
+2	[WOLLASTONITE]	w aa l ah s t aa n t ah s
+2	[WOLLASTONITES]	w aa l ah s t aa n t ih s t
+2	[WOLVER]	w ow l v er
+2	[WOLVERINE]	w uh l v er iy n
+2	[WOLVERINES]	w uh l v er ah n z
+2	[WOLVERS]	w ow l v er z
+2	[WOLVES]	w uh l v z
+2	[WOMAN]	w uh m ah n
+2	[WOMANED]	w uh m ah n d
+2	[WOMANHOOD]	w uh m ah n hh uh d
+2	[WOMANHOODS]	w uh m ah n hh uh d z
+2	[WOMANING]	w uh m ah n ih ng
+2	[WOMANISE]	w uh m ah n ay z
+2	[WOMANISED]	w ow m ah n ay z d
+2	[WOMANISER]	w ow m ah n ih s er
+2	[WOMANISERS]	w ow m ah n ih s er z
+2	[WOMANISES]	w uh m ah n ah s ih z
+2	[WOMANISH]	w uh m ah n ih sh
+2	[WOMANISHLY]	w uh m ah n ih sh l iy
+2	[WOMANISHNESS]	w uh m ah n sh ah n z
+2	[WOMANISHNESSES]	w ow m ah n ih sh n ah s
+2	[WOMANISING]	w ah m ae n ih s ih ng
+2	[WOMANISM]	w uh m ah n ih z ah m
+2	[WOMANISMS]	w uh m ah n ih z ah m z
+2	[WOMANIST]	w ow m ah n ih s t
+2	[WOMANISTS]	w ow m ah n ih s t s
+2	[WOMANIZE]	w uh m ah n ay z
+2	[WOMANIZED]	w uh m ah n ay z d
+2	[WOMANIZER]	w uh m ah n ay z er
+2	[WOMANIZERS]	w uh m ah n ay z ah z
+2	[WOMANIZES]	w uh m ah n ay z ih z
+2	[WOMANIZING]	w uh m ah n ay z ih ng
+2	[WOMANKIND]	w uh m ah n k ay n d
+2	[WOMANKINDS]	w uh m ah ng k ah n d z
+2	[WOMANLESS]	w uh m ah n l ah s
+2	[WOMANLIER]	w uh m ah n l ih ah r
+2	[WOMANLIEST]	w uh m ah n l ih ih s t
+2	[WOMANLIKE]	w uh m ah n l ay k
+2	[WOMANLINESS]	w uh m ah n l ih n ah s
+2	[WOMANLINESSES]	w ow m ah n l ey n iy z
+2	[WOMANLY]	w uh m ah n l iy
+2	[WOMANNED]	w ah m ae n d
+2	[WOMANNESS]	w ah m ae n ah s
+2	[WOMANNESSES]	w uw m ae n ah s ah s
+2	[WOMANNING]	w uh m ah n ih ng
+2	[WOMANPOWER]	w ow m ah n w aw p er
+2	[WOMANPOWERS]	w ow m ah n w aw p er z
+2	[WOMANS]	w uh m ah n z
+2	[WOMB]	w uw m
+2	[WOMBAT]	w aa m b ae t
+2	[WOMBATS]	w aa m b ae t s
+2	[WOMBED]	w aa m d
+2	[WOMBIER]	w aa m b iy er
+2	[WOMBIEST]	w aa m b iy ah s t
+2	[WOMBLIKE]	w ao m b l ay k
+2	[WOMBS]	w uw m z
+2	[WOMBY]	w aa m b iy
+2	[WOMEN]	w ih m ah n
+2	[WOMENFOLK]	w ih m ih n f ow k
+2	[WOMENFOLKS]	w ih m ah n f aa k s
+2	[WOMENKIND]	w ih m k ah n d ae n t s
+2	[WOMENKINDS]	w ih m k ah n d ae n s ih z
+2	[WOMENSWEAR]	w ow m z w aa n s er
+2	[WOMENSWEARS]	w uh m z w aa n z er z
+2	[WOMERA]	w ah m eh r ah
+2	[WOMERAS]	w ah m eh r ah s
+2	[WOMMERA]	w aa m er ah
+2	[WOMMERAS]	w ah m eh r ah s
+2	[WOMYN]	w ih m ih n
+2	[WON]	w ah n
+2	[WONDER]	w ah n d er
+2	[WONDERED]	w ah n d er d
+2	[WONDERER]	w ah n d er er
+2	[WONDERERS]	w ah n d er er z
+2	[WONDERFUL]	w ah n d er f ah l
+2	[WONDERFULLY]	w ah n d er f ah l iy
+2	[WONDERFULNESS]	w ah n d er f ah l n ah s
+2	[WONDERFULNESSES]	w ah n d er f ah l ah n s ah z
+2	[WONDERING]	w ah n d er ih ng
+2	[WONDERINGLY]	w ah n d r ih ng l ih
+2	[WONDERLAND]	w ah n d er l ae n d
+2	[WONDERLANDS]	w ah n d ah l ae n d z
+2	[WONDERMENT]	w ah n d er m ah n t
+2	[WONDERMENTS]	w ah n d er m ah n t s
+2	[WONDERS]	w ah n d er z
+2	[WONDERSTRUCK]	w ah n d er s t r ah k
+2	[WONDERWORK]	w ah n d er w er k
+2	[WONDERWORKS]	w ah n d er w er k s
+2	[WONDROUS]	w ah n d r ah s
+2	[WONDROUSLY]	w ay n d r ah s l iy
+2	[WONDROUSNESS]	w ah n d r aw n z ih z
+2	[WONDROUSNESSES]	w ah n d r ah s iy n z
+2	[WONK]	w aa ng k
+2	[WONKERIES]	w ah ng k er iy z
+2	[WONKERY]	w ah ng k er iy
+2	[WONKIER]	w ah ng k iy er
+2	[WONKIEST]	w aa n k iy ah s t
+2	[WONKILY]	w aa n k ah l iy
+2	[WONKINESS]	w ah ng k n iy z
+2	[WONKINESSES]	w aa n k ih n s ah n z
+2	[WONKISH]	w aa n ih k s ih
+2	[WONKISHNESS]	w aa ng k ih n sh ih z ah n
+2	[WONKISHNESSES]	w aa ng k ih n sh ih n s ah z
+2	[WONKS]	w aa ng k s
+2	[WONKY]	w aa ng k ih
+2	[WONNED]	w ah n d
+2	[WONNER]	w ah n er
+2	[WONNERS]	w ah n er z
+2	[WONNING]	w ah n ih ng
+2	[WONS]	w aa n z
+2	[WONT]	w ow n t
+2	[WONTED]	w ow n t ih d
+2	[WONTEDLY]	w ow n t ih d l iy
+2	[WONTEDNESS]	w ah n t d ah n d s
+2	[WONTEDNESSES]	w ah n t ah d n ih s ah z
+2	[WONTING]	w ah n t ih ng
+2	[WONTON]	w aa n t aa n
+2	[WONTONS]	w aa n t ah n z
+2	[WONTS]	w aa n t s
+2	[WOO]	w uw
+2	[WOOABLE]	w ow b ah l
+2	[WOOD]	w uh d
+2	[WOODBIN]	w uh d b ih n
+2	[WOODBIND]	w uh d b ih n d
+2	[WOODBINDS]	w uh d b ih n d z
+2	[WOODBINE]	w uh d b ay n
+2	[WOODBINES]	w uh d b ay n z
+2	[WOODBINS]	w uh d b ih n z
+2	[WOODBLOCK]	w uh d b l aa k
+2	[WOODBLOCKS]	w uh d b l aa k s
+2	[WOODBORER]	w uh d b er er
+2	[WOODBORERS]	w uh d b er z
+2	[WOODBOX]	w uh d b aa k s
+2	[WOODBOXES]	w uh d b aa k s ih z
+2	[WOODCARVER]	w uh d k aa r v er
+2	[WOODCARVERS]	w uh d k aa r v er z
+2	[WOODCARVING]	w uh d k aa r v ih ng
+2	[WOODCARVINGS]	w uh d k aa r v ih ng z
+2	[WOODCHAT]	w uh d ch ae t
+2	[WOODCHATS]	w uh d ch ae t s
+2	[WOODCHOPPER]	w uh d k ah p er
+2	[WOODCHOPPERS]	w uh d k ah p er z
+2	[WOODCHUCK]	w uh d ch ah k
+2	[WOODCHUCKS]	w uh d ch ah k s
+2	[WOODCOCK]	w uh d k aa k
+2	[WOODCOCKS]	w uh d k ao k s
+2	[WOODCRAFT]	w uh d k r aa f t
+2	[WOODCRAFTS]	w uh d k r aa f t s
+2	[WOODCUT]	w uh d k ah t
+2	[WOODCUTS]	w uh d k ah t s
+2	[WOODCUTTER]	w uh d k ah t er
+2	[WOODCUTTERS]	w uh d k ah t ah z
+2	[WOODCUTTING]	w uh d k ah t ih ng
+2	[WOODCUTTINGS]	w uh d k ah t ih ng z
+2	[WOODED]	w uh d ih d
+2	[WOODEN]	w uh d ah n
+2	[WOODENER]	w uh d ah n er
+2	[WOODENEST]	w uh d ah n ah s t
+2	[WOODENHEAD]	w uh d ah n hh eh d
+2	[WOODENHEADED]	w uh d n hh eh d ih d
+2	[WOODENHEADS]	w uh d ah n hh eh d z
+2	[WOODENLY]	w uh d ah n l iy
+2	[WOODENNESS]	w uh d ah n ah s
+2	[WOODENNESSES]	w uh d ah n s ah n z
+2	[WOODENWARE]	w uh d ah n w eh r
+2	[WOODENWARES]	w uh d ah n w aa r z
+2	[WOODFERN]	w uh d f er n
+2	[WOODFERNS]	w uh d f eh n er z
+2	[WOODGRAIN]	w uh d g r ey n
+2	[WOODGRAINS]	w uh d g r ey n z
+2	[WOODHEN]	w uh d hh eh n
+2	[WOODHENS]	w uh d hh ah n z
+2	[WOODIE]	w uh d iy
+2	[WOODIER]	w uh d ih ah r
+2	[WOODIES]	w uh d iy z
+2	[WOODIEST]	w uh d ih ih s t
+2	[WOODINESS]	w uh d ah n ah s
+2	[WOODINESSES]	w uh d ah n ah s
+2	[WOODING]	w uh d ih ng
+2	[WOODLAND]	w uh d l ae n d
+2	[WOODLANDER]	w uh d l ae n d er
+2	[WOODLANDERS]	w uh d l ae n d er z
+2	[WOODLANDS]	w uh d l ae n d z
+2	[WOODLARK]	w uh d l aa r k
+2	[WOODLARKS]	w uh d l aa r k s
+2	[WOODLESS]	w uh d l ah s
+2	[WOODLICE]	w uh d l ay s
+2	[WOODLORE]	w uh d l ao r
+2	[WOODLORES]	w uh d l ao r z
+2	[WOODLOT]	w uh d l aa t
+2	[WOODLOTS]	w uh d l aa t s
+2	[WOODLOUSE]	w uh d l aw s
+2	[WOODMAN]	w uh d m ah n
+2	[WOODMEN]	w uh d m eh n
+2	[WOODMICE]	w uh d m ay s
+2	[WOODMOUSE]	w uh d m ah s
+2	[WOODNOTE]	w uh d n ow t
+2	[WOODNOTES]	w uh d n ow t s
+2	[WOODPECKER]	w uh d p eh k er
+2	[WOODPECKERS]	w uh d p eh k er z
+2	[WOODPILE]	w uh d p ay l
+2	[WOODPILES]	w uh d p ay l z
+2	[WOODRAT]	w uh d r ae t
+2	[WOODRATS]	w uh d r ae t s
+2	[WOODRUFF]	w uh d r ah f
+2	[WOODRUFFS]	w uh d r ah s f s
+2	[WOODRUSH]	w uh d r ah sh
+2	[WOODRUSHES]	w uh d r ah sh ah z
+2	[WOODS]	w uh d z
+2	[WOODSHED]	w uh d sh eh d
+2	[WOODSHEDDED]	w uh d sh eh d t
+2	[WOODSHEDDING]	w uh d sh eh d ih ng
+2	[WOODSHEDS]	w uh d sh eh d z
+2	[WOODSIA]	w uh d z iy ah
+2	[WOODSIAS]	w uh d z iy ah z
+2	[WOODSIER]	w uh d s iy er
+2	[WOODSIEST]	w uh d s ay ah s t
+2	[WOODSMAN]	w uh d z m ae n
+2	[WOODSMANSHIP]	w uh d z m ae n sh ih p
+2	[WOODSMANSHIPS]	w uh d z m ae n sh ih p s
+2	[WOODSMEN]	w uh d z m ah n
+2	[WOODSMOKE]	w uh d s m ow k
+2	[WOODSMOKES]	w uh d s m ow k s
+2	[WOODSTOVE]	w uh d s t uw p t
+2	[WOODSTOVES]	w uh d s t ow p s
+2	[WOODSY]	w uh d z iy
+2	[WOODTONE]	w uh d t ow n
+2	[WOODTONES]	w uh d t ow n z
+2	[WOODWASP]	w uh d w ae s
+2	[WOODWASPS]	w uh d w ae s p s
+2	[WOODWAX]	w uh d w eh k s
+2	[WOODWAXEN]	w uh d w eh k s ah n
+2	[WOODWAXENS]	w uh d w eh k s ah n z
+2	[WOODWAXES]	w uh d w eh k s ih z
+2	[WOODWIND]	w uh d w ih n d
+2	[WOODWINDS]	w uh d w ih n d z
+2	[WOODWORK]	w uh d w er k
+2	[WOODWORKER]	w uh d w er k er
+2	[WOODWORKERS]	w uh d w er k er z
+2	[WOODWORKING]	w uh d w er k ih ng
+2	[WOODWORKINGS]	w uh d w er k ih ng z
+2	[WOODWORKS]	w uh d w er k s
+2	[WOODWORM]	w uh d w er m
+2	[WOODWORMS]	w uh d w er m z
+2	[WOODY]	w uh d iy
+2	[WOODYARD]	w uh d y aa r d
+2	[WOODYARDS]	w uh d y aa r d z
+2	[WOOED]	w uw d
+2	[WOOER]	w uw ah
+2	[WOOERS]	w uw ah z
+2	[WOOF]	w uw f
+2	[WOOFED]	w uw f t
+2	[WOOFER]	w uh f er
+2	[WOOFERS]	w uh f er z
+2	[WOOFING]	w uh f ih ng
+2	[WOOFS]	w uh f s
+2	[WOOING]	w uw ih ng
+2	[WOOINGLY]	w oy n ih l jh iy
+2	[WOOL]	w uh l
+2	[WOOLED]	w uw l d
+2	[WOOLEN]	w uh l ah n
+2	[WOOLENS]	w uh l ah n z
+2	[WOOLER]	w uh l er
+2	[WOOLERS]	w uh l er z
+2	[WOOLFELL]	w uh l f eh l
+2	[WOOLFELLS]	w uh l f eh l z
+2	[WOOLGATHER]	w uh l g ae dh ah r
+2	[WOOLGATHERED]	w uh l g hh eh t er d
+2	[WOOLGATHERER]	w uh l g ah th er
+2	[WOOLGATHERERS]	w uh l g ah th er z
+2	[WOOLGATHERING]	w uh l g ae dh ah r ih ng
+2	[WOOLGATHERINGS]	w uh l p hh ey g er sh ih p n s
+2	[WOOLGATHERS]	w uh l g ah th er z
+2	[WOOLGROWER]	w uh l g r ow er
+2	[WOOLGROWERS]	w uh l g r ow z er
+2	[WOOLHAT]	w uh l hh ah t
+2	[WOOLHATS]	w uh l hh ah t s
+2	[WOOLIE]	w uh l iy
+2	[WOOLIER]	w uh l ih ah r
+2	[WOOLIES]	w uh l ih z
+2	[WOOLIEST]	w uh l ih ih s t
+2	[WOOLINESS]	w uh l ih n s ah z
+2	[WOOLINESSES]	w uh l ih n eh s ih z
+2	[WOOLLED]	w uh l d
+2	[WOOLLEN]	w uh l ah n
+2	[WOOLLENS]	w uh l ah n z
+2	[WOOLLIER]	w uh l ih ah r
+2	[WOOLLIES]	w uh l iy z
+2	[WOOLLIEST]	w uh l ih ih s t
+2	[WOOLLIKE]	w uh l ay k
+2	[WOOLLILY]	w uh l ay l iy
+2	[WOOLLINESS]	w uh l ay n z
+2	[WOOLLINESSES]	w uh l ih n ah s
+2	[WOOLLY]	w uh l iy
+2	[WOOLMAN]	w uh l m ah n
+2	[WOOLMEN]	w uh l m ah n
+2	[WOOLPACK]	w uh l p ae k
+2	[WOOLPACKS]	w uh l p ae k s
+2	[WOOLS]	w uh l z
+2	[WOOLSACK]	w uh l s ae k
+2	[WOOLSACKS]	w uh l s ae k s
+2	[WOOLSHED]	w uh l sh t
+2	[WOOLSHEDS]	w uh l sh t eh d z
+2	[WOOLSKIN]	w uh l s k ih n
+2	[WOOLSKINS]	w uh l s k ih n z
+2	[WOOLWORK]	w uh l w er k
+2	[WOOLWORKS]	w uh l w er k s
+2	[WOOLY]	w uh l iy
+2	[WOOMERA]	w uh m r ae
+2	[WOOMERAS]	w uh m er ah z
+2	[WOONERF]	w uh n er f
+2	[WOONERFS]	w uh n er f s
+2	[WOOPIE]	w uw p iy
+2	[WOOPIES]	w uw p iy z
+2	[WOOPS]	w uw p s
+2	[WOOPSED]	w uw p s t
+2	[WOOPSES]	w uw p s ih z
+2	[WOOPSING]	w uw p s ih ng
+2	[WOOPY]	w uw p iy
+2	[WOORALI]	w uh r aa l iy
+2	[WOORALIS]	w uh r ah l ah s
+2	[WOORARI]	w uh r aa r iy
+2	[WOORARIS]	w uh r aa r ih s
+2	[WOOS]	w uw z
+2	[WOOSH]	w uw sh
+2	[WOOSHED]	w uh sh t
+2	[WOOSHES]	w uh sh ah z
+2	[WOOSHING]	w uh sh ih ng
+2	[WOOZIER]	w uw z iy er
+2	[WOOZIEST]	w uw z iy ah s t
+2	[WOOZILY]	w uw z ih l iy
+2	[WOOZINESS]	w uh z ah n z ih z
+2	[WOOZINESSES]	w uh z ah n s ah n z
+2	[WOOZY]	w uw z iy
+2	[WORD]	w er d
+2	[WORDAGE]	w er d ih jh
+2	[WORDAGES]	w er d ih jh ih z
+2	[WORDBOOK]	w er d b uh k
+2	[WORDBOOKS]	w er d b uh k s
+2	[WORDED]	w er d ih d
+2	[WORDIE]	w er d iy
+2	[WORDIER]	w er d ih ah r
+2	[WORDIES]	w er d iy z
+2	[WORDIEST]	w er d ih ih s t
+2	[WORDILY]	w er d ih l ih
+2	[WORDINESS]	w er d ih n ah s
+2	[WORDINESSES]	w er d ah n ah s
+2	[WORDING]	w er d ih ng
+2	[WORDINGS]	w er d ih ng z
+2	[WORDLESS]	w er d l ah s
+2	[WORDLESSLY]	w er d l ah s l iy
+2	[WORDLESSNESS]	w er d l ah s n ah s
+2	[WORDLESSNESSES]	w er d l ah s n ah s
+2	[WORDMONGER]	w er d m aa ng g er
+2	[WORDMONGERS]	w er d m aa ng er z
+2	[WORDPLAY]	w er d p l ey
+2	[WORDPLAYS]	w er d p l ey z
+2	[WORDS]	w er d z
+2	[WORDSMITH]	w er d s m ih th
+2	[WORDSMITHERIES]	w er d s m ih dh er sh iy n
+2	[WORDSMITHERY]	w er d s m ih dh er
+2	[WORDSMITHS]	w er d s m ih th s
+2	[WORDY]	w er d iy
+2	[WORE]	w ao r
+2	[WORK]	w er k
+2	[WORKABILITIES]	w er k ah b ah l ah t iy z ih z
+2	[WORKABILITY]	w er k ah b ae l ah t iy
+2	[WORKABLE]	w er k ah b ah l
+2	[WORKABLENESS]	w er k ah b l ah n s ah z
+2	[WORKABLENESSES]	w er k ah b l ae n s ah n z
+2	[WORKABLY]	w er k ah b l iy
+2	[WORKADAY]	w er k ah d ey
+2	[WORKAHOLIC]	w er k ah hh aa l ih k
+2	[WORKAHOLICS]	w er k ah hh aa l ih k s
+2	[WORKAHOLISM]	w er k ah hh ao l ah m ih s t
+2	[WORKAHOLISMS]	w er k ah hh ah l ih z ah m z
+2	[WORKAROUND]	w er k er aw n d
+2	[WORKAROUNDS]	w er k er aa n d z
+2	[WORKBAG]	w er k b ae g
+2	[WORKBAGS]	w er k b ae g z
+2	[WORKBASKET]	w er k b aa s k ih t
+2	[WORKBASKETS]	w er k b aa s k ih t s
+2	[WORKBENCH]	w er k b eh n ch
+2	[WORKBENCHES]	w er k b eh n ch ih z
+2	[WORKBOAT]	w er k b ow t
+2	[WORKBOATS]	w er k b ow t s
+2	[WORKBOOK]	w er k b uh k
+2	[WORKBOOKS]	w er k b uh k s
+2	[WORKBOOT]	w er k b uh t
+2	[WORKBOOTS]	w er k b uh t s
+2	[WORKBOX]	w er k b ao k s
+2	[WORKBOXES]	w er k b ao k s ih z
+2	[WORKDAY]	w er k d ey
+2	[WORKDAYS]	w er k d ey z
+2	[WORKED]	w er k t
+2	[WORKER]	w er k er
+2	[WORKERS]	w er k er z
+2	[WORKFARE]	w er k f eh r
+2	[WORKFARES]	w er k f er z
+2	[WORKFLOW]	w er k f l ow
+2	[WORKFLOWS]	w er k f l ow z
+2	[WORKFOLK]	w er k f uh k
+2	[WORKFOLKS]	w er k f ao k s
+2	[WORKFORCE]	w er k f ao r s
+2	[WORKFORCES]	w er k f ao r s ih z
+2	[WORKGROUP]	w er k g r uw p
+2	[WORKGROUPS]	w er k g r uw p s
+2	[WORKHORSE]	w er k hh ao r s
+2	[WORKHORSES]	w er k hh ao r s ih z
+2	[WORKHOUR]	w er k hh aw r
+2	[WORKHOURS]	w er k hh ao r z
+2	[WORKHOUSE]	w er k hh aw s
+2	[WORKHOUSES]	w er k hh aw z ih z
+2	[WORKING]	w er k ih ng
+2	[WORKINGMAN]	w er k ih ng m ah n
+2	[WORKINGMEN]	w er k ih ng m ah n
+2	[WORKINGS]	w er k ih ng z
+2	[WORKINGWOMAN]	w er k ih ng g w aa m
+2	[WORKINGWOMEN]	w er k ih ng g w aa m
+2	[WORKLESS]	w er k l ah s
+2	[WORKLESSNESS]	w er k l ah s n ah s
+2	[WORKLESSNESSES]	w er k l ah s n ah s
+2	[WORKLOAD]	w er k l ow d
+2	[WORKLOADS]	w er k l ow d z
+2	[WORKMAN]	w er k m ah n
+2	[WORKMANLIKE]	w er k m ae n l ay k
+2	[WORKMANLY]	w er k m ah n l iy
+2	[WORKMANSHIP]	w er k m ah n sh ih p
+2	[WORKMANSHIPS]	w er k m ah n sh ih p s
+2	[WORKMATE]	w er k m ey t
+2	[WORKMATES]	w er k m ey t s
+2	[WORKMEN]	w er k m ih n
+2	[WORKOUT]	w er k aw t
+2	[WORKOUTS]	w er k aw t s
+2	[WORKPEOPLE]	w er k p iy p l l
+2	[WORKPIECE]	w er k p iy k ah p
+2	[WORKPIECES]	w er k p iy k ah s
+2	[WORKPLACE]	w er k p l ey s
+2	[WORKPLACES]	w er k p l ey s ih z
+2	[WORKPRINT]	w er k p r ih n t
+2	[WORKPRINTS]	w er k p r ih n t s
+2	[WORKROOM]	w er k r uw m
+2	[WORKROOMS]	w er k r uw m z
+2	[WORKS]	w er k s
+2	[WORKSHEET]	w er k sh iy t
+2	[WORKSHEETS]	w er k sh iy t s
+2	[WORKSHOP]	w er k sh aa p
+2	[WORKSHOPPED]	w er k s hh ow p t
+2	[WORKSHOPPING]	w er k s p hh ao ih ng
+2	[WORKSHOPS]	w er k sh aa p s
+2	[WORKSITE]	w er k s ay t
+2	[WORKSITES]	w er k s ay t s
+2	[WORKSONG]	w er k s aa ng
+2	[WORKSONGS]	w er k s ih ng z
+2	[WORKSPACE]	w er k s p ey s
+2	[WORKSPACES]	w er k s p ey s ih z
+2	[WORKSTATION]	w er k s t ey sh ah n
+2	[WORKSTATIONS]	w er k s t ey sh ah n z
+2	[WORKTABLE]	w er k t ey b l
+2	[WORKTABLES]	w er k t ey b l z
+2	[WORKTOP]	w er k t aa p
+2	[WORKTOPS]	w er k t aa p s
+2	[WORKUP]	w er k ah p
+2	[WORKUPS]	w er k ah p s
+2	[WORKWEAR]	w er k w eh r
+2	[WORKWEARS]	w er k w eh r z
+2	[WORKWEEK]	w er k w iy k
+2	[WORKWEEKS]	w er k w iy k s
+2	[WORKWOMAN]	w er k w uh m ah n
+2	[WORKWOMEN]	w er k w uh m ah n
+2	[WORLD]	w er l d
+2	[WORLDBEAT]	w er l d b iy t
+2	[WORLDBEATS]	w er l d iy b ae t s
+2	[WORLDBUILDING]	w er l d z b ey ih ng
+2	[WORLDBUILDINGS]	w er l d g ih n sh ah z
+2	[WORLDER]	w er l d er
+2	[WORLDERS]	w er l d er z
+2	[WORLDLIER]	w er l d l ih ah r
+2	[WORLDLIEST]	w er l d l ih ih s t
+2	[WORLDLINESS]	w er l d l iy n ah s
+2	[WORLDLINESSES]	w er l d l iy n ah s
+2	[WORLDLING]	w er l d ah n s
+2	[WORLDLINGS]	w er l d l ih ng z
+2	[WORLDLY]	w er l d l iy
+2	[WORLDS]	w er l d z
+2	[WORLDVIEW]	w er l d v y uw
+2	[WORLDVIEWS]	w er l d v y uw z
+2	[WORLDWIDE]	w er l d w ay d
+2	[WORM]	w er m
+2	[WORMCAST]	w er m k aa s t
+2	[WORMCASTS]	w er m k aa s t s
+2	[WORMED]	w er m d
+2	[WORMER]	w er m er
+2	[WORMERS]	w er m er z
+2	[WORMGEAR]	w er m g er
+2	[WORMGEARS]	w er m g er z
+2	[WORMHOLE]	w er m hh ao l
+2	[WORMHOLES]	w er m hh ao l z
+2	[WORMIER]	w er m ih ah r
+2	[WORMIEST]	w er m ih ih s t
+2	[WORMIL]	w er m ah l
+2	[WORMILS]	w er m ah l z
+2	[WORMINESS]	w er m iy n ah s
+2	[WORMINESSES]	w er m ah n ah s
+2	[WORMING]	w er m ih ng
+2	[WORMISH]	w er m ih sh
+2	[WORMLIKE]	w er m l ay k
+2	[WORMROOT]	w er m r uw t
+2	[WORMROOTS]	w er m r uw t s
+2	[WORMS]	w er m z
+2	[WORMSEED]	w er m s iy d
+2	[WORMSEEDS]	w er m s iy d z
+2	[WORMWHEEL]	w er m w eh l
+2	[WORMWHEELS]	w er m w iy l z
+2	[WORMWOOD]	w er m w uh d
+2	[WORMWOODS]	w er m w uh d z
+2	[WORMY]	w er m ih
+2	[WORN]	w ao r n
+2	[WORNNESS]	w er n ah s
+2	[WORNNESSES]	w er n ah s ah s
+2	[WORRIED]	w er iy d
+2	[WORRIEDLY]	w er iy d l iy
+2	[WORRIER]	w er iy er
+2	[WORRIERS]	w er iy er z
+2	[WORRIES]	w er iy z
+2	[WORRIMENT]	w er m ah n t
+2	[WORRIMENTS]	w er m ah n t s
+2	[WORRISOME]	w er iy s ah m
+2	[WORRISOMELY]	w er ih s m ah l iy
+2	[WORRISOMENESS]	w er ah s ah m n ah s
+2	[WORRISOMENESSES]	w er ah s ah m ah n s ih z
+2	[WORRIT]	w er ih t
+2	[WORRITED]	w er ah t ah d
+2	[WORRITING]	w er ah t ih ng
+2	[WORRITS]	w er ih t s
+2	[WORRY]	w er iy
+2	[WORRYING]	w er iy ih ng
+2	[WORRYINGLY]	w ah r ih ih ng l ih
+2	[WORRYWART]	w ah r ih w ao t
+2	[WORRYWARTS]	w er w er t s
+2	[WORSE]	w er s
+2	[WORSEN]	w er s ah n
+2	[WORSENED]	w er s ah n d
+2	[WORSENING]	w er s ah n ih ng
+2	[WORSENS]	w er s ah n z
+2	[WORSER]	w er s er
+2	[WORSES]	w er s ah z
+2	[WORSET]	w er s eh t
+2	[WORSETS]	w er s t s
+2	[WORSHIP]	w er sh ah p
+2	[WORSHIPED]	w er sh ih p t
+2	[WORSHIPER]	w er sh ah p er
+2	[WORSHIPERS]	w er sh ih p er z
+2	[WORSHIPFUL]	w er sh ah p f ah l
+2	[WORSHIPFULLY]	w er sh ah p f ah l iy
+2	[WORSHIPFULNESS]	w er sh ah p f ah n ah l z
+2	[WORSHIPING]	w er sh ah p ih ng
+2	[WORSHIPLESS]	w er sh ah p l ah s
+2	[WORSHIPPED]	w er sh ah p t
+2	[WORSHIPPER]	w er sh ih p ah r
+2	[WORSHIPPERS]	w er sh ih p er z
+2	[WORSHIPPING]	w er sh ah p ih ng
+2	[WORSHIPS]	w er sh ah p s
+2	[WORST]	w er s t
+2	[WORSTED]	w er s t ih d
+2	[WORSTEDS]	w er s t ah d z
+2	[WORSTING]	w er s t ih ng
+2	[WORSTS]	w er s t s
+2	[WORT]	w er t
+2	[WORTH]	w er th
+2	[WORTHED]	w er dh d
+2	[WORTHFUL]	w er th f uh l
+2	[WORTHIER]	w er dh iy er
+2	[WORTHIES]	w er dh iy z
+2	[WORTHIEST]	w er dh iy ah s t
+2	[WORTHILY]	w er dh iy l iy
+2	[WORTHINESS]	w er dh iy n ih s
+2	[WORTHINESSES]	w er dh ah n s iy n z
+2	[WORTHING]	w er th ih ng
+2	[WORTHLESS]	w er th l ah s
+2	[WORTHLESSLY]	w er th l ah s l ih
+2	[WORTHLESSNESS]	w er th l ah s n ah s
+2	[WORTHLESSNESSES]	w er th l ah s n ah s
+2	[WORTHS]	w er th s
+2	[WORTHWHILE]	w er th w ay l
+2	[WORTHWHILENESS]	w er th w ay l n ah s
+2	[WORTHY]	w er dh iy
+2	[WORTS]	w er t s
+2	[WOS]	w ao z
+2	[WOST]	w ao s t
+2	[WOT]	w ao t
+2	[WOTCHER]	w aa ch ah
+2	[WOTS]	w aa t s
+2	[WOTTED]	w aa t ih d
+2	[WOTTING]	w aa t ih ng
+2	[WOULD]	w uh d
+2	[WOULDA]	w uh d ah
+2	[WOULDEST]	w uh d ah l s t
+2	[WOULDST]	w uh d s t
+2	[WOUND]	w aw n d
+2	[WOUNDED]	w uw n d ih d
+2	[WOUNDEDLY]	w uh n d ah d l iy
+2	[WOUNDEDNESS]	w uw d n ih d n ah s
+2	[WOUNDEDNESSES]	w uw d n ih d n ah s
+2	[WOUNDING]	w uw n d ih ng
+2	[WOUNDINGLY]	w ah n d ih ng l iy
+2	[WOUNDLESS]	w ah n d l ah s
+2	[WOUNDS]	w uw n d z
+2	[WOUNDWORT]	w aw n d w er t
+2	[WOUNDWORTS]	w aw n d w er t s
+2	[WOVE]	w ow v
+2	[WOVEN]	w ow v ah n
+2	[WOVENS]	w uw v ah n z
+2	[WOW]	w aw
+2	[WOWED]	w aw d
+2	[WOWEE]	w aw iy
+2	[WOWING]	w aw ih ng
+2	[WOWS]	w aw z
+2	[WOWSER]	w aw z ah
+2	[WOWSERS]	w aw z er z
+2	[WRACK]	r ae k
+2	[WRACKED]	r ae k t
+2	[WRACKFUL]	r ae k f ah l
+2	[WRACKING]	r ae k ih ng
+2	[WRACKS]	r ae k s
+2	[WRAITH]	r ey th
+2	[WRAITHLIKE]	r ey th l ay k
+2	[WRAITHS]	r ey th s
+2	[WRANG]	r ae ng
+2	[WRANGLE]	r ae ng g ah l
+2	[WRANGLED]	r ae ng g ah l d
+2	[WRANGLER]	r ae ng g ah l er
+2	[WRANGLERS]	r ae ng g ah l er z
+2	[WRANGLES]	r ae ng g ah l z
+2	[WRANGLING]	r ae ng g ah l ih ng
+2	[WRANGLINGS]	r ae ng g ah l ih ng z
+2	[WRANGS]	r ae ng z
+2	[WRAP]	r ae p
+2	[WRAPAROUND]	r ae p ah r aw n d
+2	[WRAPAROUNDS]	r ae p er aw n d z
+2	[WRAPPED]	r ae p t
+2	[WRAPPER]	r ae p er
+2	[WRAPPERS]	r ae p er z
+2	[WRAPPING]	r ae p ih ng
+2	[WRAPPINGS]	r ae p ih ng z
+2	[WRAPS]	r ae p s
+2	[WRAPT]	r ae p t
+2	[WRASSE]	r ae s
+2	[WRASSES]	r ae s ih z
+2	[WRASSLE]	r ae s l
+2	[WRASSLED]	r ae s ah l d
+2	[WRASSLES]	r ae s ah l z
+2	[WRASSLING]	r ae s l ih ng
+2	[WRASTLE]	r ae s l
+2	[WRASTLED]	r ae s t ah d
+2	[WRASTLES]	r ae s ah l z
+2	[WRASTLING]	r ae s t l ih ng
+2	[WRATH]	r ae th
+2	[WRATHED]	r ae th d
+2	[WRATHFUL]	r aa th f ah l
+2	[WRATHFULLY]	r ao th f ah l ih
+2	[WRATHFULNESS]	r aa th f uh l n eh s
+2	[WRATHFULNESSES]	r ae th f ah n s ah l z
+2	[WRATHIER]	r ae th iy er
+2	[WRATHIEST]	r ae th iy ah s t
+2	[WRATHILY]	r ae th ah l iy
+2	[WRATHING]	r ae th ih ng
+2	[WRATHS]	r ae th s
+2	[WRATHY]	r aa th iy
+2	[WREAK]	r iy k
+2	[WREAKED]	r iy k t
+2	[WREAKER]	r iy k er
+2	[WREAKERS]	r iy k er z
+2	[WREAKING]	r iy k ih ng
+2	[WREAKS]	r iy k s
+2	[WREATH]	r iy th
+2	[WREATHE]	r iy dh
+2	[WREATHED]	r iy dh d
+2	[WREATHEN]	r eh th ah n
+2	[WREATHER]	r eh dh er
+2	[WREATHERS]	r eh dh er z
+2	[WREATHES]	r iy dh z
+2	[WREATHING]	r iy dh ih ng
+2	[WREATHS]	r iy th s
+2	[WREATHY]	r iy dh iy
+2	[WRECK]	r eh k
+2	[WRECKAGE]	r eh k ah jh
+2	[WRECKAGES]	r eh k ah jh ah z
+2	[WRECKED]	r eh k t
+2	[WRECKER]	r eh k er
+2	[WRECKERS]	r eh k ah z
+2	[WRECKFUL]	r eh k f ah l
+2	[WRECKING]	r eh k ih ng
+2	[WRECKINGS]	r eh k ih ng z
+2	[WRECKS]	r eh k s
+2	[WREN]	r eh n
+2	[WRENCH]	r eh n ch
+2	[WRENCHED]	r eh n ch t
+2	[WRENCHER]	r eh n ch er
+2	[WRENCHERS]	r eh n ch er z
+2	[WRENCHES]	r eh n ch ih z
+2	[WRENCHING]	r eh n ch ih ng
+2	[WRENCHINGLY]	r eh n ch ih ng l iy
+2	[WRENS]	r eh n z
+2	[WRENTIT]	r eh n t ih t
+2	[WRENTITS]	r eh n t ih t s
+2	[WREST]	r eh s t
+2	[WRESTED]	r eh s t ih d
+2	[WRESTER]	r eh s t er
+2	[WRESTERS]	r eh s t er z
+2	[WRESTING]	r eh s t ih ng
+2	[WRESTLE]	r eh s ah l
+2	[WRESTLED]	r eh s ah l d
+2	[WRESTLER]	r eh s ah l er
+2	[WRESTLERS]	r eh s l er z
+2	[WRESTLES]	r eh s ah l z
+2	[WRESTLING]	r eh s l ih ng
+2	[WRESTLINGS]	r eh s t l ih ng z
+2	[WRESTS]	r eh s t s
+2	[WRETCH]	r eh ch
+2	[WRETCHED]	r eh ch ih d
+2	[WRETCHEDER]	r eh ch ih d er
+2	[WRETCHEDEST]	r eh ch ih d ih s t
+2	[WRETCHEDLY]	r eh ch ih d l iy
+2	[WRETCHEDNESS]	r eh ch ih d n ah s
+2	[WRETCHEDNESSES]	r eh ch ah d eh n s ah n z
+2	[WRETCHES]	r eh ch ih z
+2	[WRICK]	r ih k
+2	[WRICKED]	r ih k t
+2	[WRICKING]	r ih k ih ng
+2	[WRICKS]	r ih k s
+2	[WRIED]	w eh d
+2	[WRIER]	r ay ah r
+2	[WRIES]	r ay z
+2	[WRIEST]	r ay ih s t
+2	[WRIGGLE]	r ih g ah l
+2	[WRIGGLED]	r ih g l d
+2	[WRIGGLER]	r ih g l ah r
+2	[WRIGGLERS]	r ih g l ah z
+2	[WRIGGLES]	r ih g l z
+2	[WRIGGLIER]	r ih g l iy er
+2	[WRIGGLIEST]	r ih g ah l ah s t
+2	[WRIGGLING]	r ih g l ih ng
+2	[WRIGGLY]	r ih g ah l iy
+2	[WRIGHT]	r ay t
+2	[WRIGHTS]	r ay t s
+2	[WRING]	r ih ng
+2	[WRINGED]	r ih ng d
+2	[WRINGER]	r ih ng er
+2	[WRINGERS]	r ih ng ah z
+2	[WRINGING]	r ih ng ih ng
+2	[WRINGS]	r ih ng z
+2	[WRINKLE]	r ih ng k ah l
+2	[WRINKLED]	r ih ng k ah l d
+2	[WRINKLES]	r ih ng k ah l z
+2	[WRINKLIER]	r ih ng k l ih ah r
+2	[WRINKLIEST]	r ih ng k l ih ih s t
+2	[WRINKLING]	r ih ng k ah l ih ng
+2	[WRINKLY]	r ih ng k l iy
+2	[WRIST]	r ih s t
+2	[WRISTBAND]	r ih s b ae n d
+2	[WRISTBANDS]	r ih s t b ae n d z
+2	[WRISTED]	r ih s t ih d
+2	[WRISTER]	r ih s t er
+2	[WRISTERS]	r ih s t er z
+2	[WRISTIER]	r ih s t iy er
+2	[WRISTIEST]	r ih s t iy ah s t
+2	[WRISTING]	r ih s t ih ng
+2	[WRISTLET]	r ih s l ah t
+2	[WRISTLETS]	r ih s t l ih t s
+2	[WRISTLOCK]	r ih s t l aa k
+2	[WRISTLOCKS]	r ih s t l ah k s
+2	[WRISTS]	r ih s t s
+2	[WRISTWATCH]	r ih s t w aa ch
+2	[WRISTWATCHES]	r ih s t w aa ch ih z
+2	[WRISTY]	r ih s t iy
+2	[WRIT]	r ih t
+2	[WRITABLE]	r ay t ah b ah l
+2	[WRITE]	r ay t
+2	[WRITEABLE]	r ay t ah b ah l
+2	[WRITEDOWN]	r ay t d aw n
+2	[WRITEDOWNS]	r ay t d aw n z
+2	[WRITEOFF]	r ay t ao f
+2	[WRITEOFFS]	r ay t ao f s
+2	[WRITER]	r ay t er
+2	[WRITERLY]	r ay t er l iy
+2	[WRITERS]	r ay t er z
+2	[WRITES]	r ay t s
+2	[WRITHE]	r ih th
+2	[WRITHED]	r ih th d
+2	[WRITHEN]	r ih dh ah n
+2	[WRITHER]	r ih dh er
+2	[WRITHERS]	r ih dh er z
+2	[WRITHES]	r ay dh z
+2	[WRITHING]	r ay dh ih ng
+2	[WRITING]	r ay t ih ng
+2	[WRITINGS]	r ay t ih ng z
+2	[WRITS]	r ih t s
+2	[WRITTEN]	r ih t ah n
+2	[WRONG]	r ao ng
+2	[WRONGDOER]	r ao ng d uw er
+2	[WRONGDOERS]	r ao ng d uw er z
+2	[WRONGDOING]	r ao ng d uw ih ng
+2	[WRONGDOINGS]	r ao ng d uw ih ng z
+2	[WRONGED]	r ao ng d
+2	[WRONGER]	r ao ng er
+2	[WRONGERS]	r ao ng er z
+2	[WRONGEST]	r aa ng g ah s t
+2	[WRONGFUL]	r ao ng f ah l
+2	[WRONGFULLY]	r ao ng f ah l iy
+2	[WRONGFULNESS]	r ao ng f ah n l ah s
+2	[WRONGFULNESSES]	r ao ng f ah n l ah s n ah s
+2	[WRONGHEADED]	r ao ng hh eh d ih d
+2	[WRONGHEADEDLY]	r ae ng hh eh d iy d
+2	[WRONGHEADEDNESS]	r ae ng g ah d iy n d z
+2	[WRONGING]	r ao ng ih ng
+2	[WRONGLY]	r ao ng l iy
+2	[WRONGNESS]	r aa ng n ah s
+2	[WRONGNESSES]	r ao ng g n ah s ah s
+2	[WRONGS]	r ao ng z
+2	[WROTE]	r ow t
+2	[WROTH]	r ow th
+2	[WROTHFUL]	r ao th f ah l
+2	[WROUGHT]	r ao t
+2	[WRUNG]	r ah ng
+2	[WRY]	r ay
+2	[WRYER]	r ay er
+2	[WRYEST]	r ay ah s t
+2	[WRYING]	r ay ih ng
+2	[WRYLY]	r ay l iy
+2	[WRYNECK]	r ay n eh k
+2	[WRYNECKS]	r ay n ih k s
+2	[WRYNESS]	r ay n ah s
+2	[WRYNESSES]	r ay n s ah s
+2	[WUD]	w ah d
+2	[WUDDIES]	w ah d iy z
+2	[WUDDY]	w ah d iy
+2	[WULFENITE]	w ah l f ah n ey t
+2	[WULFENITES]	w ah l f ah n ey t s
+2	[WUNDERKIND]	w ah n d er k ay n d
+2	[WUNDERKINDER]	v uh n d ah k ih n d ah
+2	[WUNDERKINDS]	w ah n d er k ih n d z
+2	[WURST]	w er s t
+2	[WURSTS]	w er s t s
+2	[WURTZITE]	w er t s t ay t
+2	[WURTZITES]	w er t s t ay z
+2	[WURZEL]	w er z ah l
+2	[WURZELS]	w er z ah l z
+2	[WUSHU]	w uw sh uw
+2	[WUSHUS]	w uh sh ah s
+2	[WUSS]	w ah s
+2	[WUSSES]	w ah s ah z
+2	[WUSSIER]	w ah s iy er
+2	[WUSSIES]	w ah s iy z
+2	[WUSSIEST]	w ih s ih ch ah s t
+2	[WUSSY]	w uh s iy
+2	[WUTHER]	w ah dh ah
+2	[WUTHERED]	w ah dh er d
+2	[WUTHERING]	w ah dh er ih ng
+2	[WUTHERS]	w ay dh er z
+2	[WUZ]	w ah z
+2	[WYANDOTTE]	w ay ah n d aa t
+2	[WYANDOTTES]	w ay ah n aa t s
+2	[WYCH]	w ih ch
+2	[WYCHES]	w ay k s
+2	[WYE]	w ay
+2	[WYES]	w ay z
+2	[WYLE]	w ay l
+2	[WYLED]	w ay l d
+2	[WYLES]	w ay l z
+2	[WYLIECOAT]	w ay l iy k ow t
+2	[WYLIECOATS]	w ay l iy k ow t s
+2	[WYLING]	w ay l ih ng
+2	[WYN]	w ih n
+2	[WYND]	w ay n d
+2	[WYNDS]	w ih n d z
+2	[WYNN]	w ih n
+2	[WYNNS]	w ih n z
+2	[WYNS]	w ih n z
+2	[WYSIWYG]	w ih z iy w ih g
+2	[WYTE]	w ay t
+2	[WYTED]	w ay t ih d
+2	[WYTES]	w ay t s
+2	[WYTING]	w ay t ih ng
+2	[WYVERN]	w ay v ah n
+2	[WYVERNS]	v ih v er n z
