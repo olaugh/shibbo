@@ -137,14 +137,14 @@ def _load_pron_for_words(words: set[str]) -> dict[str, list[str]]:
     return pron
 
 
-def _build_eval_grammar(words: set[str], tmpdir: str) -> str | None:
+def _build_eval_grammar(words: set[str], tmpdir: str) -> tuple[str | None, dict[str, list[str]]]:
     """Compile a small Julius DFA grammar for the given words in tmpdir.
-    Returns the grammar prefix (pass to julius -gram), or None on failure.
+    Returns (grammar_prefix, pron_dict) or (None, {}) on failure.
     """
     pron = _load_pron_for_words(words)
     covered = {w for w in words if w in pron}
     if not covered:
-        return None
+        return None, {}
 
     prefix = os.path.join(tmpdir, "eval")
     voca = prefix + ".voca"
@@ -180,21 +180,26 @@ def _build_eval_grammar(words: set[str], tmpdir: str) -> str | None:
 
     if not os.path.exists(dfa):
         print("Failed to build eval.dfa", file=sys.stderr)
-        return None
+        return None, {}
 
-    return prefix  # Julius -gram argument
+    return prefix, pron
 
 
 def score_julius(audio_index: dict[str, str], jconf: str) -> dict[str, str]:
-    """Run Julius in batch mode. Returns {WORD: hypothesis}."""
+    """Run Julius in batch mode with N-best + per-phone score normalisation.
+    Returns {WORD: hypothesis}.
+    """
     words = set(audio_index.keys())
 
     with tempfile.TemporaryDirectory() as tmpdir:
         # Build small eval grammar
         print("  Building eval grammar for Julius...", flush=True)
-        gram_prefix = _build_eval_grammar(words, tmpdir)
+        gram_prefix, pron = _build_eval_grammar(words, tmpdir)
         if gram_prefix is None:
             return {w: "" for w in words}
+
+        # Phone count per word for score normalisation
+        phone_counts = {w: max(len(phones), 1) for w, phones in pron.items()}
 
         # Convert all audio to 16kHz WAV
         wav_dir = os.path.join(tmpdir, "wav")
@@ -224,7 +229,7 @@ def score_julius(audio_index: dict[str, str], jconf: str) -> dict[str, str]:
             with open(jconf_abs) as orig:
                 for line in orig:
                     stripped = line.strip()
-                    if stripped.startswith(('-gram ', '-input', '-filelist', '-spmodel')):
+                    if stripped.startswith(('-gram ', '-input', '-filelist', '-spmodel', '-n ', '-quiet')):
                         continue
                     # Resolve relative paths to absolute
                     for flag in _path_flags:
@@ -239,6 +244,7 @@ def score_julius(audio_index: dict[str, str], jconf: str) -> dict[str, str]:
             f.write(f'-gram {gram_prefix}\n')
             f.write(f'-input file\n')
             f.write(f'-filelist {filelist}\n')
+            f.write(f'-n 5\n')
 
         print(f"  Running Julius on {len(word_order)} files...", flush=True)
         result = subprocess.run(
@@ -246,28 +252,51 @@ def score_julius(audio_index: dict[str, str], jconf: str) -> dict[str, str]:
             capture_output=True, text=True, cwd=tmpdir,
         )
 
-    # Parse output: one result block per file, in filelist order.
-    # Track file boundaries explicitly so a search-failure (no sentence1:)
-    # inserts a blank rather than shifting all subsequent hypotheses.
+    # Parse N-best output; normalise each candidate's acoustic score by phone
+    # count so long and short words are judged on equal footing.
     hyps: list[str] = []
-    cur_hyp: str | None = None   # None = no sentence1 seen for current file yet
+    cur_nbest: list[tuple[str, float]] = []  # (hyp, normalised_score)
+    cur_hyp: str | None = None
+    cur_score: float | None = None
+    in_file = False
 
     for line in result.stdout.splitlines():
         if line.startswith("Stat: adin_sndfile: input speechfile:"):
-            # New file starting — commit whatever we have for the previous file
+            # Commit pending candidate from previous N-best entry
             if cur_hyp is not None:
-                hyps.append(cur_hyp)
-            cur_hyp = ""   # reset; will stay "" if search fails
-        elif line.startswith("sentence1:"):
+                nphones = phone_counts.get(cur_hyp.upper(), 1)
+                cur_nbest.append((cur_hyp, (cur_score or float('-inf')) / nphones))
+                cur_hyp = None
+                cur_score = None
+            # Commit previous file
+            if in_file:
+                hyps.append(max(cur_nbest, key=lambda x: x[1])[0] if cur_nbest else "")
+                cur_nbest = []
+            in_file = True
+
+        elif re.match(r'^sentence\d+:', line):
+            # Commit previous N-best candidate before starting next
+            if cur_hyp is not None:
+                nphones = phone_counts.get(cur_hyp.upper(), 1)
+                cur_nbest.append((cur_hyp, (cur_score or float('-inf')) / nphones))
+                cur_score = None
             hyp = line.split(":", 1)[1].strip()
             hyp = hyp.replace("<s>", "").replace("</s>", "").strip()
-            cur_hyp = hyp
+            cur_hyp = hyp if hyp else None
 
-    # Commit the last file
+        elif re.match(r'^score\d+:', line):
+            m = re.match(r'^score\d+:\s*([-\d.eE+]+)', line)
+            if m:
+                cur_score = float(m.group(1))
+
+    # Commit last candidate and file
     if cur_hyp is not None:
-        hyps.append(cur_hyp)
+        nphones = phone_counts.get(cur_hyp.upper(), 1)
+        cur_nbest.append((cur_hyp, (cur_score or float('-inf')) / nphones))
+    if in_file:
+        hyps.append(max(cur_nbest, key=lambda x: x[1])[0] if cur_nbest else "")
 
-    # Pad/trim to match word_order length
+    # Pad to match word_order length
     while len(hyps) < len(word_order):
         hyps.append("")
 
