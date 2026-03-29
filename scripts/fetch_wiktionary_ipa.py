@@ -21,6 +21,7 @@ PRON_SOURCES = [
     os.path.join(REPO_DIR, "data", "oald_arpabet.tsv"),
     os.path.join(REPO_DIR, "data", "mw_arpabet.tsv"),
     os.path.join(REPO_DIR, "data", "cmudict", "cmudict.dict"),
+    os.path.join(REPO_DIR, "data", "espeak_arpabet.tsv"),
 ]
 
 MW_API = "https://en.wiktionary.org/w/api.php"

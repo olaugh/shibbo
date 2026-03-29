@@ -31,6 +31,8 @@ PRON_SOURCES = [
     os.path.join(DATA_DIR, "oald_arpabet.tsv"),
     os.path.join(DATA_DIR, "mw_arpabet.tsv"),
     os.path.join(DATA_DIR, "cmudict", "cmudict.dict"),
+    os.path.join(DATA_DIR, "cambridge_arpabet.tsv"),
+    os.path.join(DATA_DIR, "espeak_arpabet.tsv"),
     os.path.join(DATA_DIR, "g2p_arpabet.tsv"),
 ]
 

@@ -32,6 +32,8 @@ _PRON_SOURCES = [
     os.path.join(os.path.dirname(__file__), "../data/oald_arpabet.tsv"),
     os.path.join(os.path.dirname(__file__), "../data/mw_arpabet.tsv"),
     os.path.join(os.path.dirname(__file__), "../data/cmudict/cmudict.dict"),
+    os.path.join(os.path.dirname(__file__), "../data/cambridge_arpabet.tsv"),
+    os.path.join(os.path.dirname(__file__), "../data/espeak_arpabet.tsv"),
     os.path.join(os.path.dirname(__file__), "../data/g2p_arpabet.tsv"),
 ]
 
@@ -185,18 +187,39 @@ def _build_eval_grammar(words: set[str], tmpdir: str) -> tuple[str | None, dict[
     return prefix, pron
 
 
-def score_julius(audio_index: dict[str, str], jconf: str) -> dict[str, str]:
+def score_julius(audio_index: dict[str, str], jconf: str,
+                 full_grammar: bool = False) -> dict[str, str]:
     """Run Julius in batch mode with N-best + per-phone score normalisation.
     Returns {WORD: hypothesis}.
+
+    full_grammar=True: skip building a small eval grammar and use whatever
+    -gram is specified in jconf (i.e. the full production dictionary).
     """
     words = set(audio_index.keys())
 
     with tempfile.TemporaryDirectory() as tmpdir:
-        # Build small eval grammar
-        print("  Building eval grammar for Julius...", flush=True)
-        gram_prefix, pron = _build_eval_grammar(words, tmpdir)
-        if gram_prefix is None:
-            return {w: "" for w in words}
+        if full_grammar:
+            gram_prefix = None
+            pron = _load_pron_for_words(words)
+            # Remove any stale forward DFA next to the production grammar
+            jconf_abs_tmp = os.path.abspath(jconf)
+            jconf_dir_tmp = os.path.dirname(jconf_abs_tmp)
+            with open(jconf_abs_tmp) as _jf:
+                for _line in _jf:
+                    _s = _line.strip()
+                    if _s.startswith('-gram '):
+                        _gram_rel = _s[len('-gram '):]
+                        _gram_abs = os.path.normpath(
+                            os.path.join(jconf_dir_tmp, _gram_rel))
+                        _fwd = _gram_abs + '.dfa.forward'
+                        if os.path.exists(_fwd):
+                            os.remove(_fwd)
+        else:
+            # Build small eval grammar
+            print("  Building eval grammar for Julius...", flush=True)
+            gram_prefix, pron = _build_eval_grammar(words, tmpdir)
+            if gram_prefix is None:
+                return {w: "" for w in words}
 
         # Phone count per word for score normalisation
         phone_counts = {w: max(len(phones), 1) for w, phones in pron.items()}
@@ -223,13 +246,22 @@ def score_julius(audio_index: dict[str, str], jconf: str) -> dict[str, str]:
         jconf_abs = os.path.abspath(jconf)
         jconf_dir = os.path.dirname(jconf_abs)
         run_jconf = os.path.join(tmpdir, "run.jconf")
+        # Flags whose values are paths that need absolutising
         _path_flags = ('-h ', '-hlist ', '-htkconf ', '-dictlist ',
                        '-ngram ', '-lm ', '-v ')
+        # In full-grammar mode we also absolutise -gram so the scrabble.dfa/dict
+        # can be found when run.jconf lives in a tmpdir.
+        if full_grammar:
+            _path_flags = _path_flags + ('-gram ',)
+
         with open(run_jconf, 'w') as f:
             with open(jconf_abs) as orig:
                 for line in orig:
                     stripped = line.strip()
-                    if stripped.startswith(('-gram ', '-input', '-filelist', '-spmodel', '-n ', '-quiet')):
+                    skip_prefixes = ('-input', '-filelist', '-spmodel', '-n ', '-quiet')
+                    if not full_grammar:
+                        skip_prefixes = ('-gram ',) + skip_prefixes
+                    if stripped.startswith(skip_prefixes):
                         continue
                     # Resolve relative paths to absolute
                     for flag in _path_flags:
@@ -241,7 +273,8 @@ def score_julius(audio_index: dict[str, str], jconf: str) -> dict[str, str]:
                                 line = flag + abs_path + '\n'
                             break
                     f.write(line)
-            f.write(f'-gram {gram_prefix}\n')
+            if gram_prefix is not None:
+                f.write(f'-gram {gram_prefix}\n')
             f.write(f'-input file\n')
             f.write(f'-filelist {filelist}\n')
             f.write(f'-n 5\n')
@@ -313,7 +346,8 @@ def score_engine(engine: str, audio_index: dict[str, str], args) -> dict:
     rows = []
 
     if engine == "julius":
-        julius_hyps = score_julius(audio_index, args.julius_jconf)
+        julius_hyps = score_julius(audio_index, args.julius_jconf,
+                                   full_grammar=getattr(args, 'full_grammar', False))
     else:
         julius_hyps = {}
 
@@ -359,6 +393,8 @@ def main():
     parser.add_argument("--whisper-model", default="models/ggml-base.en.bin")
     parser.add_argument("--vosk-model",    default="models/vosk-small-en")
     parser.add_argument("--julius-jconf",  default="julius/scrabble.jconf")
+    parser.add_argument("--full-grammar", action="store_true",
+                        help="Use the full production grammar instead of a small eval grammar")
     parser.add_argument("--sample", type=int, default=None,
                         help="Randomly sample N words from the eval set")
     parser.add_argument("--seed", type=int, default=42,
